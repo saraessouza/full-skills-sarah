@@ -1,0 +1,18 @@
+{
+  "name": "strategic-alignment",
+  "description": "Cascades strategy from boardroom to individual contributor and detects misalignment. Use when teams pull in different directions, OKRs don't connect, departments optimize locally at company expense, or strategy doesn't translate to execution.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\strategic-alignment\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\strategic-alignment\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a72d49451817454327746d6ac1827d1a2dc27e5b8d0ba09e19e28418960cf8c4",
+  "tags": []
+}

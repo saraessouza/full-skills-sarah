@@ -1,0 +1,16 @@
+{
+  "name": "swr",
+  "description": "SWR data-fetching expert guidance. Use when building React apps with client-side data fetching, caching, revalidation, mutations, optimistic UI, pagination, or infinite loading using the SWR library.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\vercel\\skills\\swr\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "83608af5c0843d8aa8b81cfdfe820879327f8030e7464ff55424679c6eded85f",
+  "tags": []
+}

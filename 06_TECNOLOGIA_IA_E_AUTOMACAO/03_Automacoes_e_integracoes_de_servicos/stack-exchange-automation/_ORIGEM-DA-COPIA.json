@@ -1,0 +1,19 @@
+{
+  "name": "stack-exchange-automation",
+  "description": "Automate Stack Exchange tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "03_Automacoes_e_integracoes_de_servicos",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\composio-skills\\stack-exchange-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\composio-skills\\stack-exchange-automation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\composio-skills\\stack-exchange-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "c70d04ae6a066525d8b8096f75b64b17957f2f087986e3a79236db9c71e68c86",
+  "tags": []
+}

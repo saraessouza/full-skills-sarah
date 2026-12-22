@@ -1,0 +1,21 @@
+{
+  "name": "Cloudinary Automation",
+  "description": "Automate Cloudinary media management including folder organization, upload presets, asset lookup, transformations, and usage monitoring through natural language commands",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "10_Automacoes_e_integracoes_visuais",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\composio-skills\\cloudinary-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\composio-skills\\cloudinary-automation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\composio-skills\\cloudinary-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "d9f249ae06265fee747e1d23b87be2f53b1111cc676f3929cf4bbdf45376a5b5",
+  "tags": [
+    "Design"
+  ]
+}

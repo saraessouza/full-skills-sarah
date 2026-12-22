@@ -1,0 +1,19 @@
+{
+  "name": "canva-instagram-post",
+  "description": "Create editable Instagram posts, Stories and carousels in Canva, or build a coordinated social media campaign from a design, website, document or product image. Use the campaign workflow when copy, crop or layout needs adapting across assets.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "06_Canva_e_Adobe",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\canva\\17.0.4\\skills\\canva-instagram-post\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "e79d1921604fc8074c51f912028368b6bc46d891ba383ff8035ffd3b695547ac",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

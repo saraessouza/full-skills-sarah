@@ -1,0 +1,59 @@
+<!-- PAGE TYPE: Paleta de cores (tipo 12 do catálogo, modo grid)
+     Modos: "hero" (1 cor destaque) ou "grid" (múltiplas).
+     Este template cobre o modo "grid". Composer decide qual usar. -->
+<div class="page" data-page-type="color-palette" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="palette-body">
+      <div class="palette-left">
+        <div>
+          <div class="palette-section-num">{{SUBSECTION_NUMBER}} — {{SUBSECTION_TITLE}}</div>
+          <h2 class="palette-title">{{PALETTE_TITLE}}</h2>
+          <p class="palette-description">{{PALETTE_DESCRIPTION}}</p>
+        </div>
+
+        <div class="palette-legend">
+          {{LEGEND_ROWS}}
+          <!-- Cada linha segue o formato:
+          <div class="legend-row">
+            <span class="dot" style="background:#XXXXXX"></span>
+            <span class="name">Nome · Papel</span>
+            <span class="hex">#XXXXXX</span>
+          </div>
+          -->
+        </div>
+      </div>
+
+      <div class="palette-grid">
+        {{SWATCH_BLOCKS}}
+        <!-- Cada swatch segue o formato:
+        <div class="swatch [large] [light]" style="background:#XXXXXX">
+          <div>
+            <div class="role">PAPEL · XX</div>
+            <div class="name">Nome da cor</div>
+          </div>
+          <div class="codes">
+            <div class="row"><span class="k">HEX</span><span>#XXXXXX</span></div>
+            <div class="row"><span class="k">RGB</span><span>X · X · X</span></div>
+            <div class="row"><span class="k">CMYK</span><span>X · X · X · X</span></div>
+            <div class="row"><span class="k">PANTONE</span><span>XXXX C</span></div>
+          </div>
+        </div>
+        -->
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

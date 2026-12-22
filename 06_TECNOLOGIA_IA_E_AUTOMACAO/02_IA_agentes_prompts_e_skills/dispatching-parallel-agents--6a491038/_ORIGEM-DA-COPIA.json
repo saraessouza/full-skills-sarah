@@ -1,0 +1,21 @@
+{
+  "name": "dispatching-parallel-agents",
+  "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\dispatching-parallel-agents\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\dispatching-parallel-agents\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\superpowers\\dispatching-parallel-agents\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\dispatching-parallel-agents\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6a4910387fe754a3556d76dcf388698ce97fc7cb7865740ca4f22ba8a4beb186",
+  "tags": []
+}

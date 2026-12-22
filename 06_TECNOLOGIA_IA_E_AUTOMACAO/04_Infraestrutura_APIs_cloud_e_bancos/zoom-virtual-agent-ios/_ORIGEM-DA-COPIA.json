@@ -1,0 +1,17 @@
+{
+  "name": "zoom-virtual-agent-ios",
+  "description": "Zoom Virtual Agent iOS integration via WKWebView. Use for Swift/Objective-C script injection, message handlers, support_handoff relay, and URL routing policies.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins-backup-1WQlTl\\repo\\plugins\\zoom\\skills\\virtual-agent\\ios\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\virtual-agent\\ios\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "92d455b4f6986dd97f71bf3bbaaf779c1a2322f8b8ebcd1b005a2686c619bb9d",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "database-migrations",
+  "description": "Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and per-tool workflows for PostgreSQL, Prisma, Drizzle, Kysely, Django, and golang-migrate. Use when writing a schema or data migration, adding a column or index to a large table, planning a rollback, or preparing a zero-downtime deploy.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/pi/core/skills/database-migrations/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/database-migrations/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "8e25ee2ed8c98b235b34cfaca9e846f86644a994c2bc4becaddf55c02f3ec385",
+  "tags": []
+}

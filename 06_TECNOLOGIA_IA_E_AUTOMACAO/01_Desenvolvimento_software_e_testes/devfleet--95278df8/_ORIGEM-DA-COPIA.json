@@ -1,0 +1,16 @@
+{
+  "name": "devfleet",
+  "description": "Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across isolated worktrees and tracking their reports.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/devfleet/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "95278df8b962d3dd2b2309e1dd02e0543a5b6b32cd2c18f714645d421b6cc3a3",
+  "tags": []
+}

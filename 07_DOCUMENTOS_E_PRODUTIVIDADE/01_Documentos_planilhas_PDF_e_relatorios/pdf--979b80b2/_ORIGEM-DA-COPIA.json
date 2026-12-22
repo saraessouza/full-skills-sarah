@@ -1,0 +1,19 @@
+{
+  "name": "pdf",
+  "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\document-skills\\pdf\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\document-skills\\pdf\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\document-skills\\pdf\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "979b80b2135377584cb377e391930c4855b6f673bc59ace35a747f8611368bbe",
+  "tags": []
+}

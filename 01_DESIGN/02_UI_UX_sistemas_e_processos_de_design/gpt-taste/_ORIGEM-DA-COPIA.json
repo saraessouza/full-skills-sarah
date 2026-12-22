@@ -1,0 +1,30 @@
+{
+  "name": "gpt-taste",
+  "description": "Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editorial typography (bans 6-line wraps), gapless bento grids, strict GSAP ScrollTriggers (pinning, stacking, scrubbing), inline micro-images, and massive section spacing.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\gpt-tasteskill\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::gpt-tasteskill/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\gpt-tasteskill\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\gpt-tasteskill\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::gpt-tasteskill/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\gpt-tasteskill\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::gpt-tasteskill/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\gpt-tasteskill\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::gpt-tasteskill/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6cddc0bbeec46f71f8d2c5470fa15e7380589343da436558ae150c21c120f40a",
+  "tags": [
+    "Design"
+  ]
+}

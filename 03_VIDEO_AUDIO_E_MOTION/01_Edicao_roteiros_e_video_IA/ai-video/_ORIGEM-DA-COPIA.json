@@ -1,0 +1,18 @@
+{
+  "name": "ai-video",
+  "description": "The model-agnostic AI-video router and brief — the counterpart to image-prompt. Use when someone asks \"which AI video tool should I use,\" \"make an AI video,\" \"generate B-roll / a talking-head / a voiceover,\" \"turn this long video into Shorts,\" or needs a video brief. Routes the job to the right tool by fit and writes a portable brief; the tool generates, the human assembles, WoopSocial schedules/publishes. Sits above the tool skills: veo-3, kling, luma (generative scenes), heygen, synthesia (avatars), ai-voiceover, captions-and-clipping. A real human on camera routes to talking-head-and-piece-to-camera. Never routes to discontinued tools.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ai-video\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "7079fb0e4febf1d5255bd43bf300e34ad565f1cf0c8b557dcfacc61c44f0fb13",
+  "tags": [
+    "Social media"
+  ]
+}

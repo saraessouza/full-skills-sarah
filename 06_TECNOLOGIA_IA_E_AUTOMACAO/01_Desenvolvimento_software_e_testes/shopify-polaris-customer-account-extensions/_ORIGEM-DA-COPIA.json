@@ -1,0 +1,16 @@
+{
+  "name": "shopify-polaris-customer-account-extensions",
+  "description": "Build custom functionality that merchants can install at defined points on the Order index, Order status, and Profile pages in customer accounts. Customer Account UI Extensions also supports scaffolding new customer account extensions using Shopify CLI commands.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\shopify\\skills\\shopify-polaris-customer-account-extensions\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b11fe9d837da4059283a9c79163541e0c08d35ea2c0e75d2fd3a42229b9675df",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "China E-Commerce Operator",
+  "description": "Expert China e-commerce operations specialist covering Taobao, Tmall, Pinduoduo, and JD ecosystems with deep expertise in product listing optimization, live commerce, store operations, 618/Double 11 campaigns, and cross-platform strategy.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\marketing\\marketing-china-ecommerce-operator.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "c0ee20f1a66f8eeccc8a16a7c967db41151628a15a9416a1d80056026ca0c7ae",
+  "tags": []
+}

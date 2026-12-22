@@ -1,0 +1,16 @@
+{
+  "name": "twilio-compliance-onboarding",
+  "description": "Registrations required BEFORE Twilio traffic works. Covers messaging programs (A2P 10DLC, toll-free verification, WhatsApp WABA, RCS, short code, alphanumeric sender) and voice trust programs (STIR/SHAKEN, Voice Integrity, Branded Calling, CNAM). Each number/sender type has its own program — registration blocks traffic until complete.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "03_Qualidade_regulacao_e_compliance",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\twilio-developer-kit\\skills\\twilio-compliance-onboarding\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "642d539e4d8bb11d29242a458fe5b97adadca5b97e7f62e54b8022316d482b08",
+  "tags": []
+}

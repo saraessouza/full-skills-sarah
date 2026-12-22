@@ -1,0 +1,18 @@
+{
+  "name": "focused-fix",
+  "description": "This skill should be used when the user asks to \"fix a bug with minimal changes\", \"analyze change scope for a bugfix\", \"find the minimal set of files to change\", \"do a focused bugfix\", or \"scope a minimal repair\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\focused-fix\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\focused-fix\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8e885936f4e146468edf4eb023d24a7794d601e422503f2ebfd79555b7ea118b",
+  "tags": []
+}

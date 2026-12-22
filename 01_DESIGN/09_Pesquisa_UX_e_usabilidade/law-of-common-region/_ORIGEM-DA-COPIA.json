@@ -1,0 +1,30 @@
+{
+  "name": "law-of-common-region",
+  "description": "Apply the Law of Common Region to group elements using containers, backgrounds, and boundaries.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\law-of-common-region\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::law-of-common-region/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\law-of-common-region\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\law-of-common-region\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::law-of-common-region/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\law-of-common-region\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::law-of-common-region/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\law-of-common-region\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::law-of-common-region/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "443dc464eef7f4e1970c6cf2b8cbb32fee606bff1969d50012919dc4d040e5b9",
+  "tags": [
+    "Design"
+  ]
+}

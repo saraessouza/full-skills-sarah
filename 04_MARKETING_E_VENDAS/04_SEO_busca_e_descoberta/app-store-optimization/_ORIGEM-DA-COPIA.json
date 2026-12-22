@@ -1,0 +1,16 @@
+{
+  "name": "app-store-optimization",
+  "description": "App Store Optimization toolkit for researching keywords, optimizing metadata, and tracking mobile app performance on Apple App Store and Google Play Store.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\app-store-optimization\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "d0b595609342a9805808d45a5a2ee0393bc5d3e80c7c0e00049923d0cc4e6976",
+  "tags": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "alchemy-automation",
+  "description": "Automate Alchemy tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "03_Automacoes_e_integracoes_de_servicos",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\composio-skills\\alchemy-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\composio-skills\\alchemy-automation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\composio-skills\\alchemy-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "eefe7e50a6512f46a340718c7e27f46008d914bf1fae67f8ebd7c776c092e235",
+  "tags": []
+}

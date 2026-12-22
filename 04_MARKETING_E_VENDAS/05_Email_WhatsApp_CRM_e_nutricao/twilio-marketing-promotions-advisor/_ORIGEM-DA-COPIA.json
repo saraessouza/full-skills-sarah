@@ -1,0 +1,16 @@
+{
+  "name": "twilio-marketing-promotions-advisor",
+  "description": "Planning skill for marketing and promotional messaging. Qualifies the developer's campaign needs across channel selection, compliance, audience segmentation, and delivery tracking to recommend the right Twilio messaging architecture. Handles both \"set up a promotional SMS campaign\" and \"build a multi-channel engagement pipeline with Segment integration.\"",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "05_Email_WhatsApp_CRM_e_nutricao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\twilio-developer-kit\\skills\\twilio-marketing-promotions-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "5b8e23ff3a60ef810dccc13329ebb341bdfd93e6f488524fb205fcb1434803e3",
+  "tags": []
+}

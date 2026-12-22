@@ -1,0 +1,21 @@
+{
+  "name": "worktree",
+  "description": "Manage git worktrees for parallel development. Use to work on multiple branches simultaneously without stashing or switching contexts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\worktree\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\worktree\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\worktree\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\worktree\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7cf874099d253cf369bbaf303d0a851c6aa8f0fbc3c5b1f28fb6b1206d9a0f0b",
+  "tags": []
+}

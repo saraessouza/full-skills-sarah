@@ -1,0 +1,17 @@
+{
+  "name": "deployment-patterns",
+  "description": "Deployment iş akışları, CI/CD pipeline kalıpları, Docker konteynerizasyonu, sağlık kontrolleri, rollback stratejileri ve web uygulamaları için üretim hazırlığı kontrol listeleri.",
+  "kind": "Skill",
+  "language": "tr",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/tr/skills/deployment-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: tr"
+  ],
+  "fingerprint": "30f649dc8f6d9ba20200a8f0f41de865b1cc01142f6c870f95f538d7a89c932f",
+  "tags": []
+}

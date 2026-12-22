@@ -1,0 +1,19 @@
+{
+  "name": "gender-api-automation",
+  "description": "Automate Gender API tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "03_Automacoes_e_integracoes_de_servicos",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\composio-skills\\gender-api-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\composio-skills\\gender-api-automation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\composio-skills\\gender-api-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "7e562f0c2edebc7c4122cd4ce2127ca3f0190366188c0775dbe90543eb61b0a2",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Behavioral Nudge Engine",
+  "description": "Behavioral psychology specialist that adapts software interaction cadences and styles to maximize user motivation and success.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\product\\product-behavioral-nudge-engine.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "09dfa1dcb8821d8a39f25e75d432e71fffffa29b5f931868489f8ba06c0b7966",
+  "tags": []
+}

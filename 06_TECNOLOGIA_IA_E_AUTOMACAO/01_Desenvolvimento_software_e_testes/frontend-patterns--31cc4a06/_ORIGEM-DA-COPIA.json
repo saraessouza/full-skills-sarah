@@ -1,0 +1,17 @@
+{
+  "name": "frontend-patterns",
+  "description": "React, Next.js, 상태 관리, 성능 최적화 및 UI 모범 사례를 위한 프론트엔드 개발 패턴.",
+  "kind": "Skill",
+  "language": "Coreano",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ko-KR/skills/frontend-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Coreano"
+  ],
+  "fingerprint": "31cc4a06e8ac513b9750ba5618508dc31bf5d46b3d771633ab3c5dd310af1464",
+  "tags": []
+}

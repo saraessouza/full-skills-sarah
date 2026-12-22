@@ -1,0 +1,18 @@
+{
+  "name": "user-context",
+  "description": "Load or manage Product Design's saved user context. Use when the user asks to set up Product Design, get started, onboard, save product or design sources, see what Product Design remembers, update saved context, or remember Product Design preferences. Examples include product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, and general product/design notes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\product-design\\skills\\user-context\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "8f900da36e6632a5ecc6a3ef55b016a86e90442b48c7859c3e1e03085b017394",
+  "tags": [
+    "Design"
+  ]
+}

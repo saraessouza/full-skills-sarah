@@ -1,0 +1,19 @@
+{
+  "name": "shipengine-automation",
+  "description": "Automate Shipengine tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "03_Automacoes_e_integracoes_de_servicos",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\composio-skills\\shipengine-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\composio-skills\\shipengine-automation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\composio-skills\\shipengine-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "f2cfd923aab40b7a179d90ed37290ca6f933bc7ca150c5763c431a9f0af49fb0",
+  "tags": []
+}

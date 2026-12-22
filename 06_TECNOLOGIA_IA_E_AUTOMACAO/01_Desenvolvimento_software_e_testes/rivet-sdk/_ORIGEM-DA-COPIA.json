@@ -1,0 +1,16 @@
+{
+  "name": "rivet-sdk",
+  "description": "Use when using Rivet SDK.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rivet-sdk\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "63d508f5e745bf63df08077e79d890c31894d9c37b688c726b1066f8caa9bdd6",
+  "tags": []
+}

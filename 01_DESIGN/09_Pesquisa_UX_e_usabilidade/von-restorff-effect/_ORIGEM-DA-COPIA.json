@@ -1,0 +1,28 @@
+{
+  "name": "von-restorff-effect",
+  "description": "Apply the Von Restorff Effect to make the most important element distinctly different from its surroundings.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::von-restorff-effect/SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\von-restorff-effect\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::von-restorff-effect/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\von-restorff-effect\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::von-restorff-effect/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\von-restorff-effect\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::von-restorff-effect/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\von-restorff-effect\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "affde505b7a1960ae43faf069581da11e07625f74b86ea31d57ecc631aead4ab",
+  "tags": [
+    "Design"
+  ]
+}

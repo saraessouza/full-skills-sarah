@@ -1,0 +1,16 @@
+{
+  "name": "boltz-cli-setup",
+  "description": "Boltz CLI setup and auth. Use when installing, updating, verifying, or authenticating `boltz-api`, or fixing missing CLI, PATH, sandbox, browser login, or auth errors.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\boltz-api-cli\\skills\\boltz-cli-setup\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "0fdf947184fc3e12b22e3eb04983c7aad0a0a77ae547aef6a355d43038bb7872",
+  "tags": []
+}

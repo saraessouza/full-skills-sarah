@@ -1,0 +1,21 @@
+{
+  "name": "using-superpowers",
+  "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\using-superpowers\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\using-superpowers\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\superpowers\\using-superpowers\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\using-superpowers\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f93d77047413b4197d9960b6c8e285f52912343fc1740acfcc4ebbd6bbd61cf4",
+  "tags": []
+}

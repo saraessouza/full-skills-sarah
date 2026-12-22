@@ -1,0 +1,16 @@
+{
+  "name": "ecc-contribution-review",
+  "description": "Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit observations into a local proposal. Use when preparing a skill contribution for review.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/ecc-contribution-review/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "c2233e81c727cbd1578c4d3cea52ae9d5d53bf3624ca495cdba8f6fa6d8e960b",
+  "tags": []
+}

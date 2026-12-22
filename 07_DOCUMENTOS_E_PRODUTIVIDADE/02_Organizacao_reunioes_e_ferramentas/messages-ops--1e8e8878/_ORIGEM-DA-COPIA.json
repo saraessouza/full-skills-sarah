@@ -1,0 +1,16 @@
+{
+  "name": "messages-ops",
+  "description": "Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thread before replying, or prove which message source was actually checked.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/messages-ops/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "1e8e8878a6a06d2aed01659d71d9844079005eeaa3c24367a6e3f16865161c9c",
+  "tags": []
+}

@@ -1,0 +1,28 @@
+<!-- PAGE TYPE: Aplicação individual (1 mockup por slide)
+     Full-bleed: a imagem ocupa toda a área de conteúdo.
+     Header/footer do brandbook mantidos para navegação. -->
+<div class="page" data-page-type="application-single" data-page-number="{{PAGE_NUMBER}}">
+  <div class="app-single-page">
+    <div class="page-header app-single-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="app-single-frame">
+      <img src="assets/{{MOCKUP_FILENAME}}" alt="{{MOCKUP_LABEL}}">
+      <div class="app-single-caption">
+        <span class="app-single-label">{{MOCKUP_LABEL}}</span>
+        <span class="app-single-context">{{MOCKUP_CONTEXT}}</span>
+      </div>
+    </div>
+
+    <div class="page-footer app-single-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

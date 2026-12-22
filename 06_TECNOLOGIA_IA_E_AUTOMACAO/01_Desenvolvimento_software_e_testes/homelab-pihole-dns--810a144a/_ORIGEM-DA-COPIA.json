@@ -1,0 +1,16 @@
+{
+  "name": "homelab-pihole-dns",
+  "description": "Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolution on a home network. Use when the task explicitly involves Pi-hole — installing it, managing blocklists, configuring DoH or DHCP, adding local DNS records, or diagnosing DNS resolution with Pi-hole in the path.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/homelab-pihole-dns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "810a144a816c8f7f219c5f45c20edb6c1f6ef841c2657677826d7cd66be498d5",
+  "tags": []
+}

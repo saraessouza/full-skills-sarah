@@ -1,0 +1,21 @@
+{
+  "name": "logo-dev-automation",
+  "description": "Automate Logo Dev tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\composio-skills\\logo-dev-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\composio-skills\\logo-dev-automation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\composio-skills\\logo-dev-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "bd229e69dd2984ae1fe3af85d20d3a4cb2f9ce233f3fe98c063ec9457c853739",
+  "tags": [
+    "Design"
+  ]
+}

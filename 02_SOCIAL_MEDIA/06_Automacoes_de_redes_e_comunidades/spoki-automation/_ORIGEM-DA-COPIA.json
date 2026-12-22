@@ -1,0 +1,21 @@
+{
+  "name": "spoki-automation",
+  "description": "Automate Spoki tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "06_Automacoes_de_redes_e_comunidades",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\composio-skills\\spoki-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\composio-skills\\spoki-automation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\composio-skills\\spoki-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "18bd7483af9b0d828bb68ac38003aa70f1ab58ac0b3b3ece9444542381a6145c",
+  "tags": [
+    "Social media"
+  ]
+}

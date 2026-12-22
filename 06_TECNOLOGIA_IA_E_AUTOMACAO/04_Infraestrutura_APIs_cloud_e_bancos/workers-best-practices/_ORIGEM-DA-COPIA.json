@@ -1,0 +1,16 @@
+{
+  "name": "workers-best-practices",
+  "description": "Reviews and authors Cloudflare Workers code against production best practices. Load when writing new Workers, reviewing Worker code, configuring wrangler.jsonc, or checking for common Workers anti-patterns (streaming, floating promises, global state, secrets, bindings, observability). Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\skills\\workers-best-practices\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "9a4ba4f9fae92e58a7a4cae03daca07742b5acba9f34f7d941b10b2abfc2f4f5",
+  "tags": []
+}

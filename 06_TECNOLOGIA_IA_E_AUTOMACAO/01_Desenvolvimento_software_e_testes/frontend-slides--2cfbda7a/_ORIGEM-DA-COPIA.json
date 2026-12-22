@@ -1,0 +1,17 @@
+{
+  "name": "frontend-slides",
+  "description": "从零开始或通过转换PowerPoint文件创建令人惊艳、动画丰富的HTML演示文稿。当用户想要构建演示文稿、将PPT/PPTX转换为网页格式，或为演讲/推介创建幻灯片时使用。帮助非设计师通过视觉探索而非抽象选择发现他们的美学。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/frontend-slides/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "2cfbda7a39df16c18954139d3916100862be60947ab4b871545f03e9f117a39a",
+  "tags": []
+}

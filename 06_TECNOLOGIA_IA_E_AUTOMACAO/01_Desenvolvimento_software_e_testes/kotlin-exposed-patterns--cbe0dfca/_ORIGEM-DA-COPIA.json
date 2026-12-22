@@ -1,0 +1,17 @@
+{
+  "name": "kotlin-exposed-patterns",
+  "description": "JetBrains Exposed ORM パターン（DSL クエリ、DAO パターン、トランザクション、HikariCP 接続プーリング、Flyway マイグレーション、リポジトリパターンを含む）。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/kotlin-exposed-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "cbe0dfcaa438702b7fcf3758c3a16e82d1f982aa5ffd72d6a13208f74c79a189",
+  "tags": []
+}

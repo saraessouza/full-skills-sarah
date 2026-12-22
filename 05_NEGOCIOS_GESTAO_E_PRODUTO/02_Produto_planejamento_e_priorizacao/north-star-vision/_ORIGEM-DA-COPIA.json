@@ -1,0 +1,31 @@
+{
+  "name": "north-star-vision",
+  "description": "Articulate a compelling north-star product vision that aligns teams and inspires strategic design decisions.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\north-star-vision\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::north-star-vision/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\north-star-vision\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\north-star-vision\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::north-star-vision/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\ux-strategy\\skills\\north-star-vision\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\north-star-vision\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::north-star-vision/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\ux-strategy\\skills\\north-star-vision\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\ux-strategy\\skills\\north-star-vision\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\north-star-vision\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::north-star-vision/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "bc99634dc018bec4cf164b021759bae49e31cdb63e4a600a1debb6fb4d832baf",
+  "tags": []
+}

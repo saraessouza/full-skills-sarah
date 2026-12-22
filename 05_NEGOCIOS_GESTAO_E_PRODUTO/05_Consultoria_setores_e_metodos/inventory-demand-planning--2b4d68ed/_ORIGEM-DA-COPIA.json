@@ -1,0 +1,16 @@
+{
+  "name": "inventory-demand-planning",
+  "description": "Codified demand planning expertise for multi-location retailers: demand forecasting method selection, ABC/XYZ segmentation, safety stock and reorder-point optimization, promotional lift and post-promo dip estimation, and seasonal transition and markdown timing. Use when forecasting demand, setting safety stock, planning replenishment, managing promotions, or optimizing inventory levels.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/inventory-demand-planning/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "2b4d68ed739dc217894b76b40d4b00ca44010206f738635d7255ec8a7e8fb7c6",
+  "tags": []
+}

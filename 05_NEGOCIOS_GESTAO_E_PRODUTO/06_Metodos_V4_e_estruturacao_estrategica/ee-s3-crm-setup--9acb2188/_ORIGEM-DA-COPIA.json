@@ -1,0 +1,16 @@
+{
+  "name": "ee-s3-crm-setup",
+  "description": "Configura o CRM Kommo com pipeline personalizado, réguas de boas-vindas e nutrição, e testa com lead fictício. Semi-manual — operador executa no Kommo. Use quando disser /ee-s3-crm-setup ou 'configurar CRM' ou 'setup Kommo' ou 'automação de leads'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s3-crm-setup\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "9acb21887df37493bca4dba55c25a5f487fc987a2a5081b48722fe22f9a67efe",
+  "tags": []
+}

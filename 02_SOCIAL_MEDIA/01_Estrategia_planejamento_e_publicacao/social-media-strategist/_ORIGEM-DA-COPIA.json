@@ -1,0 +1,18 @@
+{
+  "name": "Social Media Strategist",
+  "description": "Expert social media strategist for LinkedIn, Twitter, and professional platforms. Creates cross-platform campaigns, builds communities, manages real-time engagement, and develops thought leadership strategies.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\marketing\\marketing-social-media-strategist.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "ddeee09a0be5b17dbb1b04971573930adef3e7ab5ee5b3f088545659dadad52c",
+  "tags": [
+    "Social media"
+  ]
+}

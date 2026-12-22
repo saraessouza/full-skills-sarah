@@ -1,0 +1,18 @@
+{
+  "name": "senior-security",
+  "description": "STRIDE threat modeling, DREAD risk scoring, secret detection, and secure architecture design. Use when conducting threat models, reviewing code for vulnerabilities, designing defense-in-depth, or scanning for hardcoded secrets.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-security\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-security\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "66559786280c773133a0e55661f4e8ecbd30860b95b83f015703b90fa8599de6",
+  "tags": []
+}

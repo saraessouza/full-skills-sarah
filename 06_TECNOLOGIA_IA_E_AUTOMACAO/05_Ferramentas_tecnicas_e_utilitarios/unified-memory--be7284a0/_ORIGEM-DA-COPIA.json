@@ -1,0 +1,16 @@
+{
+  "name": "unified-memory",
+  "description": "Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents through the local ECC Memory Vault. Use when an agent must save work state, transfer context, resume another agent's task, or search shared project knowledge.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/.agents/skills/unified-memory/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "be7284a0e96d8c2ce3b8c8039bc311dbea87aa4a3a4f79fa5fb119f2eac98f2d",
+  "tags": []
+}

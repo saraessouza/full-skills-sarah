@@ -1,0 +1,17 @@
+{
+  "name": "postgres-patterns",
+  "description": "쿼리 최적화, 스키마 설계, 인덱싱, 보안을 위한 PostgreSQL 데이터베이스 패턴. Supabase 모범 사례 기반.",
+  "kind": "Skill",
+  "language": "Coreano",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ko-KR/skills/postgres-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Coreano"
+  ],
+  "fingerprint": "7ceaea5d2ced61b9d90fcdcd313c78c5a238e177740d559f4755488b766aa72a",
+  "tags": []
+}

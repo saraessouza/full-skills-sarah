@@ -1,0 +1,17 @@
+{
+  "name": "benchmark",
+  "description": "使用此技能测量性能基线，检测PR前后的回归，并比较堆栈替代方案。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/benchmark/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "08611db6981e1de1d04e62cb6239b980627e36838690d5c462115a575621b8fc",
+  "tags": []
+}

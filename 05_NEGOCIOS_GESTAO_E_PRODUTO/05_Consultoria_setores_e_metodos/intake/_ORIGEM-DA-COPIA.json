@@ -1,0 +1,16 @@
+{
+  "name": "intake",
+  "description": "Use when Creative Production is explicitly invoked or mentioned without a concrete request, when the user asks what Creative Production can do, or when the user wants help getting started without enough context to choose a workflow.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\creative-production\\skills\\intake\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "88a42dbe69d7266e8e21432c17ff64f0a2e5cec27419469501d4c0e15321f38e",
+  "tags": []
+}

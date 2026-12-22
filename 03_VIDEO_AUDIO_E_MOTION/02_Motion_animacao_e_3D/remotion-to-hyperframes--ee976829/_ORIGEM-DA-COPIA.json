@@ -1,0 +1,23 @@
+{
+  "name": "remotion-to-hyperframes",
+  "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.agents\\skills\\remotion-to-hyperframes\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\remotion-to-hyperframes\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\remotion-to-hyperframes\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\skills\\remotion-to-hyperframes\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\skills\\remotion-to-hyperframes\\SKILL.md"
+  ],
+  "states": [
+    "Pasta compartilhada .agents",
+    "Pasta de skills Gemini/Antigravity",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ee9768292b4bf763122b9df5554d2f3a3ad3e5897e4fa6a1924c54b35d707cb0",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "DevOps Automator",
+  "description": "Expert DevOps engineer specializing in infrastructure automation, CI/CD pipeline development, and cloud operations",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\engineering\\engineering-devops-automator.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "427dc0d9fc754a50a2afd9fbe84c1292c9790264ae3a05c791e676f8bd05f949",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ios-debugger-agent",
+  "description": "Build, run, and debug iOS apps on Simulator with XcodeBuildMCP. Use when launching an app, inspecting simulator UI or logs, or diagnosing runtime behavior.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-ios-apps\\skills\\ios-debugger-agent\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "a32bbc71eac084f052aa6cb2fe3481297df46470f0d2780df40bbf41b5babcb9",
+  "tags": []
+}

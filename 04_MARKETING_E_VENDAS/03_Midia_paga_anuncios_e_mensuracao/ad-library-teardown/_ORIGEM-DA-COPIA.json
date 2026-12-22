@@ -1,0 +1,30 @@
+{
+  "name": "ad-library-teardown",
+  "description": "Use when the user wants to analyze active ads from Meta/Facebook, Google, or LinkedIn ad libraries; tear down a competitor's messaging; extract hooks, offers, CTAs, video transcripts, landing page claims, and test ideas from public ads.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ad-library-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::ad-library-teardown/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ad-library-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\ad-library-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::ad-library-teardown/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\ad-library-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::ad-library-teardown/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\ad-library-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::ad-library-teardown/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b96720aa773cd1f16a8ef554033d963021549522a7d88d3331a7ba7ab0f30af1",
+  "tags": [
+    "Social media"
+  ]
+}

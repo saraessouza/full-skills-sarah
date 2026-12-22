@@ -1,0 +1,18 @@
+{
+  "name": "sprint-plan",
+  "description": "Plan a sprint that ships — capacity, commitment vs stretch, dependencies, and risk identification that prevents mid-sprint surprises. Use to build the sprint planning artifact itself.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\sprint-plan\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\sprint-plan\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5067fa08f0271e04a4ee5c5b7719ab5fec28e5857cb5570a2a0263be2a699d17",
+  "tags": []
+}

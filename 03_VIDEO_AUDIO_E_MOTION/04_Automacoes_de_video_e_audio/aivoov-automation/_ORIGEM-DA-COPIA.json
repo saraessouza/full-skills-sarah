@@ -1,0 +1,19 @@
+{
+  "name": "aivoov-automation",
+  "description": "Automate Aivoov tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "04_Automacoes_de_video_e_audio",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\composio-skills\\aivoov-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\composio-skills\\aivoov-automation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\composio-skills\\aivoov-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "4229f8f32be25ff85cf2d1f910bc6ede05508055d77c34bec9c045727d692b9c",
+  "tags": []
+}

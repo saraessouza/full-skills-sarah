@@ -1,0 +1,16 @@
+{
+  "name": "playwright-interactive",
+  "description": "Persistent browser and Electron interaction through `js_repl` for fast iterative UI debugging.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\vendor_imports\\skills\\skills\\.curated\\playwright-interactive\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "98f54541e5545e9f21f2b567bdc7802d9b0caa81a64a775d461c6557849899d3",
+  "tags": []
+}

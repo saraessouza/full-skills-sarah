@@ -1,0 +1,16 @@
+{
+  "name": "faq",
+  "description": "Turn repeat questions into a pinned FAQ. Use when a champion keeps answering the same questions.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\plugins\\marketplaces\\claude-plugins-official\\plugins\\champion-kit\\skills\\faq\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "0c4cbfdd842f6f350027c7f2fc13ad35a6b0696ec85d7f35006f1ad9ff7287fe",
+  "tags": []
+}

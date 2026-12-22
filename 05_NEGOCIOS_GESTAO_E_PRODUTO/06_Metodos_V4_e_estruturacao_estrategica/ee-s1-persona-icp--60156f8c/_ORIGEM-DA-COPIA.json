@@ -1,0 +1,20 @@
+{
+  "name": "ee-s1-persona-icp",
+  "description": "Cria o ICP (Ideal Customer Profile) e Persona do cliente usando framework JTBD. Skill raiz que alimenta toda a estratégia. Use quando o operador disser 'persona', 'ICP', 'cliente ideal', 'Jobs-to-be-Done', ou quando iniciar a semana 1.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s1-persona-icp\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s1-persona-icp\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s1-persona-icp\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "60156f8cd389f7db0c2cff92174d09e94cd3c779ae4ba9e7f9ec36d157180193",
+  "tags": []
+}

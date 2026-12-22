@@ -1,0 +1,16 @@
+{
+  "name": "orch-build-mvp",
+  "description": "Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slices, scaffold the first end-to-end slice, then drive a generator-evaluator build loop with review and gated feat commits. Use when a design or spec document must become a running MVP through planned vertical slices.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/orch-build-mvp/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "5d2c0af625a0dbc87e69806aa18b112c89b0c83074422e698a4087bccf6262d6",
+  "tags": []
+}

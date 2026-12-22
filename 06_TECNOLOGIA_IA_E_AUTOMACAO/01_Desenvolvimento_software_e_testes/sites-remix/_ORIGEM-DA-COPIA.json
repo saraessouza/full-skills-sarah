@@ -1,0 +1,16 @@
+{
+  "name": "sites-remix",
+  "description": "Remix a Site built with the Sites plugin into a new Site. Use when the user has identified the source Site and asks to remix it.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\sites\\1.1.7\\skills\\sites-remix\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "3dfb70f6e1c11c9a48bf80aaf60043308f3491121f6ad995b153645d6d54e39d",
+  "tags": []
+}

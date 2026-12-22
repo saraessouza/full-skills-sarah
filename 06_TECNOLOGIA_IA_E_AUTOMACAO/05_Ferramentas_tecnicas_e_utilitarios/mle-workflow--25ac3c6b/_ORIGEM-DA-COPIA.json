@@ -1,0 +1,17 @@
+{
+  "name": "mle-workflow",
+  "description": "Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback. Use when building, reviewing, or hardening ML systems beyond one-off notebooks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/pi/core/skills/mle-workflow/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/mle-workflow/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "25ac3c6b395e8a46a3d3c8d01f050b941b1fb48366d5a2344485b0f6cf56799f",
+  "tags": []
+}

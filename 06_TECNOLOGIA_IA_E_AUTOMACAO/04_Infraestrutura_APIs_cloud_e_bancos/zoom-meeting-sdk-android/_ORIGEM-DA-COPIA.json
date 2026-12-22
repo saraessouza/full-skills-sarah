@@ -1,0 +1,16 @@
+{
+  "name": "zoom-meeting-sdk-android",
+  "description": "Zoom Meeting SDK for Android native apps. Use when embedding Zoom meetings in Android with\ndefault/custom UI, PKCE + SDK auth, join/start flows, and Meeting SDK API integration.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\meeting-sdk\\android\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "1c46dea4e93d1960457f95056bf77081e92927fe341a6a07dc7f233f75e6ad55",
+  "tags": []
+}

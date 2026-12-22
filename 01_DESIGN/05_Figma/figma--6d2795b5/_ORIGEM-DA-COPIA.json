@@ -1,0 +1,19 @@
+{
+  "name": "figma",
+  "description": "Extract design data from Figma files. Use for getting design tokens, component specs, and generating code from Figma designs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\figma\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\figma\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "6d2795b5a10d57dcf1f17bf1427f839fc0a95cc372c9bca47f164a4dae687582",
+  "tags": [
+    "Design"
+  ]
+}

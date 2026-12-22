@@ -1,0 +1,26 @@
+{
+  "name": "ig-hashtag-strategist",
+  "description": "Build a sized Instagram hashtag set for a post using the 2026 reality that 3 to 5 well-chosen tags beat 30 random ones. Sizes each tag as niche (under 50k posts), mid (50k to 500k), or broad (500k+), then assembles a 2-3 niche, 1-2 mid, 0-1 broad mix that a small or mid account can actually rank in, matched to the post content and rotated to avoid spam patterns. Use to choose hashtags for a caption, carousel, or Reel. Not for writing the caption itself (use ig-caption-writer).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\ig-hashtag-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-10-23\\ski\\work\\arena-skill-main\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/skills/ig-hashtag-strategist/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-10-23\\ski\\work\\arena-skill-main\\instagram-skills-main.zip::instagram-skills-main/skills/ig-hashtag-strategist/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\instagram-skills-main\\.codex-marketplace\\instagram-skills\\skills\\ig-hashtag-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\instagram-skills-main\\skills\\ig-hashtag-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/skills/ig-hashtag-strategist/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/skills/ig-hashtag-strategist/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "d2e47f9577ea3993442c3fee17858b5121339e9fc57475a640bf6b8329b20c85",
+  "tags": [
+    "Social media"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "conversation-intelligence",
+  "description": "Twilio Conversation Intelligence development guide. Use when building real-time or post-call conversation analysis, language operator pipelines, sentiment analysis, agent assist, cross-channel analytics, or querying aggregated conversation insights (sentiment trends, escalation rates, dashboards).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\twilio-developer-kit\\skills\\twilio-conversation-intelligence\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "140d38edb74cda8dd63dac99a2172fe72bf6c68e166dee24db8dd5a20fe996bb",
+  "tags": []
+}

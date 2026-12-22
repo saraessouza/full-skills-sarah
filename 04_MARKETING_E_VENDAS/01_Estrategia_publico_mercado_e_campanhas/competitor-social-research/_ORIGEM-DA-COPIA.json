@@ -1,0 +1,30 @@
+{
+  "name": "competitor-social-research",
+  "description": "Use when the user wants to research competitors' social media strategy, compare brands or creators, find what content is working in a niche, identify content gaps, or produce a practical social strategy brief from public social data.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\competitor-social-research\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::competitor-social-research/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\competitor-social-research\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\competitor-social-research\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::competitor-social-research/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\competitor-social-research\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::competitor-social-research/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\competitor-social-research\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::competitor-social-research/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b75a6799e7df13daebce84e7f8614a58742adffc5741d6d71d1560f98c474ce9",
+  "tags": [
+    "Social media"
+  ]
+}

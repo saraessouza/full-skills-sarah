@@ -1,0 +1,20 @@
+{
+  "name": "jtbd-workshop",
+  "description": "Run a full Jobs-To-Be-Done discovery workshop with switch interviews, forces-of-progress mapping, ODI outcome scoring, and opportunity statements across 2hr, 4hr, and 8hr formats.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\jtbd-workshop\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\jtbd-workshop\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5df526c26e23c9fa94118417b563f53de2b16d2d950062811df7ed42b27ec40f",
+  "tags": [
+    "Design"
+  ]
+}

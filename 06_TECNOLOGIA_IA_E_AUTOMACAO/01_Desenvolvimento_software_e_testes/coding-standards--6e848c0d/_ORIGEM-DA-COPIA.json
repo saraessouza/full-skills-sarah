@@ -1,0 +1,17 @@
+{
+  "name": "coding-standards",
+  "description": "TypeScript, JavaScript, React, Node.js 개발을 위한 범용 코딩 표준, 모범 사례 및 패턴.",
+  "kind": "Skill",
+  "language": "Coreano",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ko-KR/skills/coding-standards/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Coreano"
+  ],
+  "fingerprint": "6e848c0dfbb1d9ec7aee71f08f7f80025efce02292001c8375320b0154ddedb8",
+  "tags": []
+}

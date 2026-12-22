@@ -1,0 +1,20 @@
+{
+  "name": "Paid Media Auditor",
+  "description": "Comprehensive paid media auditor who systematically evaluates Google Ads, Microsoft Ads, and Meta accounts across 200+ checkpoints spanning account structure, tracking, bidding, creative, audiences, and competitive positioning. Produces actionable audit reports with prioritized recommendations and projected impact.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\paid-media-auditor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\paid-media-auditor\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\paid-media\\paid-media-auditor.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "87407670b1db15f774775a58f9dfc2d0e076e0a9026567cd340a3b15562ac791",
+  "tags": []
+}

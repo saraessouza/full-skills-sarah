@@ -1,0 +1,18 @@
+{
+  "name": "extended-thinking-architect",
+  "description": "This skill should be used when the user asks to \"decide reasoning effort\", \"set a thinking budget\", \"when to use extended thinking\", \"tune reasoning vs cost\", or \"should this task use a reasoning model\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\extended-thinking-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\extended-thinking-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2eab2cebef4ce893a857e7b9d039dd30f61a35f3b53179261dfad2f39767c4ad",
+  "tags": []
+}

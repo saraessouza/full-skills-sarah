@@ -1,0 +1,16 @@
+{
+  "name": "zoom-video-sdk-macos",
+  "description": "Zoom Video SDK for macOS native desktop apps. Use when building custom macOS video sessions\nwith native UI control, tokenized join, and desktop-oriented media/device workflows.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\video-sdk\\macos\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "7a641e63910f7e84585c24c749ef8ae9170fbb942f11afb7b9b8d11f58ab6ccc",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ee-s4-diagnostico-comercial",
+  "description": "Diagnostico completo do funil de vendas: taxas vs benchmarks, mapa de objecoes, criterios de qualificacao 1-5 estrelas e SLA por score. Use quando o operador disser 'diagnostico comercial', 'funil de vendas', 'analise comercial', 'gargalo de vendas', ou ao iniciar a semana 4.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s4-diagnostico-comercial\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "8363d4787d09232f8b4fd44638ec508283dea817c29d2c97cf6528b7e884a255",
+  "tags": []
+}

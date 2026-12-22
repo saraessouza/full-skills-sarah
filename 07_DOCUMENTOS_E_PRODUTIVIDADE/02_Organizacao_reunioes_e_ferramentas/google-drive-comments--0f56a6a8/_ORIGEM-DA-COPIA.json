@@ -1,0 +1,16 @@
+{
+  "name": "google-drive-comments",
+  "description": "Write, reply to, and resolve Google Drive comments on Docs, Sheets, Slides, and Drive files with evidence-backed location context. Use when the user asks to leave comments, review a file with comments, respond to comment threads, or resolve Drive comments.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\google-drive\\0.1.28\\skills\\google-drive-comments\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "0f56a6a89d4efbd9aae9e63a5508a00d0d86415ff5498797ae97d87eeddd33fc",
+  "tags": []
+}

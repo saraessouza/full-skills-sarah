@@ -1,0 +1,18 @@
+{
+  "name": "sql-database-assistant",
+  "description": "This skill should be used when the user asks to \"optimize SQL queries\", \"explore database schemas\", \"generate migration SQL\", \"analyze query performance\", or \"document database structure\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\sql-database-assistant\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\sql-database-assistant\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1b83255629a6200df18a2d069738b4f604f51008c73dfbd07649502ceb75eb9f",
+  "tags": []
+}

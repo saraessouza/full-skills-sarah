@@ -1,0 +1,21 @@
+{
+  "name": "test-driven-development",
+  "description": "Use when implementing any feature or bugfix, before writing implementation code",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\test-driven-development\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\test-driven-development\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\superpowers\\test-driven-development\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\test-driven-development\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c3d432b414061132867ad34821cc25cd0b115e97694a5c5481e9803f7127ce0c",
+  "tags": []
+}

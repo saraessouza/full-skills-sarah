@@ -1,0 +1,17 @@
+{
+  "name": "videodb",
+  "description": "ビデオとオーディオの表示、理解、アクション。表示：ローカルファイル、URL、RTSP/ライブストリーム、またはリアルタイムのデスクトップ録画からコンテンツを取得し、リアルタイムコンテキストと再生可能なストリームリンクを返す。理解：フレームを抽出し、ビジュアル/セマンティック/時間的インデックスを構築し、タイムスタンプと自動クリップでモーメントを検索する。アクション：トランスコードと正規化（コーデック、フレームレート、解像度、アスペクト比）、タイムライン編集（字幕、テキスト/画像オーバーレイ、ブランディング、オーディオオーバーレイ、吹き替え、翻訳）、メディアアセットの生成（画像、オーディオ、ビデオ）、ライブストリームまたはデスクトップキャプチャされたイベントのリアルタイムアラートを実行する。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/videodb/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "b8171ace51ca2fb74b42461c020b63b6aba167ecf23a72865a9f06cd236a7a63",
+  "tags": []
+}

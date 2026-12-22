@@ -1,0 +1,16 @@
+{
+  "name": "market-sizing",
+  "description": "Estimate market, segment, or opportunity size with transparent assumptions and uncertainty. Use for TAM/SAM/SOM, sizing scenarios, or comparing the scale of possible opportunities.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\data-analytics\\skills\\market-sizing\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "1e7bb9e2fec7d0c15e31323b9635fea212511ca6747ce1e475958892dd697220",
+  "tags": []
+}

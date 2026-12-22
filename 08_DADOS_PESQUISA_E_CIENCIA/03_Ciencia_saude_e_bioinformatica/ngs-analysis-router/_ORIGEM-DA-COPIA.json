@@ -1,0 +1,16 @@
+{
+  "name": "ngs-analysis-router",
+  "description": "Route BCL, FASTQ, BAM/CRAM, count-matrix, or VCF sequencing requests to the right public NGS analysis skill and ask only the missing assay-specific setup questions.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\ngs-analysis\\skills\\ngs-analysis-router\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "a616f7b106ff0ce7df42fb9d3b7e4f44295cde5f5eb173d771d311bda57725e3",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Studio Operations",
+  "description": "Expert operations manager specializing in day-to-day studio efficiency, process optimization, and resource coordination. Focused on ensuring smooth operations, maintaining productivity standards, and supporting all teams with the tools and processes needed for success.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\project-management\\project-management-studio-operations.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "0ea1c61e749cf542ddb1e6064b900e0e0f2e4a78fbe906013f85324b8072b488",
+  "tags": []
+}

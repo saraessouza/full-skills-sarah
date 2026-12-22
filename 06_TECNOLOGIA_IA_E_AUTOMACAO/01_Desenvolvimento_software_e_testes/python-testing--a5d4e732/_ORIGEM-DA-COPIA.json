@@ -1,0 +1,17 @@
+{
+  "name": "python-testing",
+  "description": "使用pytest的Python测试策略，包括TDD方法、夹具、模拟、参数化和覆盖率要求。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/python-testing/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "a5d4e73246682cbda5e78ceb4765884d671c00e8ed05d8b4dc40d677c15c0b95",
+  "tags": []
+}

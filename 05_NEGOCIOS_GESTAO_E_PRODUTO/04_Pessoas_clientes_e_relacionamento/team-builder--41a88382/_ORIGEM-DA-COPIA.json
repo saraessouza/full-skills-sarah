@@ -1,0 +1,17 @@
+{
+  "name": "team-builder",
+  "description": "用于组合和派遣并行团队的交互式代理选择器",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/team-builder/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "41a88382e1b97777e93c2ce655e093c8f6eefd70dbbb8a7247e47eebf3b0bfec",
+  "tags": []
+}

@@ -1,0 +1,22 @@
+{
+  "name": "visual-identity-guidelines",
+  "description": "Documentação de identidade visual e brand guidelines. Use para transformar um sistema de logo aprovado em apresentação, manual de uso, especificações, exemplos corretos e incorretos e pacote organizado de entrega.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\visual-identity-guidelines\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\visual-identity-guidelines\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-40b1368ba6534d68ac904e2e5cac38dc\\visual-identity-guidelines\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "885260ad78bee32add82dd4e211fae4591c33396110dcebae5adf89cbeef0212",
+  "tags": [
+    "Design"
+  ]
+}

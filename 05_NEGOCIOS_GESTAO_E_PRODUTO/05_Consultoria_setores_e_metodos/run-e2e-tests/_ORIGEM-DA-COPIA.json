@@ -1,0 +1,16 @@
+{
+  "name": "run-e2e-tests",
+  "description": "Run E2E tests to verify complete user workflows like environment discovery, creation, and selection. Use this before releases or after major changes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\.antigravity\\extensions\\ms-python.vscode-python-envs-1.20.1-universal\\.github\\skills\\run-e2e-tests\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "6bdad8f8aa27faa62a490971b0015864ed0374aaa244b5b2e82b0feaeb5f1331",
+  "tags": []
+}

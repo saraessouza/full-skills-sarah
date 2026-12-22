@@ -1,0 +1,17 @@
+{
+  "name": "kotlin-exposed-patterns",
+  "description": "JetBrains Exposed ORM 模式，包括 DSL 查询、DAO 模式、事务、HikariCP 连接池、Flyway 迁移和仓库模式。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/kotlin-exposed-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "8ea866a7dc13b71bd24db616ae35fa17ff5e269223b48bf22c5a30fca3b2803a",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "agent-workflow-designer",
+  "description": "Design multi-agent orchestration with workflow DAGs, routing, handoff protocols, and state management. Use when building pipelines of specialized agents, designing fan-out/fan-in patterns, or implementing fault-tolerant workflows.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\agent-workflow-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\agent-workflow-designer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7eecb016422b69fd6dac4e3ae36f3f16311fa90c886a29981c5895de1d7f0b80",
+  "tags": []
+}

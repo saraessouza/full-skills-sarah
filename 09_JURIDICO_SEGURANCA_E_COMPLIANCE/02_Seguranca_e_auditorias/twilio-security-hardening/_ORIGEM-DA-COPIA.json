@@ -1,0 +1,16 @@
+{
+  "name": "twilio-security-hardening",
+  "description": "Secure Twilio applications against common attacks. Covers credential management (API keys vs auth tokens), request validation (webhook signature verification), PCI DSS compliance, HIPAA account requirements, SMS pumping prevention, geo-permissions, and account isolation patterns. Use this skill when developers are building or deploying Twilio apps.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\twilio-developer-kit\\skills\\twilio-security-hardening\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "42e6da05d9c0200730d435dabaf075f79c6c8a6cffbec5f7f69c5b8b5a618cde",
+  "tags": []
+}

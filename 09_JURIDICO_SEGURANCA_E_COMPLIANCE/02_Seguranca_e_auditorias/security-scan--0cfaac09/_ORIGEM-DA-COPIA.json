@@ -1,0 +1,16 @@
+{
+  "name": "security-scan",
+  "description": "Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShield. Checks CLAUDE.md, settings.json, MCP servers, hooks, and agent definitions. Use when auditing a .claude/ directory — CLAUDE.md, settings.json, MCP servers, hooks, or agent definitions.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/security-scan/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "0cfaac09ef6b2c1a3137f825fe1efb1f2aff8bfd05333efce03f2f6cdf0bde61",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "connections-optimizer",
+  "description": "Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific warm outreach drafted in the user's real voice. Use when the user wants to clean up following lists, grow toward current priorities, or rebalance a social graph around higher-signal relationships.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/connections-optimizer/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "958ff4851c23762794b4350036a6d8805cd1b60379789489e6a85b83f98a6c87",
+  "tags": [
+    "Social media"
+  ]
+}

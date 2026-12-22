@@ -1,0 +1,18 @@
+{
+  "name": "canva-bulk-create",
+  "description": "Bulk-create Canva designs from tabular data using a brand template with autofill fields, producing one design per row. Use when users say \"bulk create designs from this CSV\", \"generate one design per row\", \"create a design for each product\", \"batch generate from a template\", or \"autofill a template from a spreadsheet\". Accepts any tabular data source — uploaded files, pasted tables, JSON, or URLs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "06_Canva_e_Adobe",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\canva\\skills\\canva-bulk-create\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "2fb6a0ccf3d902d738c333f5b50bdf4288878aa2ea489b319818502ad081ea2b",
+  "tags": [
+    "Design"
+  ]
+}

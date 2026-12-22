@@ -1,0 +1,18 @@
+{
+  "name": "gatilhos-contextuais",
+  "description": "Cria associações recorrentes entre uma marca ou ideia e situações reais da rotina do público. Não é uma skill de ganchos de abertura.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/03-gatilhos-contextuais/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "c12ef558fcf16e71a250d88ce8edca7b046d7bdaccd0b2b96be71805fe533e42",
+  "tags": [
+    "Social media"
+  ]
+}

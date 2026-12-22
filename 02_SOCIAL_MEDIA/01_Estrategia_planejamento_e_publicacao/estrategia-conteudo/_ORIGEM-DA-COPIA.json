@@ -1,0 +1,18 @@
+{
+  "name": "estrategia-conteudo",
+  "description": "Gera a estratégia de conteúdo para redes sociais (Instagram e afins) de qualquer empresa ou cliente de agência, a partir de um modelo com parâmetros, 13 blocos de entrega, regras de adaptação e a base técnica da usuária (framing, posicionamento, branding primitivo, temperamento de Cloninger, estruturas de roteiro, STEPPS do Contagioso, Switch, Palavras Mágicas). A entrega é uma página HTML com a identidade do cliente. Use sempre que a usuária pedir para \"montar a estratégia\", \"criar a estratégia de redes\", \"planejamento de conteúdo\", \"estratégia do Instagram\", \"linha editorial\", \"pilares e séries\" ou \"calendário do primeiro mês\" de um cliente, mesmo que ela não diga a palavra \"estratégia\" e mesmo que já existam proposta comercial ou brand book. Não use para escrever um post ou roteiro isolado, que tem skills próprias.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\estrategia-conteudo\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "268f3b82cf60563d8fb70eb09bcff877491a23c12d75b1f2de364f6b36b2a630",
+  "tags": [
+    "Social media"
+  ]
+}

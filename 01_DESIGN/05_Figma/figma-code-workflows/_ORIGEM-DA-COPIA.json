@@ -1,0 +1,18 @@
+{
+  "name": "figma-code-workflows",
+  "description": "Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers, or standalone Code/Make files; pull GitHub updates into linked Figma code; fix imported previews. Requires a specified Figma output, by type or intent, or a destination Figma file link/key. Running, clicking through, or interacting with the imported app in Figma specifies runnable code; Figma Code/Make names alone do not specify an output. Excludes Gallery publishing/sharing, new code components, local builds, and vague “make a code project” requests.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\figma\\25.0.0\\skills\\figma-code-workflows\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "c38cc5f3b951f21abf3206b3743fa8d794b0474eb0525cf115cd1ecb117ea741",
+  "tags": [
+    "Design"
+  ]
+}

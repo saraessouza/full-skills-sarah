@@ -1,0 +1,17 @@
+{
+  "name": "agent-architecture-audit",
+  "description": "エージェントおよび LLM アプリケーション向けのフルスタック診断。12 層のエージェントスタックにおけるラッパーリグレッション、メモリ汚染、ツール規律の失敗、隠れた修復ループ、レンダリング破損を監査します。重要度順の発見事項とコードファーストの修正を生成します。エージェントアプリケーション、自律ループ、または LLM を活用した機能を構築する開発者に必須です。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/agent-architecture-audit/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "fb1ee5963ff782565aaa95294301a2c1444b1eb4cf63d3076e5c896a01a3700f",
+  "tags": []
+}

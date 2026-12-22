@@ -1,0 +1,18 @@
+{
+  "name": "docker-development",
+  "description": "This skill should be used when the user asks to \"analyze a Dockerfile\", \"optimize Docker layers\", \"validate docker-compose\", \"check container best practices\", or \"audit Docker configurations\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\docker-development\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\docker-development\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a4dc3aa6ee4e274c5f5f1f364dc58c34e7e6b9353e7471313869e3b705f5ea36",
+  "tags": []
+}

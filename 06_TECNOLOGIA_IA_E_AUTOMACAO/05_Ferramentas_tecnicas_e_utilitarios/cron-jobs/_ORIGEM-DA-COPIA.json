@@ -1,0 +1,16 @@
+{
+  "name": "cron-jobs",
+  "description": "Vercel Cron Jobs configuration and best practices. Use when adding, editing, or debugging scheduled tasks in vercel.json.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\vercel\\skills\\cron-jobs\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "17408f5eaef280412b1b270db4fc1ad1c3104becefb19311fcf18a470446678c",
+  "tags": []
+}

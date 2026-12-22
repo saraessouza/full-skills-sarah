@@ -1,0 +1,16 @@
+{
+  "name": "ee-s4-cliente-oculto",
+  "description": "Simulacao de cliente oculto: cria perfil de comprador ficticio, operador executa no canal real, IA analisa a conversa e gera relatorio com nota 0-10. Use quando o operador disser 'cliente oculto', 'mystery shopping', 'testar atendimento', 'simular compra', ou apos o diagnostico comercial.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s4-cliente-oculto\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "6eeb86635f1d5cdf1df46c2ca073c4e54313f8cadd120b319690f322b699ffb1",
+  "tags": []
+}

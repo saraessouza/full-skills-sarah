@@ -1,0 +1,19 @@
+{
+  "name": "ig-audience-insights",
+  "description": "Read your Instagram niche and profile from real data via Apify, no login. Scan a hashtag for the posts traveling now (likes, comments, owner) to see the format and hook that works. Pull profile stats for any handle, yours or a competitor's: followers, posts, bio, category. Instagram hides who liked or commented on other accounts, so this is discovery plus profiles, not engagers. Triggers on \"what works in my niche\", \"scan the hashtag\", \"competitor stats\". Not for writing captions (use ig-caption-writer).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "05_Metricas_auditoria_e_analise",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/skills/ig-audience-insights/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/skills/ig-audience-insights/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "72742cc1bc9b134337970465b130d391e9d7c9553b5fc78889d73e3acd83f511",
+  "tags": [
+    "Social media"
+  ]
+}

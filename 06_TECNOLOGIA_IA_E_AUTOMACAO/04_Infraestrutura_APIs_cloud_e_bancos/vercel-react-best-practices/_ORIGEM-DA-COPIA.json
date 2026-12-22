@@ -1,0 +1,20 @@
+{
+  "name": "vercel-react-best-practices",
+  "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\vercel-react-best-practices\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\vercel-react-best-practices\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\vercel-react-best-practices\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5622c1c7a8a6b925e2c5155751c64bd2be2a2d4309e21ada5b41dd929fbbef19",
+  "tags": []
+}

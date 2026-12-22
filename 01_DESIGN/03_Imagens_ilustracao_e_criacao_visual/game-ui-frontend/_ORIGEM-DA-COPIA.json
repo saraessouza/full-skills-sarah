@@ -1,0 +1,18 @@
+{
+  "name": "game-ui-frontend",
+  "description": "Design UI surfaces for browser games. Use when the user asks for HUDs, menus, overlays, responsive layouts, or visual direction that must protect the playfield.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\game-studio\\skills\\game-ui-frontend\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "a2666edd732baa371b37da1366ff5d7ab7eb7190041ebc9eb63910d5398b122a",
+  "tags": [
+    "Design"
+  ]
+}

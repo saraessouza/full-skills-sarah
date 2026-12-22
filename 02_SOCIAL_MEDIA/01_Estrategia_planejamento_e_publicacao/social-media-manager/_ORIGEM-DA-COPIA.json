@@ -1,0 +1,20 @@
+{
+  "name": "social-media-manager",
+  "description": "Strategic social media management for B2B SaaS: platform selection, content pillars, editorial calendars, community engagement, and crisis response. Use when building social strategy, planning content calendars, or conducting social audits.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\social-media-manager\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\social-media-manager\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6cbc5deadefdd446c03223c9f9fe1a2cd890ecb367d6c8f13351cb39433d1766",
+  "tags": [
+    "Social media"
+  ]
+}

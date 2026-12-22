@@ -1,0 +1,45 @@
+<!-- PAGE TYPE: Aplicações (tipo 14 do catálogo)
+     Grid irregular. O composer escolhe a classe conforme a quantidade:
+       - 4 mockups → .count-4 (um grande + três pequenos)
+       - 5 mockups → .count-5
+       - 6 mockups → .count-6 (3x2)
+       - 9+ mockups → .count-9 (3x3) ou quebra em múltiplas páginas
+     A primeira página da seção leva o side-panel; páginas seguintes
+     podem ser emitidas com layout fullwidth (composer decide). -->
+<div class="page" data-page-type="applications-grid" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="apps-body">
+      <div class="side-panel">
+        <div>
+          <div class="side-kicker">{{SUBSECTION_NUMBER}} — {{SUBSECTION_TITLE}}</div>
+          <h2 class="side-title">Aplicações</h2>
+          <p class="side-description">{{APPLICATIONS_DESCRIPTION}}</p>
+        </div>
+      </div>
+
+      <div class="apps-grid {{APPS_GRID_CLASS}}">
+        {{APPLICATION_CELLS}}
+        <!-- Cada célula segue o formato:
+        <div class="app-cell">
+          <img src="assets/mockup-XX.png" alt="Nome da aplicação">
+          <span class="label">Nome da aplicação</span>
+        </div>
+        -->
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

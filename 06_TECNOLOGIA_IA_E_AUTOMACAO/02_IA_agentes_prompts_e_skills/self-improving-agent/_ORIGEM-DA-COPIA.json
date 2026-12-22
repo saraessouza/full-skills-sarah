@@ -1,0 +1,18 @@
+{
+  "name": "self-improving-agent",
+  "description": "Patterns for AI agents that learn from their own execution, detect failure modes, and improve autonomously. Use when building agents that get better over time, managing auto- memory, or designing self-correcting feedback loops.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\self-improving-agent\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\self-improving-agent\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c67317e1df1c62bd6f15385d4a009a361e4aaff8f4cba0412c54c771d8742e54",
+  "tags": []
+}

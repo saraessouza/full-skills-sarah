@@ -1,0 +1,17 @@
+{
+  "name": "enterprise-agent-ops",
+  "description": "オブザーバビリティ、セキュリティ境界、およびライフサイクル管理を備えた長寿命エージェントワークロードを運用します。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/enterprise-agent-ops/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "2b9fe746c4c15c1f9919a613b7646f01275301a2777b0e81cd4d7410ce55218d",
+  "tags": []
+}

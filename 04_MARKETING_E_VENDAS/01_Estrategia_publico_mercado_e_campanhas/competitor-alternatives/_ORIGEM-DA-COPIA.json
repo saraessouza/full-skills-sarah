@@ -1,0 +1,20 @@
+{
+  "name": "competitor-alternatives",
+  "description": "When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alternative page,' 'vs page,' 'competitor comparison,' 'comparison page,' '[Product] vs [Product],' '[Product] alternative,' or 'competitive landing pages.' Covers four formats: singular alternative, plural alternatives, you vs competitor, and competitor vs competitor. Emphasizes deep research, modular content architecture, and varied section types beyond feature tables.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\competitor-alternatives\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\competitor-alternatives\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\competitor-alternatives\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6ca64f711ec39d512c04d79752f0d97c66ce01f4f92390bafe9a9434333a39bf",
+  "tags": []
+}

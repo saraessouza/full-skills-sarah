@@ -1,0 +1,17 @@
+{
+  "name": "nextjs-turbopack",
+  "description": "Next.js 16+ y Turbopack — bundling incremental, caché en sistema de archivos, velocidad de desarrollo y cuándo usar Turbopack frente a webpack.",
+  "kind": "Skill",
+  "language": "Espanhol",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/es/skills/nextjs-turbopack/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Espanhol"
+  ],
+  "fingerprint": "439cd866ebc8e00d2859096c17d551df33ce6e036cd42779ce3209f793efd003",
+  "tags": []
+}

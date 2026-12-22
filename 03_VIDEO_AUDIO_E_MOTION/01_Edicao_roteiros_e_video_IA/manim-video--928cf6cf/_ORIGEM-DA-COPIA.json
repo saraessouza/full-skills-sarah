@@ -1,0 +1,17 @@
+{
+  "name": "manim-video",
+  "description": "构建可复用的Manim解释器，用于技术概念、图表、系统图和产品演示，并在需要时移交给更广泛的ECC视频栈。当用户希望获得清晰的动画解释而非通用的人物讲解脚本时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/manim-video/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "928cf6cf34a7d518a27e37951e33940c4a5914df42030486b755693102cdb7e9",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ai-visibility-audit",
+  "description": "Audit how a brand shows up in AI answers about its market and deliver a short report on the few changes most likely to get it mentioned or cited, such as a third-party page to get onto, an owned page to improve, or an access problem to fix. Use when the user asks for an AI visibility audit, a GEO or AEO audit, why AI recommends competitors instead of them, or how to show up in ChatGPT, Gemini or Google AI answers.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/ai-visibility-audit/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/plugins/openseo/skills/ai-visibility-audit/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "050c3e26e277b2b271ca89ec9bb30c5f21c8902ed171705911c586b447d295ff",
+  "tags": []
+}

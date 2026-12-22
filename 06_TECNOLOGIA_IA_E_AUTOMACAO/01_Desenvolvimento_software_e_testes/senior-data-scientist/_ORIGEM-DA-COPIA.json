@@ -1,0 +1,18 @@
+{
+  "name": "senior-data-scientist",
+  "description": "None",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-data-scientist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-data-scientist\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "d4d886a84ffdfc2f0a63869403e3a6ab32447a64d644a68f59998c9936a29270",
+  "tags": []
+}

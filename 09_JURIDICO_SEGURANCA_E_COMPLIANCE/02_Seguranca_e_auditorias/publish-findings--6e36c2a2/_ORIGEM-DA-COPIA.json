@@ -1,0 +1,16 @@
+{
+  "name": "publish-findings",
+  "description": "Preview and import scanner findings, including issues selected in the SonarQube plugin, into the local workbench or Codex Security Cloud.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\defense-factory\\0.1.15\\skills\\publish-findings\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "6e36c2a2e58cd91092b8ec98dfa997c1c048b851ea24eee3517f5ae94baf47ec",
+  "tags": []
+}

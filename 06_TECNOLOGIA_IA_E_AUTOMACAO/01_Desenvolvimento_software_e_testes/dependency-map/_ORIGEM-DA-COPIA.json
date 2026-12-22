@@ -1,0 +1,18 @@
+{
+  "name": "dependency-map",
+  "description": "Cross-team dependency tracking with critical path analysis and Mermaid dependency graphs for program coordination.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\dependency-map\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\dependency-map\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "62994060a6ba2fd9e5dd74e9afc961ea92ac22d67c3cd1a29501129a2e44d9c8",
+  "tags": []
+}

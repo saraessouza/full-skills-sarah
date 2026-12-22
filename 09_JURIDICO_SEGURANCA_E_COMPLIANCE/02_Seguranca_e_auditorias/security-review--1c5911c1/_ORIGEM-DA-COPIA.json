@@ -1,0 +1,17 @@
+{
+  "name": "security-review",
+  "description": "Kimlik doğrulama eklerken, kullanıcı girdisi işlerken, secret'larla çalışırken, API endpoint'leri oluştururken veya ödeme/hassas özellikler uygularken bu skill'i kullanın. Kapsamlı güvenlik kontrol listesi ve kalıplar sağlar.",
+  "kind": "Skill",
+  "language": "tr",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/tr/skills/security-review/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: tr"
+  ],
+  "fingerprint": "1c5911c15e6ee92e73e672be89aee317a60774ad1c73bf6ba5c57af83e615f34",
+  "tags": []
+}

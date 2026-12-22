@@ -1,0 +1,17 @@
+{
+  "name": "code-tour",
+  "description": "创建 CodeTour `.tour` 文件——针对特定角色的、带有真实文件和行锚点的逐步演练。用于入职引导、架构演练、PR 演练、RCA 演练以及结构化的“解释其工作原理”请求。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/code-tour/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "e4c6bb32711eecb2f07ceada7c07e262ac064d1375459525586981ea6d96a84a",
+  "tags": []
+}

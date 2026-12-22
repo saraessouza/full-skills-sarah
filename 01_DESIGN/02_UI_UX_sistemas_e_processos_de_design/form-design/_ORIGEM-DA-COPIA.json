@@ -1,0 +1,30 @@
+{
+  "name": "form-design",
+  "description": "Design forms that minimize friction, prevent errors, and guide users to successful completion.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\form-design\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::form-design/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\form-design\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\form-design\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::form-design/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\form-design\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::form-design/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\form-design\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::form-design/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "53f7f4d99b4eb3c9236ce83515151fcd305efd44652818f08e0ef5ea52967965",
+  "tags": [
+    "Design"
+  ]
+}

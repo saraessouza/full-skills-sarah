@@ -1,0 +1,17 @@
+{
+  "name": "strategic-compact",
+  "description": "建议在逻辑间隔处手动压缩上下文，以在任务阶段中保留上下文，而非任意的自动压缩。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/strategic-compact/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "b0784c07531783223bce9e06e9caefe37bda6b7d2f5419d62b804fba5723251f",
+  "tags": []
+}

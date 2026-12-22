@@ -1,0 +1,16 @@
+{
+  "name": "create-pet",
+  "description": "Create, repair, validate, preview, upload, or activate an animated v2 pet in ChatGPT Work mode from a character idea, brand cue, or reference image. Use for new ChatGPT Pets, custom mascots, non-pixel styles, and unattached sprite sheets requiring nine animation states plus sixteen look directions. Preserve Library artifacts and Pets MCP lifecycle behavior. Exclude real pets, standalone images, and other-app pets; clarify before invoking.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\work-pets\\0.1.6\\skills\\create-pet\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "12d2a31624ee2e16f3153ffe08b48cbbf0c708eae4e77a8d7a4d20344bcfc860",
+  "tags": []
+}

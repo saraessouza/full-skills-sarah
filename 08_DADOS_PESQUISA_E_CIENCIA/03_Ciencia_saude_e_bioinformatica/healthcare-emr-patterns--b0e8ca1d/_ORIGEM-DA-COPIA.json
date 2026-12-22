@@ -1,0 +1,17 @@
+{
+  "name": "healthcare-emr-patterns",
+  "description": "電子医療記録（EMR）パターン、相互運用性、およびHL7/FHIR統合。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/healthcare-emr-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "b0e8ca1d9c064718831214886595f5f00f60577dbd5db21a9346cf89ca418e33",
+  "tags": []
+}

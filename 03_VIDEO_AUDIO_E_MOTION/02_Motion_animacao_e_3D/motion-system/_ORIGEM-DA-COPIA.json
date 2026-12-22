@@ -1,0 +1,28 @@
+{
+  "name": "motion-system",
+  "description": "Define a motion system with duration tokens, easing vocabulary, and reduced-motion handling for consistent animation across a product.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\motion-system\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::motion-system/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\motion-system\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\motion-system\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::motion-system/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\motion-system\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::motion-system/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\motion-system\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::motion-system/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "66e4d343872ee5b5164beaa127dc86cc402207705519efcec2a6fdc20e44c307",
+  "tags": []
+}

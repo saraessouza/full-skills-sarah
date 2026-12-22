@@ -1,0 +1,21 @@
+{
+  "name": "ee-adicionar-base",
+  "description": "Adiciona conteúdo à base de conhecimento de um cliente. O operador pode colar reuniões, docs, transcrições, emails — qualquer contexto sobre o cliente. Use quando o operador disser 'adicionar base', 'subir conteúdo', 'tenho uma reunião', 'colar informação do cliente'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-adicionar-base\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-adicionar-base\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-adicionar-base\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-adicionar-base\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1d1fcebd7cd6252295f091621de6ee4cdee4adf831945bc11128e96f3115192b",
+  "tags": []
+}

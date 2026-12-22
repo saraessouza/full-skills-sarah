@@ -1,0 +1,18 @@
+{
+  "name": "satori",
+  "description": "Expert guidance for Satori — Vercel's library that converts HTML and CSS to SVG, commonly used to generate dynamic OG images for Next.js and other frameworks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\vercel\\skills\\satori\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "8b1d05589d8bc792a2e47b7698b64e313f7ea8ae33621474a9a1a1f7b7f22ed7",
+  "tags": [
+    "Design"
+  ]
+}

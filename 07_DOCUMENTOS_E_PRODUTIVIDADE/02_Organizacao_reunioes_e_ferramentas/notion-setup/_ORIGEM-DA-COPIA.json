@@ -1,0 +1,16 @@
+{
+  "name": "notion-setup",
+  "description": "Set up Notion so your agents can remember your preferences, find your work, and pick up where you left off.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\notion\\3.0.9\\skills\\notion-setup\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "bf6d8eeb24e9c718613d0af96746bebdbf1a40750cf893c59065e29751509783",
+  "tags": []
+}

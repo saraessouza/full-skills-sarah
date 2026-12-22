@@ -1,0 +1,34 @@
+{
+  "name": "jobs-to-be-done",
+  "description": "Map user Jobs-to-Be-Done with functional, emotional, and social dimensions plus outcome expectations. Use when reframing product decisions around user motivations rather than features.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\jobs-to-be-done\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::jobs-to-be-done/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\jobs-to-be-done\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\design-research\\skills\\jobs-to-be-done\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\jobs-to-be-done\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::jobs-to-be-done/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\design-research\\skills\\jobs-to-be-done\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\jobs-to-be-done\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::jobs-to-be-done/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\design-research\\skills\\jobs-to-be-done\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\jobs-to-be-done\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::jobs-to-be-done/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "32ed17db8bdbc1eb6148f8ddba4db4e0e63df35273214d6c8b682856d6f53450",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

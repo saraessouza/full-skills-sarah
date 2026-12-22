@@ -1,0 +1,16 @@
+{
+  "name": "report-to-pdf",
+  "description": "Narrow conversion skill. Invoke only when the user explicitly asks to convert an existing Data Analytics report, dashboard, or inline chart export into a PDF artifact.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\data-analytics\\skills\\build-report\\report-to-pdf\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "dcf8a2e4fd0c9df91fb9d14479a3ac0019ee5e30b2fe9807683a03b85b2deb6c",
+  "tags": []
+}

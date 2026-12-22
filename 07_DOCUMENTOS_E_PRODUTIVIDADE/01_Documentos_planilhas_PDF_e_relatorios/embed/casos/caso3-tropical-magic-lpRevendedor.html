@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aumente as vendas com o mix Tropical & Magic | Seja Revendedor</title>
+<meta name="description" content="Portfólio completo de bebidas Tropical & Magic para adegas, distribuidoras, bares e supermercados. Mais giro, mais margem, mais lucro.">
+<meta property="og:title" content="Aumente as vendas do seu estabelecimento com o mix Tropical & Magic">
+<meta property="og:description" content="Licores, gins e bebidas pensados para impulsionar o giro do seu comércio. +200 adegas parceiras já vendem mais com a gente.">
+<meta property="og:image" content="../bannersTropical/bg2.jpg">
+<meta property="og:type" content="website">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  @font-face { font-family: 'JUST Sans'; src: url('../fonts/JUST%20Sans%20Regular.otf') format('opentype'); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'JUST Sans'; src: url('../fonts/JUST%20Sans%20ExBold.otf') format('opentype'); font-weight: 800; font-style: normal; font-display: swap; }
+
+  :root {
+    --brand-red: #B8362E;
+    --brand-red-deep: #8C2620;
+    --brand-red-darker: #5C1814;
+    --brand-red-light: #D94A40;
+    --brand-gold: #B8893A;
+    --brand-yellow: #F2C94C;
+    --brand-cream: #F4EDDD;
+    --brand-paper: #FAF6EC;
+    --brand-coral: #FF6B5C;
+    --brand-blush: #FFE2DC;
+    --brand-ink: #1F1410;
+    --brand-ink-soft: #5C4938;
+    --brand-claret: #7E1F19;
+  }
+
+  * { -webkit-font-smoothing: antialiased; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'JUST Sans', 'Manrope', sans-serif;
+    color: var(--brand-ink);
+    background: var(--brand-paper);
+    overflow-x: hidden;
+  }
+
+  .font-display { font-family: 'JUST Sans', 'Manrope', sans-serif; font-weight: 800; letter-spacing: -0.03em; line-height: 0.92; }
+  .font-body { font-weight: 400; }
+  .text-brand { color: var(--brand-red); }
+  .text-gold { color: var(--brand-gold); }
+  .text-cream { color: var(--brand-cream); }
+  .text-ink-soft { color: var(--brand-ink-soft); }
+  .bg-brand { background-color: var(--brand-red); }
+  .bg-brand-deep { background-color: var(--brand-red-deep); }
+  .bg-cream { background-color: var(--brand-cream); }
+  .bg-paper { background-color: var(--brand-paper); }
+  .bg-coral { background-color: var(--brand-coral); }
+  .bg-blush { background-color: var(--brand-blush); }
+  .bg-yellow { background-color: var(--brand-yellow); }
+
+  /* ============ CTA ============ */
+  .btn-cta {
+    background: var(--brand-red);
+    color: #fff;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    transition: all 0.2s ease;
+    box-shadow: 0 6px 0 var(--brand-red-deep), 0 14px 28px rgba(184,54,46,0.3);
+    position: relative;
+    overflow: hidden;
+  }
+  .btn-cta::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.25) 50%, transparent 100%);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+  }
+  .btn-cta:hover { transform: translateY(2px); box-shadow: 0 4px 0 var(--brand-red-deep), 0 8px 16px rgba(184,54,46,0.35); }
+  .btn-cta:hover::before { transform: translateX(100%); }
+  .btn-cta:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--brand-red-deep); }
+
+  .btn-yellow {
+    background: var(--brand-yellow);
+    color: var(--brand-ink);
+    font-weight: 800;
+    box-shadow: 0 6px 0 #B89220, 0 14px 28px rgba(242,201,76,0.4);
+    transition: all 0.2s ease;
+  }
+  .btn-yellow:hover { transform: translateY(2px); box-shadow: 0 4px 0 #B89220; }
+
+  /* ============ TICKER ============ */
+  .ticker {
+    background: var(--brand-ink);
+    color: var(--brand-cream);
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 14px 0;
+    border-bottom: 2px solid var(--brand-gold);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  .ticker-content {
+    display: inline-block;
+    animation: scroll 42s linear infinite;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    font-size: 13px;
+    text-transform: uppercase;
+  }
+  .ticker-content span { color: var(--brand-yellow); margin: 0 18px; font-weight: 400; }
+  .ticker-content .star { color: var(--brand-yellow); font-size: 16px; }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* ============ HERO ============ */
+  .hero-bg {
+    background-color: var(--brand-red-darker);
+    background-image:
+      linear-gradient(135deg, rgba(42,14,10,0.94) 0%, rgba(92,24,20,0.86) 50%, rgba(140,38,32,0.9) 100%),
+      url('../bannersTropical/bg2.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+  .hero-grain {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(circle at 1px 1px, rgba(244,237,221,0.06) 1px, transparent 0);
+    background-size: 32px 32px;
+    pointer-events: none;
+  }
+  .hero-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    pointer-events: none;
+    z-index: 1;
+  }
+  .blob-gold { width: 500px; height: 500px; background: rgba(184,137,58,0.35); top: -120px; left: -100px; }
+  .blob-coral { width: 600px; height: 600px; background: rgba(217,74,64,0.35); bottom: -180px; right: -150px; }
+
+  /* Splash atrás do produto no hero — usando SVG inline via CSS mask */
+  .product-splash {
+    position: relative;
+    display: inline-block;
+  }
+  .product-splash::before {
+    content: '';
+    position: absolute;
+    inset: -20%;
+    background: radial-gradient(circle, var(--brand-yellow) 0%, var(--brand-coral) 45%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(2px);
+    z-index: 0;
+    animation: pulse-soft 4s ease-in-out infinite;
+  }
+  .product-splash img { position: relative; z-index: 1; }
+
+  @keyframes pulse-soft {
+    0%, 100% { transform: scale(1); opacity: 0.85; }
+    50% { transform: scale(1.05); opacity: 1; }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(var(--rot, 0deg)); }
+    50% { transform: translateY(-12px) rotate(var(--rot, 0deg)); }
+  }
+  .floating { animation: float 5s ease-in-out infinite; }
+  .floating-slow { animation: float 8s ease-in-out infinite; }
+
+  /* Decorative dots / fruit elements */
+  .dot {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  /* ============ FORM ============ */
+  .form-card {
+    background: #FFFDF7;
+    border: 2px solid var(--brand-yellow);
+    border-radius: 24px;
+    box-shadow:
+      0 30px 60px rgba(31,20,16,0.35),
+      0 0 0 6px rgba(255,255,255,0.04),
+      inset 0 1px 0 rgba(255,255,255,0.5);
+    position: relative;
+    z-index: 10;
+  }
+
+  .form-input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1.5px solid #E5DCC4;
+    border-radius: 12px;
+    background: #fff;
+    font-family: 'JUST Sans', 'Manrope', sans-serif;
+    font-size: 15px;
+    color: var(--brand-ink);
+    transition: all 0.2s ease;
+  }
+  .form-input:focus { outline: none; border-color: var(--brand-red); box-shadow: 0 0 0 4px rgba(184,54,46,0.12); }
+  .form-input.invalid { border-color: #D94A40; background: #FFF5F4; }
+  .form-input.valid { border-color: #2D7A4F; }
+
+  .form-label { font-size: 13px; font-weight: 800; color: var(--brand-ink); margin-bottom: 6px; display: block; letter-spacing: 0.02em; text-transform: uppercase; }
+  .form-help { font-size: 12px; color: var(--brand-ink-soft); margin-top: 4px; }
+  .form-error { font-size: 12px; color: #B8362E; margin-top: 4px; font-weight: 700; display: none; }
+
+  .radio-pill, .check-pill {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 1.5px solid #E5DCC4;
+    border-radius: 12px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.15s ease;
+  }
+  .radio-pill:hover, .check-pill:hover { border-color: var(--brand-red); background: #FFF8F1; transform: translateY(-1px); }
+  .radio-pill input, .check-pill input { accent-color: var(--brand-red); }
+  .radio-pill.selected, .check-pill.selected { border-color: var(--brand-red); background: #FFF1EF; box-shadow: 0 0 0 3px rgba(184,54,46,0.08); }
+
+  .step { display: none; animation: fadeIn 0.35s ease; }
+  .step.active { display: block; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+  .progress-track { height: 6px; background: #EFE3C4; border-radius: 999px; overflow: hidden; }
+  .progress-fill { height: 100%; background: linear-gradient(90deg, var(--brand-red), var(--brand-yellow)); transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1); border-radius: 999px; }
+
+  /* ============ SEAL ============ */
+  .seal {
+    background: var(--brand-yellow);
+    color: var(--brand-ink);
+    border-radius: 50%;
+    width: 130px; height: 130px;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center;
+    font-weight: 800;
+    font-size: 11px;
+    line-height: 1.2;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transform: rotate(-10deg);
+    box-shadow: 0 10px 24px rgba(31,20,16,0.3);
+    padding: 12px;
+    border: 3px dashed var(--brand-ink);
+  }
+
+  /* ============ MARQUEE BIG ============ */
+  .marquee-big {
+    background: var(--brand-red);
+    color: var(--brand-cream);
+    overflow: hidden;
+    padding: 22px 0;
+    border-top: 3px solid var(--brand-yellow);
+    border-bottom: 3px solid var(--brand-yellow);
+  }
+  .marquee-big-content {
+    display: inline-block;
+    white-space: nowrap;
+    animation: scroll 28s linear infinite;
+    font-family: 'JUST Sans', sans-serif;
+    font-weight: 800;
+    font-size: clamp(24px, 3.6vw, 40px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .marquee-big-content span.star { color: var(--brand-yellow); margin: 0 30px; }
+  .marquee-big-content em { font-style: normal; color: var(--brand-yellow); }
+
+  /* ============ SECTION WAVES ============ */
+  .wave-divider { display: block; width: 100%; height: 60px; }
+
+  /* ============ PRODUCT CARDS ============ */
+  .product-card {
+    position: relative;
+    border-radius: 24px;
+    padding: 32px 24px 28px;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    overflow: hidden;
+  }
+  .product-card:hover { transform: translateY(-8px); box-shadow: 0 30px 60px rgba(31,20,16,0.15); }
+  .product-card .blob {
+    position: absolute;
+    width: 80%; aspect-ratio: 1; border-radius: 50%;
+    top: 8%; left: 10%;
+    z-index: 0;
+    filter: blur(2px);
+    opacity: 0.85;
+  }
+  .product-card .product-img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+  }
+  .product-card:hover .product-img { transform: scale(1.05) rotate(-2deg); }
+
+  .pc-bem-casado { background: #FFE2DC; }
+  .pc-bem-casado .blob { background: radial-gradient(circle, #FF8B7A 0%, #FFB0A4 70%); }
+  .pc-lillith { background: #FCE4F0; }
+  .pc-lillith .blob { background: radial-gradient(circle, #FF6F9E 0%, #FFB0CC 70%); }
+  .pc-gin { background: #E0EEF5; }
+  .pc-gin .blob { background: radial-gradient(circle, #4DA9C9 0%, #A0D2E5 70%); }
+  .pc-mix { background: #FFF1D6; }
+  .pc-mix .blob { background: radial-gradient(circle, #F2C94C 0%, #F8DE85 70%); }
+
+  .pc-tag {
+    position: absolute;
+    top: 16px; left: 16px;
+    z-index: 3;
+    background: var(--brand-red);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 5px 12px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  }
+  .pc-tag.launch { background: var(--brand-ink); }
+
+  .pc-pill {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    background: rgba(31,20,16,0.08);
+    padding: 5px 10px;
+    border-radius: 999px;
+    color: var(--brand-ink);
+  }
+
+  /* ============ STATS / NUMBERS ============ */
+  .stat-card {
+    position: relative;
+    padding: 28px 24px;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+  .stat-card:hover { transform: translateY(-4px); }
+  .stat-num {
+    font-family: 'JUST Sans', sans-serif;
+    font-weight: 800;
+    font-size: clamp(44px, 6vw, 72px);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+  }
+
+  /* ============ DEGUSTAÇÃO SECTION ============ */
+  .gold-section {
+    background: linear-gradient(135deg, #F2C94C 0%, #E5A52B 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .gold-section::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image: radial-gradient(circle at 1px 1px, rgba(31,20,16,0.06) 1px, transparent 0);
+    background-size: 24px 24px;
+    pointer-events: none;
+  }
+
+  /* ============ FINAL CTA ============ */
+  .final-cta-bg {
+    background: var(--brand-red-darker);
+    background-image:
+      radial-gradient(ellipse at 30% 30%, rgba(184,137,58,0.4) 0%, transparent 50%),
+      radial-gradient(ellipse at 70% 70%, rgba(217,74,64,0.4) 0%, transparent 55%),
+      linear-gradient(135deg, var(--brand-red-darker) 0%, var(--brand-red-deep) 50%, var(--brand-red) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* ============ STICKER / FLOATING BADGE ============ */
+  .sticker {
+    position: absolute;
+    background: var(--brand-yellow);
+    color: var(--brand-ink);
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    box-shadow: 0 8px 20px rgba(31,20,16,0.18);
+    z-index: 10;
+  }
+
+  /* ============ CHECK ITEM ============ */
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .check-item .icon {
+    flex-shrink: 0;
+    width: 28px; height: 28px;
+    background: var(--brand-yellow);
+    color: var(--brand-ink);
+    border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 800;
+    font-size: 14px;
+  }
+
+  /* ============ MOBILE STICKY CTA ============ */
+  .mobile-sticky-cta {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: #fff;
+    border-top: 3px solid var(--brand-red);
+    padding: 12px 16px;
+    box-shadow: 0 -8px 24px rgba(31,20,16,0.15);
+    z-index: 60;
+  }
+  @media (min-width: 1024px) { .mobile-sticky-cta { display: none; } }
+
+  /* ============ SECTION META ============ */
+  .section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--brand-red);
+    background: rgba(184,54,46,0.08);
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(184,54,46,0.2);
+  }
+  .section-eyebrow.on-dark {
+    color: var(--brand-yellow);
+    background: rgba(242,201,76,0.12);
+    border-color: rgba(242,201,76,0.3);
+  }
+  .section-eyebrow.on-gold {
+    color: var(--brand-red-darker);
+    background: rgba(31,20,16,0.1);
+    border-color: rgba(31,20,16,0.15);
+  }
+
+  /* ============ SCROLL REVEAL ============ */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ============ STARS ============ */
+  .star-cluster {
+    display: inline-flex;
+    gap: 2px;
+    color: var(--brand-yellow);
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ TICKER TOPO ============ -->
+<div class="ticker" role="banner">
+  <div class="ticker-content">
+    <span class="star">★</span> <strong>EXCLUSIVO PARA COMÉRCIOS</strong> <span>·</span> Adegas <span>·</span> Distribuidoras <span>·</span> Atacadistas <span>·</span> Supermercados <span>·</span> Bares <span>·</span> Restaurantes <span>·</span> Casas Noturnas <span>·</span> Empórios <span>·</span> Conveniências <span class="star">★</span>
+    <strong>EXCLUSIVO PARA COMÉRCIOS</strong> <span>·</span> Adegas <span>·</span> Distribuidoras <span>·</span> Atacadistas <span>·</span> Supermercados <span>·</span> Bares <span>·</span> Restaurantes <span>·</span> Casas Noturnas <span>·</span> Empórios <span>·</span> Conveniências <span class="star">★</span>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="hero-bg relative overflow-hidden">
+  <div class="hero-grain"></div>
+  <div class="hero-blob blob-gold"></div>
+  <div class="hero-blob blob-coral"></div>
+
+  <!-- Floating decorative dots -->
+  <div class="dot" style="background: var(--brand-yellow); width: 14px; height: 14px; top: 12%; left: 8%; opacity: 0.85;"></div>
+  <div class="dot" style="background: var(--brand-coral); width: 22px; height: 22px; top: 30%; right: 6%; opacity: 0.7;"></div>
+  <div class="dot" style="background: var(--brand-yellow); width: 10px; height: 10px; bottom: 22%; left: 14%; opacity: 0.75;"></div>
+  <div class="dot" style="background: #fff; width: 8px; height: 8px; bottom: 18%; right: 18%; opacity: 0.5;"></div>
+
+  <div class="relative max-w-7xl mx-auto px-5 md:px-8 lg:px-12 pt-10 lg:pt-14 pb-14 lg:pb-24" style="z-index: 5;">
+
+    <!-- Top nav -->
+    <div class="flex items-center justify-between mb-10 lg:mb-16">
+      <img src="../logo/tropicalBranco.png" alt="Tropical & Magic" class="h-12 lg:h-16 w-auto">
+      <a href="#cadastro" class="hidden lg:inline-flex items-center gap-2 text-white/95 hover:text-yellow-300 text-xs font-bold tracking-[0.16em] uppercase border border-white/25 hover:border-yellow-300 rounded-full px-6 py-3 transition">
+        Quero Revender →
+      </a>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+      <!-- LEFT: Headline -->
+      <div class="lg:col-span-7 text-white relative">
+
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 rounded-full px-4 py-2 mb-6">
+          <span class="w-2 h-2 rounded-full bg-yellow-300 animate-pulse"></span>
+          <span class="text-[11px] font-bold tracking-[0.18em] text-white/95 uppercase">Programa de Revendedores B2B · 2026</span>
+        </div>
+
+        <h1 class="font-display text-[36px] leading-[0.94] sm:text-[44px] lg:text-[64px] lg:leading-[0.92] mb-6 lg:mb-8">
+          <span style="color: var(--brand-yellow);">Aumente as vendas<br>do seu estabelecimento</span><br>
+          <span class="text-white/95">com o mix completo<br>de bebidas</span>
+          <span class="relative inline-block">
+            <span class="relative z-10" style="color: var(--brand-yellow);">Tropical &amp; Magic</span>
+            <svg class="absolute -bottom-2 left-0 w-full" height="14" viewBox="0 0 380 14" fill="none" style="z-index:0;">
+              <path d="M2 8 Q 95 2, 190 8 T 378 7" stroke="#F2C94C" stroke-width="4" stroke-linecap="round" fill="none"/>
+            </svg>
+          </span>
+        </h1>
+
+        <p class="text-base lg:text-xl leading-[1.55] text-white/85 max-w-2xl mb-8">
+          Você terá acesso a um portfólio de bebidas criado para
+          <strong class="text-white">aumentar o giro do seu estoque, melhorar sua margem de lucro e colocar mais dinheiro na operação.</strong>
+          Preencha o formulário ao lado para continuar!
+        </p>
+
+        <!-- Stats inline -->
+        <div class="grid grid-cols-3 gap-4 lg:gap-8 mb-8 max-w-xl">
+          <div class="border-l-2 border-yellow-300 pl-4">
+            <div class="font-display text-3xl lg:text-5xl" style="color: var(--brand-yellow);">+200</div>
+            <div class="text-[11px] lg:text-xs text-white/75 mt-2 font-bold uppercase tracking-wider leading-tight">Adegas parceiras</div>
+          </div>
+          <div class="border-l-2 border-yellow-300 pl-4">
+            <div class="font-display text-3xl lg:text-5xl" style="color: var(--brand-yellow);">70%</div>
+            <div class="text-[11px] lg:text-xs text-white/75 mt-2 font-bold uppercase tracking-wider leading-tight">Doce de leite real</div>
+          </div>
+          <div class="border-l-2 border-yellow-300 pl-4">
+            <div class="font-display text-3xl lg:text-5xl" style="color: var(--brand-yellow);">1°</div>
+            <div class="text-[11px] lg:text-xs text-white/75 mt-2 font-bold uppercase tracking-wider leading-tight">No Atacadão</div>
+          </div>
+        </div>
+
+        <!-- Floating bottle composition mobile/below text -->
+        <div class="lg:hidden relative h-48 mb-6">
+          <div class="product-splash absolute" style="width: 140px; bottom: 0; left: 50%; transform: translateX(-50%);">
+            <img src="../imgToSite/bemCasado/06/frente.png" alt="" class="w-full">
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="lg:col-span-5 relative">
+
+        <!-- Floating product BG visible behind form on desktop -->
+        <div class="hidden lg:block absolute -left-40 top-1/2 -translate-y-1/2 w-64 floating-slow pointer-events-none" style="z-index: 1;">
+          <div class="product-splash">
+            <img src="../imgToSite/bemCasado/06/com copo.png" alt="" class="w-full opacity-95">
+          </div>
+        </div>
+
+        <div id="cadastro" class="form-card p-6 lg:p-7 relative">
+
+          <!-- Selo flutuante -->
+          <div class="hidden lg:flex absolute -top-10 -right-8 z-20 floating">
+            <div class="seal">+1 Pallet<br>=<br>Degustação<br>Grátis</div>
+          </div>
+
+          <div class="mb-5">
+            <div class="text-[10px] font-bold tracking-[0.2em] uppercase mb-2" style="color: var(--brand-red);">★ Cadastro B2B</div>
+            <h2 class="font-display text-2xl lg:text-[30px] leading-[0.95]" style="color: var(--brand-ink);">Fale com nosso<br>time comercial</h2>
+            <p class="text-sm text-ink-soft mt-2 font-medium">Resposta em até <strong>2 minutos</strong> via WhatsApp.</p>
+          </div>
+
+          <!-- Progress -->
+          <div class="mb-5">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-ink-soft">Etapa <span id="step-current">1</span>/6</span>
+              <span id="step-label" class="text-[10px] font-bold uppercase tracking-[0.16em] text-brand">Dados de contato</span>
+            </div>
+            <div class="progress-track">
+              <div id="progress-fill" class="progress-fill" style="width: 16.66%"></div>
+            </div>
+          </div>
+
+          <form id="lead-form" novalidate>
+
+            <div class="step active" data-step="1">
+              <div class="mb-3">
+                <label class="form-label" for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" class="form-input" placeholder="Seu nome completo" required>
+                <div class="form-error" data-error="nome">Informe seu nome completo</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="whatsapp">WhatsApp</label>
+                <input type="tel" id="whatsapp" name="whatsapp" class="form-input" placeholder="(00) 00000-0000" maxlength="15" required>
+                <div class="form-error" data-error="whatsapp">Informe um WhatsApp válido</div>
+              </div>
+              <div class="mb-2">
+                <label class="form-label" for="email">E-mail profissional</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="seu@email.com.br" required>
+                <div class="form-error" data-error="email">Informe um e-mail válido</div>
+              </div>
+            </div>
+
+            <div class="step" data-step="2">
+              <div class="mb-2">
+                <label class="form-label">Você compra para consumo próprio ou para revenda?</label>
+                <div class="grid gap-2 mt-3">
+                  <label class="radio-pill"><input type="radio" name="finalidade" value="consumo"> Consumo próprio</label>
+                  <label class="radio-pill"><input type="radio" name="finalidade" value="revenda"> Para revenda</label>
+                </div>
+                <div class="form-error" data-error="finalidade">Selecione uma opção</div>
+              </div>
+            </div>
+
+            <div class="step" data-step="3">
+              <div class="mb-2">
+                <label class="form-label">Tipo do seu estabelecimento</label>
+                <div class="grid grid-cols-2 gap-2 mt-3">
+                  <label class="radio-pill"><input type="radio" name="tipo" value="adega"> Adega</label>
+                  <label class="radio-pill"><input type="radio" name="tipo" value="emporio"> Empório</label>
+                  <label class="radio-pill"><input type="radio" name="tipo" value="restaurante"> Restaurante</label>
+                  <label class="radio-pill"><input type="radio" name="tipo" value="bar"> Bar</label>
+                  <label class="radio-pill"><input type="radio" name="tipo" value="casa-noturna"> Casa Noturna</label>
+                  <label class="radio-pill"><input type="radio" name="tipo" value="distribuidor"> Distribuidor</label>
+                  <label class="radio-pill"><input type="radio" name="tipo" value="atacadista"> Atacadista</label>
+                  <label class="radio-pill"><input type="radio" name="tipo" value="conveniencia"> Conveniência</label>
+                  <label class="radio-pill"><input type="radio" name="tipo" value="supermercado"> Supermercado</label>
+                  <label class="radio-pill"><input type="radio" name="tipo" value="outro"> Outro</label>
+                  <label class="radio-pill col-span-2"><input type="radio" name="tipo" value="sem-estabelecimento"> Não tenho estabelecimento</label>
+                </div>
+                <div class="form-error" data-error="tipo">Selecione uma opção</div>
+              </div>
+            </div>
+
+            <div class="step" data-step="4">
+              <label class="form-label" for="estabelecimento">Nome do seu estabelecimento</label>
+              <input type="text" id="estabelecimento" name="estabelecimento" class="form-input" placeholder="Razão social ou nome fantasia">
+              <div class="form-error" data-error="estabelecimento">Informe o nome do estabelecimento</div>
+            </div>
+
+            <div class="step" data-step="5">
+              <label class="form-label">Seu cargo no estabelecimento</label>
+              <div class="grid gap-2 mt-3">
+                <label class="radio-pill"><input type="radio" name="cargo" value="socio"> Sócio(a)</label>
+                <label class="radio-pill"><input type="radio" name="cargo" value="dono"> Dono(a)</label>
+                <label class="radio-pill"><input type="radio" name="cargo" value="gerente"> Gerente</label>
+                <label class="radio-pill"><input type="radio" name="cargo" value="proprietario"> Proprietário(a)</label>
+                <label class="radio-pill"><input type="radio" name="cargo" value="diretor"> Diretor(a)</label>
+              </div>
+              <div class="form-error" data-error="cargo">Selecione uma opção</div>
+            </div>
+
+            <div class="step" data-step="6">
+              <label class="form-label" for="cnpj">CNPJ da empresa</label>
+              <input type="text" id="cnpj" name="cnpj" class="form-input" placeholder="00.000.000/0000-00" maxlength="18">
+              <div class="form-help">Validação automática via Receita Federal.</div>
+              <div class="form-error" data-error="cnpj">CNPJ inválido ou inativo</div>
+              <div id="cnpj-status" class="text-xs font-semibold mt-2"></div>
+            </div>
+
+            <div class="flex items-center gap-3 mt-6">
+              <button type="button" id="btn-back" class="hidden text-sm font-bold text-ink-soft hover:text-brand transition py-3 px-4">← Voltar</button>
+              <button type="button" id="btn-next" class="btn-cta flex-1 rounded-full py-4 text-[14px] uppercase tracking-wider">Continuar →</button>
+              <button type="submit" id="btn-submit" class="btn-cta flex-1 rounded-full py-4 text-[13px] uppercase tracking-wider hidden">Quero revender Tropical &amp; Magic!</button>
+            </div>
+
+            <p class="text-[11px] text-ink-soft mt-4 leading-relaxed text-center">
+              🔒 Seus dados são usados apenas para o atendimento comercial.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wave divider bottom -->
+  <svg class="wave-divider absolute bottom-0 left-0" viewBox="0 0 1440 60" preserveAspectRatio="none" style="z-index: 4;">
+    <path d="M0,30 C240,0 480,60 720,30 C960,0 1200,60 1440,30 L1440,60 L0,60 Z" fill="#F4EDDD"/>
+  </svg>
+</section>
+
+<!-- ============ MARQUEE BIG ============ -->
+<div class="marquee-big">
+  <div class="marquee-big-content">
+    Mais giro <span class="star">✦</span> Mais margem <span class="star">✦</span> Mais lucro <span class="star">✦</span>
+    <em>Mix completo</em> <span class="star">✦</span> Mais giro <span class="star">✦</span> Mais margem <span class="star">✦</span> Mais lucro <span class="star">✦</span>
+    <em>Mix completo</em> <span class="star">✦</span> Mais giro <span class="star">✦</span> Mais margem <span class="star">✦</span> Mais lucro <span class="star">✦</span>
+  </div>
+</div>
+
+<!-- ============ DOBRA 2 — MIX DE PRODUTOS ============ -->
+<section id="produtos" class="bg-cream py-20 lg:py-28 relative overflow-hidden">
+
+  <!-- Decorative dots -->
+  <div class="dot" style="background: var(--brand-red); width: 12px; height: 12px; top: 8%; right: 12%; opacity: 0.4;"></div>
+  <div class="dot" style="background: var(--brand-gold); width: 18px; height: 18px; top: 50%; left: 4%; opacity: 0.35;"></div>
+  <div class="dot" style="background: var(--brand-coral); width: 10px; height: 10px; bottom: 12%; right: 8%; opacity: 0.5;"></div>
+
+  <div class="max-w-7xl mx-auto px-5 md:px-8 lg:px-12">
+
+    <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 mb-14 lg:mb-20">
+      <div class="lg:col-span-7">
+        <div class="section-eyebrow mb-5">✦ Portfólio</div>
+        <h2 class="font-display text-[30px] leading-[0.98] lg:text-[50px] lg:leading-[0.96]" style="color: var(--brand-ink);">
+          Enquanto seus concorrentes<br>
+          <span class="relative inline-block">
+            <span class="relative z-10" style="color: var(--brand-red);">brigam por preço</span>
+            <span class="absolute bottom-1 left-0 w-full h-3 lg:h-5" style="background: var(--brand-yellow); opacity: 0.5; z-index: 0;"></span>
+          </span><br>
+          e ficam com bebidas paradas no estoque…
+        </h2>
+      </div>
+      <div class="lg:col-span-5 lg:pt-8">
+        <p class="text-lg lg:text-2xl leading-[1.45]" style="color: var(--brand-ink-soft);">
+          Seu comércio terá um <strong style="color: var(--brand-ink);">mix de alta demanda, fácil giro no balcão e aumento do valor de vendas.</strong>
+        </p>
+        <p class="text-sm lg:text-base text-ink-soft font-bold uppercase tracking-widest mt-6 inline-flex items-center gap-2">
+          <span style="color: var(--brand-red);">→</span> Veja os destaques do nosso portfólio
+        </p>
+      </div>
+    </div>
+
+    <!-- Grid de produtos -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+
+      <!-- Bem Casado -->
+      <div class="product-card pc-bem-casado">
+        <span class="pc-tag">★ Destaque</span>
+        <div class="blob"></div>
+        <img src="../imgToSite/bemCasado/06/frente.png" alt="Licor Bem Casado" class="product-img floating">
+        <div class="relative z-10 mt-2">
+          <div class="pc-pill mb-3">9 sabores · 1L</div>
+          <h3 class="font-display text-[26px] leading-[0.95]" style="color: var(--brand-red-darker);">Licor<br>Bem Casado</h3>
+          <p class="text-sm leading-relaxed mt-3" style="color: var(--brand-ink-soft);">
+            O <strong style="color: var(--brand-ink);">"licor da vaquinha"</strong>, que chama a atenção, é fácil de vender e tem alta saída em adegas.
+          </p>
+        </div>
+      </div>
+
+      <!-- Lillith -->
+      <div class="product-card pc-lillith">
+        <div class="blob"></div>
+        <img src="../imgToSite/licorTropical/01/licor-lillith-morango-e-tequila-com-copo-1x1.png" alt="Licor Lillith" class="product-img floating-slow">
+        <div class="relative z-10 mt-2">
+          <div class="pc-pill mb-3">Especial · 750ml</div>
+          <h3 class="font-display text-[26px] leading-[0.95]" style="color: var(--brand-red-darker);">Licor<br>Lillith</h3>
+          <p class="text-sm leading-relaxed mt-3" style="color: var(--brand-ink-soft);">
+            Bebida exclusiva para <strong style="color: var(--brand-ink);">diversificar o estoque e vender por um valor maior.</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- Gin Fulls -->
+      <div class="product-card pc-gin">
+        <span class="pc-tag launch">🔥 Lançamento</span>
+        <div class="blob"></div>
+        <img src="../imgToSite/ginFulls/01/fulls-gin-melancia-com-copo.png" alt="Gin Fulls" class="product-img floating">
+        <div class="relative z-10 mt-2">
+          <div class="pc-pill mb-3">6 sabores · 980ml</div>
+          <h3 class="font-display text-[26px] leading-[0.95]" style="color: var(--brand-red-darker);">Gin<br>Fulls</h3>
+          <p class="text-sm leading-relaxed mt-3" style="color: var(--brand-ink-soft);">
+            Feito para o copão, <strong style="color: var(--brand-ink);">acompanha a tendência e tem saída rápida</strong> no balcão.
+          </p>
+        </div>
+      </div>
+
+      <!-- Linha completa -->
+      <div class="product-card pc-mix">
+        <div class="blob"></div>
+        <div class="relative z-10" style="aspect-ratio:1; display:flex; align-items:center; justify-content:center;">
+          <img src="../imgToSite/bemCasado/02/frente.png" alt="" class="absolute h-[78%] floating-slow" style="left: 4%; transform: rotate(-8deg);">
+          <img src="../imgToSite/bemCasado/04/frente.png" alt="" class="relative h-[88%] floating z-10">
+          <img src="../imgToSite/bemCasado/07/frente.png" alt="" class="absolute h-[78%] floating-slow" style="right: 4%; transform: rotate(8deg);">
+        </div>
+        <div class="relative z-10 mt-2">
+          <div class="pc-pill mb-3">Portfólio completo</div>
+          <h3 class="font-display text-[26px] leading-[0.95]" style="color: var(--brand-red-darker);">Linha<br>completa</h3>
+          <p class="text-sm leading-relaxed mt-3" style="color: var(--brand-ink-soft);">
+            <strong style="color: var(--brand-ink);">Enorme variedade</strong> que amplia suas opções, destaca seu estabelecimento e aumenta sua margem.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-14 lg:mt-20">
+      <a href="#cadastro" class="btn-cta inline-block rounded-full px-10 lg:px-16 py-5 lg:py-6 text-base lg:text-xl uppercase tracking-wider">
+        Quero esse mix no meu estoque →
+      </a>
+      <p class="text-xs lg:text-sm text-ink-soft mt-4 font-bold uppercase tracking-widest">★ 60 segundos para se cadastrar</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOBRA 3 — AUTORIDADE (CORAL BLOCK) ============ -->
+<section id="autoridade" class="py-20 lg:py-28 relative overflow-hidden" style="background: linear-gradient(180deg, #FFE2DC 0%, #FFC9BD 100%);">
+
+  <!-- Decorative big shapes -->
+  <div class="absolute -top-20 -right-20 w-80 h-80 rounded-full opacity-50 pointer-events-none" style="background: radial-gradient(circle, #FF8B7A 0%, transparent 70%);"></div>
+  <div class="absolute -bottom-20 -left-20 w-80 h-80 rounded-full opacity-40 pointer-events-none" style="background: radial-gradient(circle, var(--brand-yellow) 0%, transparent 70%);"></div>
+
+  <div class="max-w-7xl mx-auto px-5 md:px-8 lg:px-12 relative">
+
+    <div class="grid lg:grid-cols-12 gap-8 mb-14">
+      <div class="lg:col-span-8">
+        <div class="section-eyebrow mb-5">✦ Por que escolher</div>
+        <h2 class="font-display text-[30px] leading-[0.98] lg:text-[50px] lg:leading-[0.96]" style="color: var(--brand-red-darker);">
+          Por que a <span style="color: var(--brand-red);">Tropical &amp; Magic</span><br>
+          é a escolha ideal para<br>o seu negócio?
+        </h2>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
+
+      <div class="stat-card bg-white rounded-3xl shadow-sm">
+        <div class="stat-num text-brand">+200</div>
+        <div class="font-display text-xl mt-3 mb-2" style="color: var(--brand-ink);">Adegas parceiras</div>
+        <p class="text-sm leading-relaxed text-ink-soft">Mais de 200 adegas já vendem mais com o nosso portfólio.</p>
+      </div>
+
+      <div class="stat-card rounded-3xl shadow-sm" style="background: var(--brand-red); color: #fff;">
+        <div class="text-5xl lg:text-6xl mb-2">🛒</div>
+        <div class="stat-num" style="color: var(--brand-yellow); font-size: clamp(28px, 4vw, 44px); line-height: 1;">Atacadão</div>
+        <div class="font-display text-lg mt-3 mb-2 text-white">Presença em grandes redes</div>
+        <p class="text-sm leading-relaxed text-white/85">Marca presente em uma das maiores redes do país, o Atacadão.</p>
+      </div>
+
+      <div class="stat-card bg-white rounded-3xl shadow-sm">
+        <div class="text-5xl lg:text-6xl mb-2">🏭</div>
+        <div class="font-display text-xl mt-3 mb-2" style="color: var(--brand-ink);">Fabricação própria</div>
+        <p class="text-sm leading-relaxed text-ink-soft">Produção própria, garantindo controle e qualidade em todos os lotes.</p>
+      </div>
+
+      <div class="stat-card rounded-3xl shadow-sm" style="background: var(--brand-ink); color: #fff;">
+        <div class="stat-num" style="color: var(--brand-yellow);">70%</div>
+        <div class="font-display text-xl mt-3 mb-2 text-white">Doce de leite real</div>
+        <p class="text-sm leading-relaxed text-white/85">Composição feita por 70% de doce de leite — não por essências artificiais.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOBRA 4 — DEGUSTAÇÃO (GOLD BLOCK) ============ -->
+<section id="degustacao" class="gold-section py-20 lg:py-32 relative">
+
+  <!-- Floating stickers -->
+  <div class="sticker hidden lg:flex" style="top: 8%; left: 8%; transform: rotate(-8deg); background: var(--brand-red); color: #fff;">
+    ★ Bônus exclusivo
+  </div>
+  <div class="sticker hidden lg:flex" style="bottom: 12%; right: 5%; transform: rotate(6deg); background: #fff;">
+    Degustação grátis
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-5 md:px-8 lg:px-12 z-10">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+      <div>
+        <div class="section-eyebrow on-gold mb-5">★ Bônus de conversão</div>
+
+        <h2 class="font-display text-[34px] leading-[0.96] lg:text-[58px] lg:leading-[0.94]" style="color: var(--brand-red-darker);">
+          Ganhe uma<br>
+          <span style="color: var(--brand-red);">degustação<br>gratuita</span><br>
+          no seu PDV!
+        </h2>
+
+        <p class="text-base lg:text-xl leading-[1.5] mt-6 mb-5" style="color: var(--brand-ink);">
+          Em pedidos acima de <strong>1 pallet</strong>, você recebe uma degustação no seu ponto de venda, colocando o produto na mão do cliente e impulsionando suas vendas.
+        </p>
+
+        <p class="text-sm lg:text-base leading-[1.5] mb-8" style="color: var(--brand-ink-soft);">
+          Fideliza seus clientes, cria desejo, aumenta suas vendas e acelera o giro do seu estoque desde o primeiro dia.
+        </p>
+
+        <a href="#cadastro" class="btn-cta inline-block rounded-full px-8 lg:px-12 py-5 lg:py-6 text-base lg:text-lg uppercase tracking-wider">
+          Quero aumentar o giro →
+        </a>
+      </div>
+
+      <!-- Mosaico de produtos com selo grande -->
+      <div class="relative">
+        <div class="absolute -top-8 -right-4 z-20 hidden lg:flex floating">
+          <div class="seal" style="width: 170px; height: 170px; font-size: 13px; background: var(--brand-red); color: #fff; border-color: var(--brand-yellow);">
+            +1 Pallet<br>=<br>Degustação<br>no seu PDV
+          </div>
+        </div>
+
+        <div class="bg-white/40 backdrop-blur-sm rounded-3xl p-5 lg:p-7 border-2 border-white/60 shadow-2xl">
+          <div class="grid grid-cols-3 gap-3 lg:gap-4">
+            <div class="aspect-square bg-white/90 rounded-2xl p-3 flex items-center justify-center">
+              <img src="../imgToSite/bemCasado/06/com copo.png" alt="" class="h-full object-contain floating">
+            </div>
+            <div class="aspect-square bg-white/90 rounded-2xl p-3 flex items-center justify-center">
+              <img src="../imgToSite/ginFulls/01/fulls-gin-melancia-com-copo.png" alt="" class="h-full object-contain floating-slow">
+            </div>
+            <div class="aspect-square bg-white/90 rounded-2xl p-3 flex items-center justify-center">
+              <img src="../imgToSite/licorTropical/01/licor-lillith-morango-e-tequila-com-copo-1x1.png" alt="" class="h-full object-contain floating">
+            </div>
+            <div class="aspect-square bg-white/90 rounded-2xl p-3 flex items-center justify-center">
+              <img src="../imgToSite/bemCasado/01/com copo.png" alt="" class="h-full object-contain floating-slow">
+            </div>
+            <div class="aspect-square bg-white/90 rounded-2xl p-3 flex items-center justify-center">
+              <img src="../imgToSite/bemCasado/02/com copo.png" alt="" class="h-full object-contain floating">
+            </div>
+            <div class="aspect-square bg-white/90 rounded-2xl p-3 flex items-center justify-center">
+              <img src="../imgToSite/bemCasado/07/com copo.png" alt="" class="h-full object-contain floating-slow">
+            </div>
+          </div>
+          <div class="text-center mt-5 text-[11px] font-bold tracking-[0.16em] uppercase" style="color: var(--brand-red-darker);">
+            ★ Portfólio Tropical &amp; Magic ★
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE 2 ============ -->
+<div class="marquee-big" style="background: var(--brand-ink); border-color: var(--brand-red);">
+  <div class="marquee-big-content" style="color: var(--brand-cream);">
+    <em style="color: var(--brand-yellow);">+200 adegas</em> <span class="star">✦</span>
+    Atacadão <span class="star">✦</span>
+    <em style="color: var(--brand-yellow);">Fabricação própria</em> <span class="star">✦</span>
+    70% doce de leite real <span class="star">✦</span>
+    <em style="color: var(--brand-yellow);">+200 adegas</em> <span class="star">✦</span>
+    Atacadão <span class="star">✦</span>
+    <em style="color: var(--brand-yellow);">Fabricação própria</em> <span class="star">✦</span>
+    70% doce de leite real <span class="star">✦</span>
+  </div>
+</div>
+
+<!-- ============ DOBRA 5 — CTA FINAL ============ -->
+<section id="cta-final" class="final-cta-bg py-20 lg:py-32 relative">
+
+  <div class="hero-grain"></div>
+
+  <!-- Floating dots -->
+  <div class="dot floating" style="background: var(--brand-yellow); width: 14px; height: 14px; top: 18%; left: 12%;"></div>
+  <div class="dot floating-slow" style="background: var(--brand-coral); width: 22px; height: 22px; top: 30%; right: 14%;"></div>
+  <div class="dot floating" style="background: var(--brand-yellow); width: 10px; height: 10px; bottom: 22%; left: 22%;"></div>
+  <div class="dot floating-slow" style="background: #fff; width: 8px; height: 8px; bottom: 26%; right: 28%; opacity: 0.7;"></div>
+
+  <div class="relative max-w-4xl mx-auto px-5 md:px-8 lg:px-12 text-center" style="z-index: 5;">
+
+    <div class="section-eyebrow on-dark mb-6">★ Última chamada</div>
+
+    <h2 class="font-display text-[38px] leading-[0.96] lg:text-[68px] lg:leading-[0.94] text-white mb-7">
+      Pronto para <span style="color: var(--brand-yellow);">lucrar</span><br>
+      revendendo as<br>
+      <span class="relative inline-block">
+        <span class="relative z-10" style="color: var(--brand-yellow);">nossas bebidas?</span>
+      </span>
+    </h2>
+
+    <p class="text-lg lg:text-2xl text-white/85 leading-[1.5] mb-10 max-w-2xl mx-auto">
+      Preencha seus dados e fale com nosso time para começar a revender <strong class="text-white">Tropical &amp; Magic</strong> no seu estabelecimento.
+    </p>
+
+    <a href="#cadastro" class="btn-yellow inline-block rounded-full px-12 lg:px-20 py-6 lg:py-8 text-base lg:text-xl uppercase tracking-wider">
+      Solicitar atendimento comercial →
+    </a>
+
+    <div class="mt-12 flex flex-wrap items-center justify-center gap-5 lg:gap-10 text-xs lg:text-sm text-white/85">
+      <div class="check-item"><span class="icon">✓</span> <span class="pt-1">+200 adegas parceiras</span></div>
+      <div class="check-item"><span class="icon">✓</span> <span class="pt-1">Atendimento em 2 minutos</span></div>
+      <div class="check-item"><span class="icon">✓</span> <span class="pt-1">Degustação grátis (+1 pallet)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="py-12 lg:py-16" style="background: var(--brand-ink); color: var(--brand-cream);">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 lg:px-12">
+    <div class="grid md:grid-cols-3 gap-10 mb-10">
+      <div>
+        <img src="../logo/tropicalBranco.png" alt="Tropical & Magic" class="h-12 lg:h-14 w-auto mb-5">
+        <p class="text-sm text-cream/70 leading-relaxed max-w-sm">
+          Bebidas autorais brasileiras. Mix completo de licores, gins e bebidas para impulsionar o giro do seu comércio.
+        </p>
+      </div>
+      <div>
+        <div class="text-[10px] font-bold tracking-[0.2em] uppercase mb-3" style="color: var(--brand-yellow);">★ Contato comercial</div>
+        <p class="text-sm text-cream/80 leading-relaxed">
+          comercial@tropicalmagic.com.br<br>
+          <a href="https://www.tropicalmagic.com.br/" class="hover:text-yellow-300 transition">www.tropicalmagic.com.br</a>
+        </p>
+      </div>
+      <div>
+        <div class="text-[10px] font-bold tracking-[0.2em] uppercase mb-3" style="color: var(--brand-yellow);">★ Exclusivo para</div>
+        <p class="text-sm text-cream/80 leading-relaxed">
+          Adegas · Empórios · Distribuidoras · Atacadistas · Supermercados · Bares · Restaurantes · Casas Noturnas · Conveniências
+        </p>
+      </div>
+    </div>
+    <div class="border-t border-cream/10 pt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-cream/50">
+      <div>© 2026 Tropical &amp; Magic. Todos os direitos reservados.</div>
+      <div>Beba com moderação. Venda proibida para menores de 18 anos.</div>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile Sticky CTA -->
+<div class="mobile-sticky-cta">
+  <a href="#cadastro" class="btn-cta block text-center rounded-full py-4 text-[13px] uppercase tracking-wider">
+    Quero revender Tropical &amp; Magic →
+  </a>
+</div>
+
+<!-- ============ JS ============ -->
+<script>
+const $ = (id) => document.getElementById(id);
+
+function maskPhone(value) {
+  value = value.replace(/\D/g, '').slice(0, 11);
+  if (value.length > 10) return value.replace(/(\d{2})(\d{5})(\d{0,4})/, '($1) $2-$3');
+  if (value.length > 6)  return value.replace(/(\d{2})(\d{4})(\d{0,4})/, '($1) $2-$3');
+  if (value.length > 2)  return value.replace(/(\d{2})(\d{0,5})/, '($1) $2');
+  if (value.length > 0)  return value.replace(/(\d{0,2})/, '($1');
+  return value;
+}
+function maskCNPJ(value) {
+  value = value.replace(/\D/g, '').slice(0, 14);
+  return value
+    .replace(/^(\d{2})(\d)/, '$1.$2')
+    .replace(/^(\d{2})\.(\d{3})(\d)/, '$1.$2.$3')
+    .replace(/\.(\d{3})(\d)/, '.$1/$2')
+    .replace(/(\d{4})(\d)/, '$1-$2');
+}
+$('whatsapp').addEventListener('input', (e) => { e.target.value = maskPhone(e.target.value); });
+$('cnpj').addEventListener('input', (e) => { e.target.value = maskCNPJ(e.target.value); });
+
+function validateCNPJDigits(cnpj) {
+  cnpj = cnpj.replace(/\D/g, '');
+  if (cnpj.length !== 14) return false;
+  if (/^(\d)\1+$/.test(cnpj)) return false;
+  const calc = (slice, weights) => {
+    let sum = 0;
+    for (let i = 0; i < slice.length; i++) sum += parseInt(slice[i]) * weights[i];
+    const r = sum % 11;
+    return r < 2 ? 0 : 11 - r;
+  };
+  const w1 = [5,4,3,2,9,8,7,6,5,4,3,2];
+  const w2 = [6,5,4,3,2,9,8,7,6,5,4,3,2];
+  const d1 = calc(cnpj.slice(0, 12), w1);
+  const d2 = calc(cnpj.slice(0, 12) + d1, w2);
+  return d1 === parseInt(cnpj[12]) && d2 === parseInt(cnpj[13]);
+}
+
+async function validateCNPJReceita(cnpj) {
+  const clean = cnpj.replace(/\D/g, '');
+  try {
+    const r = await fetch(`https://brasilapi.com.br/api/cnpj/v1/${clean}`);
+    if (!r.ok) return { ok: false, reason: 'CNPJ não encontrado na Receita Federal.' };
+    const data = await r.json();
+    const ativo = (data.descricao_situacao_cadastral || '').toUpperCase() === 'ATIVA';
+    if (!ativo) return { ok: false, reason: 'CNPJ encontrado, mas não está ativo na Receita.' };
+    return { ok: true, data };
+  } catch (e) {
+    return { ok: false, reason: 'Falha ao validar CNPJ — tente novamente em instantes.' };
+  }
+}
+
+const STEP_LABELS = {
+  1: 'Dados de contato',
+  2: 'Qualificação 1/2',
+  3: 'Qualificação 2/2',
+  4: 'Estabelecimento',
+  5: 'Cargo',
+  6: 'CNPJ'
+};
+let currentStep = 1;
+const totalSteps = 6;
+
+function showStep(n) {
+  document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+  document.querySelector(`.step[data-step="${n}"]`).classList.add('active');
+  $('step-current').textContent = n;
+  $('step-label').textContent = STEP_LABELS[n];
+  $('progress-fill').style.width = `${(n / totalSteps) * 100}%`;
+  $('btn-back').classList.toggle('hidden', n === 1);
+  $('btn-next').classList.toggle('hidden', n === totalSteps);
+  $('btn-submit').classList.toggle('hidden', n !== totalSteps);
+  currentStep = n;
+}
+
+function showError(name, msg) {
+  const el = document.querySelector(`[data-error="${name}"]`);
+  if (el) { el.textContent = msg; el.style.display = 'block'; }
+}
+function clearError(name) {
+  const el = document.querySelector(`[data-error="${name}"]`);
+  if (el) el.style.display = 'none';
+}
+
+function validateStep(n) {
+  if (n === 1) {
+    let ok = true;
+    const nome = $('nome').value.trim();
+    const wpp = $('whatsapp').value.replace(/\D/g, '');
+    const email = $('email').value.trim();
+    clearError('nome'); clearError('whatsapp'); clearError('email');
+    if (nome.length < 3) { showError('nome', 'Informe seu nome completo'); ok = false; }
+    if (wpp.length < 10) { showError('whatsapp', 'WhatsApp incompleto'); ok = false; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showError('email', 'E-mail inválido'); ok = false; }
+    return ok;
+  }
+  if (n === 2) {
+    const v = document.querySelector('input[name="finalidade"]:checked');
+    if (!v) { showError('finalidade', 'Selecione uma opção'); return false; }
+    clearError('finalidade');
+    if (v.value === 'consumo') { redirectDesqualificado('consumo-proprio'); return false; }
+    return true;
+  }
+  if (n === 3) {
+    const v = document.querySelector('input[name="tipo"]:checked');
+    if (!v) { showError('tipo', 'Selecione uma opção'); return false; }
+    clearError('tipo');
+    if (v.value === 'sem-estabelecimento') { redirectDesqualificado('sem-estabelecimento'); return false; }
+    return true;
+  }
+  if (n === 4) {
+    const v = $('estabelecimento').value.trim();
+    if (v.length < 2) { showError('estabelecimento', 'Informe o nome do estabelecimento'); return false; }
+    clearError('estabelecimento');
+    return true;
+  }
+  if (n === 5) {
+    const v = document.querySelector('input[name="cargo"]:checked');
+    if (!v) { showError('cargo', 'Selecione uma opção'); return false; }
+    clearError('cargo');
+    return true;
+  }
+  return true;
+}
+
+function redirectDesqualificado(motivo) {
+  if (window.gtag) gtag('event', 'lead_desqualificado', { motivo });
+  const data = collectFormData();
+  data.qualificacao = 'desqualificado';
+  data.motivo = motivo;
+  sendToBackend(data);
+  window.location.href = `obrigado-desqualificado.html?motivo=${motivo}`;
+}
+
+function collectFormData() {
+  return {
+    nome: $('nome').value.trim(),
+    whatsapp: $('whatsapp').value,
+    email: $('email').value.trim(),
+    finalidade: document.querySelector('input[name="finalidade"]:checked')?.value || '',
+    tipo: document.querySelector('input[name="tipo"]:checked')?.value || '',
+    estabelecimento: $('estabelecimento').value.trim(),
+    cargo: document.querySelector('input[name="cargo"]:checked')?.value || '',
+    cnpj: $('cnpj').value,
+    utm_source: new URLSearchParams(location.search).get('utm_source') || '',
+    utm_medium: new URLSearchParams(location.search).get('utm_medium') || '',
+    utm_campaign: new URLSearchParams(location.search).get('utm_campaign') || '',
+    utm_content: new URLSearchParams(location.search).get('utm_content') || '',
+    utm_term: new URLSearchParams(location.search).get('utm_term') || '',
+    timestamp: new Date().toISOString()
+  };
+}
+
+function sendToBackend(data) {
+  const WEBHOOK_URL = 'https://hook.us1.make.com/REPLACE_ME_WEBHOOK_TROPICAL_MAGIC';
+  try {
+    fetch(WEBHOOK_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+      mode: 'no-cors',
+      keepalive: true
+    });
+  } catch (e) { console.warn('Webhook falhou', e); }
+}
+
+$('btn-next').addEventListener('click', () => {
+  if (!validateStep(currentStep)) return;
+  document.querySelectorAll('.radio-pill').forEach(p => {
+    const inp = p.querySelector('input');
+    p.classList.toggle('selected', inp && inp.checked);
+  });
+  if (currentStep < totalSteps) showStep(currentStep + 1);
+});
+
+$('btn-back').addEventListener('click', () => {
+  if (currentStep > 1) showStep(currentStep - 1);
+});
+
+document.querySelectorAll('.radio-pill').forEach(p => {
+  p.addEventListener('click', () => {
+    const inp = p.querySelector('input');
+    if (inp) {
+      document.querySelectorAll(`input[name="${inp.name}"]`).forEach(i => {
+        i.closest('.radio-pill').classList.remove('selected');
+      });
+      inp.checked = true;
+      p.classList.add('selected');
+    }
+  });
+});
+
+$('lead-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const cnpjEl = $('cnpj');
+  const statusEl = $('cnpj-status');
+  const cnpj = cnpjEl.value;
+
+  clearError('cnpj');
+  cnpjEl.classList.remove('invalid', 'valid');
+
+  if (!validateCNPJDigits(cnpj)) {
+    cnpjEl.classList.add('invalid');
+    showError('cnpj', 'CNPJ com dígitos inválidos. Confira e tente novamente.');
+    return;
+  }
+
+  $('btn-submit').disabled = true;
+  $('btn-submit').textContent = 'Validando CNPJ...';
+  statusEl.textContent = '⏳ Consultando Receita Federal...';
+  statusEl.style.color = '#5C4938';
+
+  const result = await validateCNPJReceita(cnpj);
+
+  if (!result.ok) {
+    cnpjEl.classList.add('invalid');
+    showError('cnpj', result.reason);
+    statusEl.textContent = '✗ ' + result.reason;
+    statusEl.style.color = '#B8362E';
+    $('btn-submit').disabled = false;
+    $('btn-submit').textContent = 'Quero revender Tropical & Magic!';
+    return;
+  }
+
+  cnpjEl.classList.add('valid');
+  statusEl.textContent = '✓ CNPJ ativo: ' + (result.data.razao_social || result.data.nome_fantasia || 'validado');
+  statusEl.style.color = '#2D7A4F';
+
+  const data = collectFormData();
+  data.qualificacao = 'mql';
+  data.razao_social = result.data.razao_social || '';
+  data.uf = result.data.uf || '';
+  data.municipio = result.data.municipio || '';
+
+  if (window.fbq) fbq('track', 'Lead', { content_name: 'Revendedor B2B Tropical Magic' });
+  if (window.gtag) gtag('event', 'generate_lead', { qualificacao: 'mql' });
+
+  sendToBackend(data);
+  try { sessionStorage.setItem('tm_lead', JSON.stringify(data)); } catch(e) {}
+
+  setTimeout(() => { window.location.href = 'obrigado-qualificado.html'; }, 600);
+});
+
+document.querySelectorAll('.form-input').forEach(inp => {
+  inp.addEventListener('input', () => {
+    const name = inp.name || inp.id;
+    clearError(name);
+  });
+});
+
+// ============ SCROLL REVEAL ============
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+<!-- Pixel + GA placeholders -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+// fbq('init', 'PIXEL_ID_AQUI'); fbq('track', 'PageView');
+</script>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "jupyter-notebook",
+  "description": "Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean starting notebook.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\vendor_imports\\skills\\skills\\.curated\\jupyter-notebook\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b11c014906cd9b17a05306d7b74bdb2e5c21b0a23d08f8ef7ada6519e5d9dc86",
+  "tags": []
+}

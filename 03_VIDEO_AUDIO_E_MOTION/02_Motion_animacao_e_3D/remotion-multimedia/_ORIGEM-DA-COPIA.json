@@ -1,0 +1,16 @@
+{
+  "name": "remotion-multimedia",
+  "description": "Interacting with Mediabunny",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-multimedia\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "82390a7d807a7e18c6b0caa9b9f6b9b9168c4e565e3a74d313d61a9703a64a70",
+  "tags": []
+}

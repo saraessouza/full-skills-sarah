@@ -1,0 +1,18 @@
+{
+  "name": "suno",
+  "description": "The Suno craft skill — generate full songs, brand music, and audio (vocals, lyrics, stems) with the right tier, honest rights, and structure control. Use when someone wants to make music with Suno/AI, create a brand sound/theme/jingle/podcast intro, control song structure (meta-tags), build a consistent sonic identity (Personas, Voices), split stems, distribute AI music to Spotify/YouTube, or asks whether they own their Suno songs. Uses the TRACK framework. Reads ai-music-and-sound (the router) + brand-profile + the content skill the music serves first. The agent writes briefs/lyrics and can drive the API where connected; the HUMAN's ears judge every track; WoopSocial publishes the content it scores. Rights: paid plan from the first note, commercial rights not ownership, no indemnification while litigation runs, AI-disclosure at distribution; never clone a real artist's voice. Distinct from ai-music-and-sound, ai-voiceover/elevenlabs (spoken TTS), capcut, and podcast-and-audiograms.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "03_Audio_voz_musica_e_transcricao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\suno\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "da3814256db2d73e255033eb8a0ff52cd8222c9b679e4f3d17a0ec51e7161f92",
+  "tags": [
+    "Social media"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "email-triage",
+  "description": "Classify a batch of emails into action categories (reply now, reply later, archive, delete, unsubscribe) and surface unsubscribe candidates. Use after a busy week, running inbox zero, or triaging email overload.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\email-triage\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\email-triage\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b1dc74e874240e0e498b483d6bba319f136e41720a7229fbd6373a351daa9794",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cellxgene-skill",
+  "description": "Submit compact CELLxGENE Discover API requests for public collection and dataset metadata. Use when a user wants concise single-cell collection summaries",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\life-science-research\\skills\\cellxgene-skill\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "8dd6c71e1d2724947f987ab47c6d162316851f80a9c63d9a805aa685cadb5019",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "tech-contract-negotiation",
+  "description": "Negotiation frameworks for technology services agreements, B2B contracts, and professional services deals. Use when reviewing or negotiating tech contracts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "01_Juridico_contratos_e_privacidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\tech-contract-negotiation\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\tech-contract-negotiation\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1ee01f728e8ac5d2347f1fd07d7976bfff7e9a074319e6ee564b1b34a2d3af0d",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "golang-patterns",
+  "description": "Patrones idiomáticos de Go, buenas prácticas y convenciones para construir aplicaciones Go robustas, eficientes y mantenibles.",
+  "kind": "Skill",
+  "language": "Espanhol",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/es/skills/golang-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Espanhol"
+  ],
+  "fingerprint": "520f348a23f4ff96812acde86eeeac12355b5edd6894ed2363743b274b734f85",
+  "tags": []
+}

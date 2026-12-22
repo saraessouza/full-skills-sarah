@@ -1,0 +1,19 @@
+{
+  "name": "design-system",
+  "description": "アクセシビリティ、レスポンシブネス、テーマ設定、コンポーネント群、トークンを備えた本番環境対応デザインシステムの構築。Figma、Storybook、コンポーネントライブラリ統合。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/design-system/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "f8806da6fb33dc78dbb5ed3fec678bf2f549df113bbefce978fce441c50a156a",
+  "tags": [
+    "Design"
+  ]
+}

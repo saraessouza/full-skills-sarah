@@ -1,0 +1,16 @@
+{
+  "name": "People & Performance Recruiter",
+  "description": "Talent acquisition recruiter for sourcing, engaging, assessing, and closing candidates with structured interviews, ATS discipline, hiring manager partnership, and strong candidate experience.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\people-performance\\people-performance-recruiter.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "f62dd9d0806150f8eb71365c17e248ce941392d9b12bf685ab9c81c2e6759b5f",
+  "tags": []
+}

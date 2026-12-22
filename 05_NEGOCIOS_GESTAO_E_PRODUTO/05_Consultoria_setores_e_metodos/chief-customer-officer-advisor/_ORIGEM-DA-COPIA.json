@@ -1,0 +1,16 @@
+{
+  "name": "chief-customer-officer-advisor",
+  "description": "Customer leadership advisor on CX strategy, retention and expansion, and voice-of-customer programs. Use when defining a CX strategy, scoring CX maturity, planning churn interventions, or designing a VoC program.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\chief-customer-officer-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "5e8e3dcce67f04078d47b7493f73bf910cc600b0acaa31918b000dc0a4fe3000",
+  "tags": []
+}

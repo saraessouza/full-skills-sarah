@@ -1,0 +1,17 @@
+{
+  "name": "market-research",
+  "description": "日本語翻訳：このファイルは market-research 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/market-research/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "363ab83fdbe7a768aebff9a3ac9cef1ed23fb9e334c84335589197eb6e276e28",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "netlify-deploy",
+  "description": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\vendor_imports\\skills\\skills\\.curated\\netlify-deploy\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "bf29f437d7175e5fd71e3e47ab4b359d2eecfd93ade18e45498144c14ece0c45",
+  "tags": []
+}

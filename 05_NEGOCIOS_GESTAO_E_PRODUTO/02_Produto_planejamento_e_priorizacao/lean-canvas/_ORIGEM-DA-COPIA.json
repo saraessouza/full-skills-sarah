@@ -1,0 +1,18 @@
+{
+  "name": "lean-canvas",
+  "description": "Lean Canvas (Ash Maurya) — startup adaptation of the Business Model Canvas for capturing assumptions and unfair advantages in early-stage products. Use at the idea, pre-PMF, or pivot stage, or when you need a 1-page model fast.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\lean-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\lean-canvas\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "04bae74d2e9255ab387b123bf59eee0542b9a415f413650488c123f00dfdd393",
+  "tags": []
+}

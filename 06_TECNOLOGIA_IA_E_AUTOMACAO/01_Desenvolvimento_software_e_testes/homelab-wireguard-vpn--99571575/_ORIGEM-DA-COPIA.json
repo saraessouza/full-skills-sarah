@@ -1,0 +1,17 @@
+{
+  "name": "homelab-wireguard-vpn",
+  "description": "ホームラボWireGuard VPN設定、リモートアクセス、キー管理、およびエンドツーエンド暗号化。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/homelab-wireguard-vpn/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "9957157581d98d5167fc9254aba1bbd268fad812fe3bcd226c2538b70dc7a8fb",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "carousel-writer",
+  "description": "Use to write a carousel — a swipeable multi-slide post (Instagram carousel, LinkedIn document/PDF carousel, or TikTok photo carousel) — one of the highest-save, highest-dwell formats. Run when the user says \"write a carousel,\" \"carousel post,\" \"slides for X,\" \"LinkedIn document/PDF post,\" \"swipe post,\" \"turn this into a carousel,\" or wants multi-slide teaching or story content. Reads brand-profile and voice first; the cover slide hooks and promises the swipe (via hook-writer); each slide advances one idea and earns the next swipe; ends on a save-leaning CTA. Specifies the design direction and bundles an image-generation prompt pack (Nano Banana / Ideogram) for the slide visuals. Hands the caption to caption-writer and scheduling to scheduling-and-queue.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\carousel-writer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "b9074a65fcbd3bc8cfb06def8e3411efc97621faebe12168e8e003d9c5650117",
+  "tags": [
+    "Social media"
+  ]
+}

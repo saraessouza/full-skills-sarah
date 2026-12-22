@@ -1,0 +1,18 @@
+{
+  "name": "senior-cloud-architect",
+  "description": "None",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-cloud-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-cloud-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c3fcece54e4f96b2948cb60d53d0e282c6834d162844dcfad5d8f0ae8b40aa83",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ai-prompt-research",
+  "description": "Find the questions people ask about a market, how ChatGPT answers them, and which sites get cited in the answers. Use when the user asks what people ask AI about their niche, wants prompt ideas, or wants to know where their brand is missing before choosing prompts to track. Research only; it never saves tracking or starts answer collection.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/ai-prompt-research/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/plugins/openseo/skills/ai-prompt-research/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "61c16fb0c59eb660734b306084a9a51b34aaf4fc0e2f51ba0b05960792f37a71",
+  "tags": []
+}

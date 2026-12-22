@@ -1,0 +1,17 @@
+{
+  "name": "homelab-vlan-segmentation",
+  "description": "ホームラボVLANセグメンテーション、ネットワーク分離、アクセス制御、およびトラフィック管理。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/homelab-vlan-segmentation/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "d0cd616b3d494f28ed64743ed588fffe81ce0c81165321f3d1047f20945adfc6",
+  "tags": []
+}

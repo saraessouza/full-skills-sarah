@@ -1,0 +1,17 @@
+{
+  "name": "project-guidelines-example",
+  "description": "Project-specific skill template covering architecture, patterns, testing, and deployment guidance.",
+  "kind": "Skill",
+  "language": "Chinês tradicional",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-TW/skills/project-guidelines-example/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês tradicional"
+  ],
+  "fingerprint": "93d3767ea9a0acdd1e92c8405a0da6a7e53f350e36352a883a6a808718882717",
+  "tags": []
+}

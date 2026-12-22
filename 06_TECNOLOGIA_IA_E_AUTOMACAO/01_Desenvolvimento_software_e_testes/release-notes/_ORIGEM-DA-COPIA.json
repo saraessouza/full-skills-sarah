@@ -1,0 +1,18 @@
+{
+  "name": "release-notes",
+  "description": "Structured release notes that translate technical changes (tickets, changelogs, git logs, PRDs) into user-benefit communication. Use for product releases, sprint demos, changelog maintenance, or customer release announcements.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\release-notes\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\release-notes\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "92b097a6de649080ddd0cd1bfbb66f0579bfbb8e26351c63af99dd5212db7e98",
+  "tags": []
+}

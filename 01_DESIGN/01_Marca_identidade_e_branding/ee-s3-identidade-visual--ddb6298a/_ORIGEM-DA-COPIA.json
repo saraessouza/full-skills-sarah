@@ -1,0 +1,18 @@
+{
+  "name": "ee-s3-identidade-visual",
+  "description": "Cria o conceito estratégico de identidade visual: paleta de cores, tipografia, diretrizes de forma e prompts de logo para Midjourney. Semi-manual — operador gera logos externamente. Use quando disser /ee-s3-identidade-visual ou 'criar identidade' ou 'paleta de cores' ou 'logo'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s3-identidade-visual\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "ddb6298af305a7c43818ce11f46cbbe7e65642730fed068ef17c1c634c80c679",
+  "tags": [
+    "Design"
+  ]
+}

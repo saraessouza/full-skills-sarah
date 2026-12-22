@@ -1,0 +1,16 @@
+{
+  "name": "product-business-analysis",
+  "description": "Analyze product or business data to support a decision or recommendation. Use when a decision depends on metric-backed evidence, such as choosing a direction, prioritizing an opportunity, evaluating a change, segmenting users, sizing tradeoffs, or deciding what to do next.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\data-analytics\\skills\\product-business-analysis\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "7f7b7c8084cedfef3a7b08614070011db56ac47761461e78f9b5298f485abb81",
+  "tags": []
+}

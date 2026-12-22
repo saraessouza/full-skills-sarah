@@ -1,0 +1,16 @@
+{
+  "name": "ngs-dna-somatic-variants",
+  "description": "Run or plan tumor-normal, tumor-only, WGS, WES, or cancer-panel somatic variant workflows with pairing, contamination, panel-of-normals, purity, QC, and annotation checks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\ngs-analysis\\skills\\ngs-dna-somatic-variants\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "931e03545a4e15f7aecf010bb18372a230306c86691ed80df89d43b97082400f",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ee-continuar",
+  "description": "Retoma o trabalho com um cliente. Mostra panorama de todos os clientes e propõe próximo passo. Use quando o operador disser /ee-continuar, 'ee-continuar', 'retomar', 'voltar', ou simplesmente cumprimentar sem contexto.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-continuar\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "af358af65e6120b9299c8413c29c5f6b6d4327693237f8a70ee63c2e643f916d",
+  "tags": []
+}

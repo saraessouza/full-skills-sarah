@@ -1,0 +1,21 @@
+{
+  "name": "linear",
+  "description": "Manage Linear issues and workflows. Use for viewing, creating, and updating Linear issues, and integrating with development workflow.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\linear\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\linear\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\linear\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\linear\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e074aad6c0e6399b6bb69841c9b34b2336ec015ce4cb3f3cd3cc08c02dd8e0fe",
+  "tags": []
+}

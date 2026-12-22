@@ -1,0 +1,16 @@
+{
+  "name": "swiftui-liquid-glass",
+  "description": "Implement and review iOS 26+ SwiftUI Liquid Glass UI. Use when adopting Liquid Glass or checking its correctness, performance, and design fit.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-ios-apps\\skills\\swiftui-liquid-glass\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "ceda16002b0152c16970b4c1a179a246ec8362ca08f70290b5e80a237dca5638",
+  "tags": []
+}

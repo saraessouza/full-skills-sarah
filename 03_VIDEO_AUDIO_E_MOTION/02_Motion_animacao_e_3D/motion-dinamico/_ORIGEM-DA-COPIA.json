@@ -1,0 +1,22 @@
+{
+  "name": "motion-dinamico",
+  "description": "Cria Reels e vídeos de divulgação animados em código (tipografia cinética, ícones, prints de tela, números, câmera 3D com transições direcionais), 100% em motion ou por cima de um vídeo gravado, com prévia no navegador e render em MP4 com motion blur e áudio mixado. Use quando a pessoa pedir motion, Reels animado, vídeo de lançamento ou legenda cinética.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\motion-dinamico\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\motion-dinamico\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-11-09\\new-chat\\work\\local-skill-install\\motion-dinamico\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9725493c8df9ecdd8f4f6d976a342aabc1eb9483a546d4a269570f2e5ef433d9",
+  "tags": [
+    "Social media"
+  ]
+}

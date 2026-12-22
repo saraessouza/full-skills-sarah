@@ -1,0 +1,18 @@
+{
+  "name": "regulatory-affairs-head",
+  "description": "Senior Regulatory Affairs Manager for HealthTech and MedTech. Use for regulatory strategy, FDA 510(k)/PMA/De Novo submissions, EU MDR CE marking, global market access, and regulatory intelligence.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "03_Qualidade_regulacao_e_compliance",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\regulatory-affairs-head\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\regulatory-affairs-head\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "15b37ca2d49cdb77eaedbf6801ee4d3fd6b18d1271872c70751c9660282f2069",
+  "tags": []
+}

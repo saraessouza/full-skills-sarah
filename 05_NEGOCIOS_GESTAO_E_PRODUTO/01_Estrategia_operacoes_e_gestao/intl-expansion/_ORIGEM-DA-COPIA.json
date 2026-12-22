@@ -1,0 +1,18 @@
+{
+  "name": "intl-expansion",
+  "description": "International market expansion strategy for scaling companies. Use when expanding to new countries, evaluating international markets, planning localization, building regional teams, or assessing regulatory requirements by region.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\intl-expansion\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\intl-expansion\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "771f08e8690b537fe5797818679b2d93338b42bf643b81751a7f119cbc090726",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "identify-assumptions",
+  "description": "Assumption mapping expert that identifies, categorizes, and prioritizes product assumptions across 4-8 risk categories using devil's advocate analysis.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\identify-assumptions\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\identify-assumptions\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7c02ee0d081bc6a484aae4c389980f6c3e932969c4f68d3d78e439e4c2cbc764",
+  "tags": []
+}

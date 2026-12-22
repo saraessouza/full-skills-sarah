@@ -1,0 +1,20 @@
+{
+  "name": "tailwind-v4",
+  "description": "Tailwind CSS v4 conventions for real projects — CSS-first configuration with @theme, automatic content detection, the v3-to-v4 migration diffs, and dynamic class-name safety. Use when writing Tailwind utilities, setting up or upgrading Tailwind, defining design tokens as Tailwind theme values, debugging classes that do not generate, or when unsure whether a project is on v3 or v4.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\tailwind-v4\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\tailwind-v4\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\tailwind-v4\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8bd7c7adc9d68b65e576f258cd9231b3cee3e11032862e80f9410c4ecb9c29f5",
+  "tags": []
+}

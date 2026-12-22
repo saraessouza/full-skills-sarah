@@ -1,0 +1,18 @@
+{
+  "name": "launch-strategy",
+  "description": "Plan and execute product launches and feature announcements: phased plans (alpha, beta, GA), channel strategy, Product Hunt playbooks, and post-launch momentum. Use when launching a new product or feature, or planning a Product Hunt launch.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\launch-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\launch-strategy\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "229d1a911a5e78fa89babe34e3682b453d87e6369dcf5e53405e203f70fd1c6b",
+  "tags": []
+}

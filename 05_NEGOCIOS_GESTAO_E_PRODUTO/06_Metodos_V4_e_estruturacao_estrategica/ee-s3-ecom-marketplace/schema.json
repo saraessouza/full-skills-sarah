@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagnóstico de Canais de Distribuição / Marketplaces",
+  "description": "Output estruturado de ee-s3-ecom-marketplace (POP 3.3 — E-commerce). Avalia canais de distribuição/marketplaces sem ferir o posicionamento: decisão go/no-go/testar por canal, guardrails de posicionamento, canais recomendados e rollout faseado. Regra de completude: todo campo do schema é obrigatório no output — se um dado não existe, use null + unavailable_reason no objeto pai (ver PADRAO-OUTPUT.md). pt-BR.",
+  "type": "object",
+  "required": [
+    "client_name",
+    "summary",
+    "summary_headline",
+    "summary_highlights",
+    "summary_key_findings",
+    "channel_evaluation",
+    "positioning_guardrails",
+    "recommended_channels",
+    "phased_rollout",
+    "key_leverage_point"
+  ],
+  "properties": {
+    "client_name": {
+      "type": "string",
+      "description": "Nome do cliente — sempre presente."
+    },
+    "summary": {
+      "type": "string",
+      "description": "Resumo de 1-2 frases: quantos/quais canais entrar, o principal a evitar e por quê, e o guardrail mais crítico. Específico, com dados reais."
+    },
+    "summary_headline": {
+      "type": "string",
+      "description": "Manchete em 1 linha (~120 chars) com o veredito de canais. Cita canais e decisão, não 'análise concluída'."
+    },
+    "summary_highlights": {
+      "type": "array",
+      "description": "4-6 KPIs visuais da estratégia de canais.",
+      "minItems": 4,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["label", "value"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["posicao", "competicao", "janela", "maturidade", "oportunidade", "risco"]
+          },
+          "label": { "type": "string", "description": "Rótulo curto (max ~30 char)." },
+          "value": { "type": "string", "description": "Valor em destaque (número, %, status)." },
+          "subtext": { "type": "string", "description": "Contexto em 1 linha (max ~60 char)." },
+          "tone": { "type": "string", "enum": ["green", "yellow", "red", "blue", "gray"] }
+        }
+      }
+    },
+    "summary_key_findings": {
+      "type": "array",
+      "description": "3-5 achados categorizados que embasam a manchete. Cobrir ao menos 3 dos 4 tipos.",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["category", "text"],
+        "properties": {
+          "category": { "type": "string", "enum": ["vantagem", "contexto", "ameaca", "acao"] },
+          "text": { "type": "string", "description": "Achado em 1-2 linhas. Específico, acionável." }
+        }
+      }
+    },
+    "channel_evaluation": {
+      "type": "array",
+      "description": "Matriz de avaliação — um item por canal candidato avaliado (Mercado Livre, Amazon BR, Shopee, Magalu, Westwing/Etsy/Elo7, Google Shopping, Meta Shops, TikTok Shop, etc.). Avaliar os canais relevantes ao segmento, não forçar todos.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["channel", "recommendation", "fit_score", "brand_risk", "commission_pct", "pros", "cons", "rationale", "tone"],
+        "properties": {
+          "channel": { "type": "string", "description": "Nome do canal (ex.: 'Mercado Livre', 'Google Shopping', 'Meta Shops', 'Shopee')." },
+          "channel_type": {
+            "type": "string",
+            "description": "Tipo do canal para agrupar no render.",
+            "enum": ["horizontal_massa", "nicho_design", "social_commerce", "shopping_ads", "loja_propria", "outro"]
+          },
+          "recommendation": {
+            "type": "string",
+            "description": "Decisão go/no-go/testar. 'entrar' = go; 'evitar' = no-go; 'testar' = escopo limitado; 'adiar' = bom fit sem estrutura agora.",
+            "enum": ["entrar", "testar", "evitar", "adiar"]
+          },
+          "fit_score": {
+            "type": "number",
+            "description": "Fit com ICP + posicionamento + margem, 0-10.",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "brand_risk": {
+            "type": "string",
+            "description": "Risco ao posicionamento premium/autoral (comoditização, guerra de preço, perda de controle de PDP/preço).",
+            "enum": ["baixo", "medio", "alto"]
+          },
+          "commission_pct": {
+            "type": ["number", "null"],
+            "description": "Comissão/take-rate típica do canal em % (ex.: 16 para 16%). Para canais de CPC/mídia (Google Shopping, TikTok Shop) usar a taxa efetiva estimada ou null + unavailable_reason. Marcar estimated se sem fonte."
+          },
+          "commission_note": {
+            "type": "string",
+            "description": "Nota sobre a comissão — faixa, plano (ex.: ML Clássico vs Premium), taxas adicionais, ou razão do null. Opcional."
+          },
+          "estimated": {
+            "type": "boolean",
+            "description": "true se commission_pct/fit_score forem estimativas sem fonte pública. Opcional."
+          },
+          "logistics_effort": {
+            "type": "string",
+            "description": "Esforço operacional/logístico do canal.",
+            "enum": ["baixo", "medio", "alto"]
+          },
+          "commoditization_risk": {
+            "type": "string",
+            "description": "Risco de virar 'mais um' ao lado de genéricos / expor best-seller autoral à cópia.",
+            "enum": ["baixo", "medio", "alto"]
+          },
+          "pros": {
+            "type": "array",
+            "description": "Prós específicos do canal para ESTE cliente.",
+            "minItems": 1,
+            "items": { "type": "string" }
+          },
+          "cons": {
+            "type": "array",
+            "description": "Contras/riscos específicos do canal para ESTE cliente.",
+            "minItems": 1,
+            "items": { "type": "string" }
+          },
+          "guardrail_required": {
+            "type": "string",
+            "description": "Se recommendation for 'entrar'/'testar' num canal de risco, qual guardrail é condição para entrar (ex.: 'só linha de entrada; MAP obrigatório'). Opcional; usar quando aplicável."
+          },
+          "rationale": {
+            "type": "string",
+            "description": "Justificativa da decisão amarrando os cinco eixos (fit, comissão, controle de marca/preço, esforço, comoditização). Não 'bom canal'."
+          },
+          "tone": {
+            "type": "string",
+            "enum": ["green", "yellow", "red", "blue", "gray"],
+            "description": "green=entrar; yellow=testar/adiar; red=evitar; blue=contexto; gray=aspiracional/ausente."
+          }
+        }
+      }
+    },
+    "positioning_guardrails": {
+      "type": "array",
+      "description": "Regras acionáveis que blindam o posicionamento antes de escalar qualquer canal (preço mínimo/MAP, curadoria de sortimento, exclusividade/não-comoditização, identidade na listagem, controle de terceiros).",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["rule", "protects", "rationale"],
+        "properties": {
+          "rule": { "type": "string", "description": "A regra acionável (ex.: 'Preço em marketplace nunca abaixo do da loja própria; MAP de R$ X por SKU')." },
+          "protects": {
+            "type": "string",
+            "description": "O que a regra protege.",
+            "enum": ["preco", "curadoria", "exclusividade", "identidade_marca", "controle_terceiros"]
+          },
+          "rationale": { "type": "string", "description": "Por que este guardrail importa para este cliente." },
+          "tone": { "type": "string", "enum": ["green", "yellow", "red", "blue", "gray"] }
+        }
+      }
+    },
+    "recommended_channels": {
+      "type": "array",
+      "description": "Canais recomendados para entrar, priorizados (ordem = prioridade). Coerente com as recommendation='entrar' da matriz.",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "required": ["channel", "priority", "reason"],
+        "properties": {
+          "channel": { "type": "string" },
+          "priority": { "type": "integer", "description": "1 = maior prioridade.", "minimum": 1 },
+          "reason": { "type": "string", "description": "Por que este canal é prioritário (fit + upside sem ferir marca)." }
+        }
+      }
+    },
+    "recommended_channels_note": {
+      "type": "string",
+      "description": "Nota se recommended_channels vier vazio (ex.: 'Nenhum canal recomendado agora — margem não sobrevive à comissão; revisar precificação antes de expandir'). Obrigatório quando o array é []."
+    },
+    "phased_rollout": {
+      "type": "array",
+      "description": "Rollout faseado — abrir por etapas, nunca tudo de uma vez. Cada fase tem objetivo, canais e critério de avanço explícito.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["fase", "objetivo", "canais", "criterio_de_avanco"],
+        "properties": {
+          "fase": { "type": "integer", "description": "Número da fase (1 = primeira).", "minimum": 1 },
+          "titulo": { "type": "string", "description": "Rótulo da fase (ex.: 'Validação low-risk', 'Escala', 'Premium/nicho'). Opcional." },
+          "objetivo": { "type": "string", "description": "O que a fase busca (validar operação, escalar volume, aquisição, etc.)." },
+          "canais": {
+            "type": "array",
+            "description": "Canais que entram nesta fase.",
+            "minItems": 1,
+            "items": { "type": "string" }
+          },
+          "criterio_de_avanco": { "type": "string", "description": "Condição objetiva para avançar à próxima fase (ex.: 'X pedidos/mês com margem líquida ≥ Y% e sem canibalizar a loja própria'). Obrigatório e não vago." }
+        }
+      }
+    },
+    "key_leverage_point": {
+      "type": "object",
+      "description": "A decisão de canal mais estratégica — o go/no-go de maior impacto que exige conversa com o stakeholder. Renderiza como hero block.",
+      "required": ["headline", "context", "numbered_reasons", "discussion_anchor"],
+      "properties": {
+        "headline": { "type": "string", "description": "Frase-manchete da decisão de canal mais estratégica." },
+        "context": { "type": "string", "description": "Contexto em 2-3 linhas explicando o cenário e o trade-off." },
+        "numbered_reasons": {
+          "type": "array",
+          "description": "Razões que sustentam a decisão.",
+          "minItems": 2,
+          "items": { "type": "string" }
+        },
+        "discussion_anchor": { "type": "string", "description": "Por que este é o ponto de conversa com o stakeholder." }
+      }
+    },
+    "honesty_alert": {
+      "type": "string",
+      "description": "Opcional. Fragilidade que precisa ser dita: margem não sobrevive à comissão em canal nenhum, loja própria fraca demais para expandir, ou cliente quer um canal que fere o posicionamento. Nunca omitir se a realidade justifica."
+    }
+  }
+}

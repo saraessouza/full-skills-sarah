@@ -1,0 +1,21 @@
+{
+  "name": "carrossel-estruturado",
+  "description": "Estruturação e revisão de carrosséis para Instagram e redes sociais. Use ao criar, planejar, roteirizar, revisar ou melhorar carrosséis, especialmente quando for necessário definir capa, segundo slide, contexto, desenvolvimento, tese central e fechamento.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "04_Criativos_sociais_e_carrosseis",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\carrossel-estruturado\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\carrossel-estruturado\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "078f52b047dc10d2023855a7032b3dba085a90156d92cfd398e16cbb70b611d7",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

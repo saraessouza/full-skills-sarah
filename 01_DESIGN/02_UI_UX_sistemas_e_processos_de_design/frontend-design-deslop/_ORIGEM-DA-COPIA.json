@@ -1,0 +1,18 @@
+{
+  "name": "frontend-design-deslop",
+  "description": "Produce distinctive, non-generic UI and design applications well, working strategy-first. Identify the project (landing page, SaaS app, dashboard, ecommerce, presentation, docs, portfolio...) and its positioning and personality, commit to brand adjectives, translate into a typography and color system, then apply the craft layer (layout, components and states, motion, iconography, imagery, dark mode and theming, accessibility), avoiding the AI-slop / Claude-esque default. This is both a de-slop and an expert app-design skill. Use this whenever building or styling any web frontend, app, dashboard, landing page, deck, or artifact, or when the user says \"make it not look like AI\", \"de-slopify\", \"deslop\", \"less generic\", \"give it character\", \"design a UI for X\", \"design an app\", \"update DESIGN.md\", or complains the output looks like every other AI site. Trigger even when the user just says \"build a UI for X\" without naming an aesthetic, because the default without this skill is slop.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\cc-skills-main\\skills\\frontend-design-deslop\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "22b61753d2dd4a4991297bb609c1260cf2896c53942e326162b4febd48c80240",
+  "tags": [
+    "Design"
+  ]
+}

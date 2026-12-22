@@ -1,0 +1,18 @@
+{
+  "name": "product-designer",
+  "description": "Product design across UI/UX, design systems, prototyping, and user research. Use when creating user journey maps, building wireframes, defining design tokens and component systems, planning usability tests, or establishing design principles.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\product-designer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "b2bf4f3902f4415016b00104504c8a83b9e37428dc7afcb87528ce12bf462e71",
+  "tags": [
+    "Design"
+  ]
+}

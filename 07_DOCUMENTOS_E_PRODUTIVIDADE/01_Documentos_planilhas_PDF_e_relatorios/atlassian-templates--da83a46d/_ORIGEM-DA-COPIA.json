@@ -1,0 +1,16 @@
+{
+  "name": "atlassian-templates",
+  "description": "Atlassian Template and Files Creator/Modifier expert for creating, modifying, and managing Jira and Confluence templates, blueprints, custom layouts, reusable components, and standardized content structures. Use when building org-wide templates, custom blueprints, page layouts, and automated content generation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\atlassian-templates\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "da83a46d1570d3a4bbdba3dfea876442dd1cc04449cd6c2390bc4b8dbf7ee21c",
+  "tags": []
+}

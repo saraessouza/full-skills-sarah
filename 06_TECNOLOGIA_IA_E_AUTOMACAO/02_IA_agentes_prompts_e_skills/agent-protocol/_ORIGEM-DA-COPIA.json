@@ -1,0 +1,18 @@
+{
+  "name": "agent-protocol",
+  "description": "Design AI agent communication protocols: MCP tool schemas, A2A, function calling, and inter- agent messaging. Use when building multi-agent systems, defining tool interfaces, or implementing agent-to-agent communication.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\agent-protocol\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\agent-protocol\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5bd9bbe9f3133a83b36165ecc064efd76c7140b325d4c98173c81a235a6b764f",
+  "tags": []
+}

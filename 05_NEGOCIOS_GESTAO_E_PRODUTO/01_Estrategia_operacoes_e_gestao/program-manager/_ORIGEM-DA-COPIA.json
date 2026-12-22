@@ -1,0 +1,18 @@
+{
+  "name": "program-manager",
+  "description": "Program management for multi-project coordination, portfolio governance, dependency tracking, benefits realization, charters, and steering-committee reporting. Use to stand up or run a program and escalate program status.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\program-manager\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\program-manager\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c7f30eb72d26688eca41d79651e8702465ae47c875e8fc148e855e69ecf91a25",
+  "tags": []
+}

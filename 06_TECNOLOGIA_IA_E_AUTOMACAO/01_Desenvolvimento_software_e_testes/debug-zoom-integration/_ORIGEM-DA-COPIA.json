@@ -1,0 +1,16 @@
+{
+  "name": "debug-zoom-integration",
+  "description": "Use when isolating failures.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\debug-zoom-integration\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "764c9be025df22f20cadde4bfc1a53bdf9932e740921ca8e17b75c379f91b00d",
+  "tags": []
+}

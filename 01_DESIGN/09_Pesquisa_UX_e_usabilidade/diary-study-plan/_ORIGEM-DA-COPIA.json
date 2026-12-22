@@ -1,0 +1,33 @@
+{
+  "name": "diary-study-plan",
+  "description": "Design a diary study plan with prompts, duration, participant criteria, and analysis framework. Use when you need to understand user behavior over time in natural contexts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\diary-study-plan\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::diary-study-plan/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\diary-study-plan\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\design-research\\skills\\diary-study-plan\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\diary-study-plan\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::diary-study-plan/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\design-research\\skills\\diary-study-plan\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\diary-study-plan\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::diary-study-plan/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\design-research\\skills\\diary-study-plan\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\diary-study-plan\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::diary-study-plan/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ae0308de4fe4b5a121012332b6ac46910de45bbccd0e2ce29e06d3ffcc694656",
+  "tags": [
+    "Design"
+  ]
+}

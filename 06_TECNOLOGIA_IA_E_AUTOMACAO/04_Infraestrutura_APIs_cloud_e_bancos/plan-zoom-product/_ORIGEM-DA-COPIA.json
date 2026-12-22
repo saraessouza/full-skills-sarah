@@ -1,0 +1,16 @@
+{
+  "name": "plan-zoom-product",
+  "description": "Use when choosing products.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\plan-zoom-product\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "bb2f1f3917659f341bf2d71e6ac2143488f8c2f421aa13b55b61a4a406ba3edd",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "jira-integration",
+  "description": "Jira チケットの取得、要件分析、チケットステータスの更新、コメントの追加、またはイシューのトランジションを行う際に使用します。MCP または直接 REST 呼び出しによる Jira API パターンを提供します。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/jira-integration/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "d12aaddfa31830c268c786c16f2536bc62a0c7dbf1979d17c23562b8e91ecfff",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "commercial-policy",
+  "description": "Commercial policy: the governance framework defining what terms sales can offer and what triggers approval. Use when authoring a policy charter, defining discount/payment/liability rules, auditing deals, or generating a regional policy.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\commercial-policy\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\commercial-policy\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "d8fa7d1251b47ab0b7312a6dc067a9cf881e456279b601b09f745c80cf7cd3dd",
+  "tags": []
+}

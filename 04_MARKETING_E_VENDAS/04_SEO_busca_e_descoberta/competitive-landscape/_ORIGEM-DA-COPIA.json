@@ -1,0 +1,17 @@
+{
+  "name": "competitive-landscape",
+  "description": "Map SEO market leaders, winning content themes, keyword coverage, backlinks, and strategic gaps.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/competitive-landscape/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/plugins/openseo/skills/competitive-landscape/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "02be7e5dcd00055b0ffab16529a92036b06733c0714083c527a42f1c6b371a2a",
+  "tags": []
+}

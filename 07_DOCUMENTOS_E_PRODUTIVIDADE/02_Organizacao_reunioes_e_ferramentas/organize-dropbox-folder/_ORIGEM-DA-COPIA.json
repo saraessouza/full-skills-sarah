@@ -1,0 +1,16 @@
+{
+  "name": "organize-dropbox-folder",
+  "description": "Organize Dropbox files and folders by creating folders, copying content, or moving content into a cleaner structure. Use when the user asks to organize, archive, consolidate, restructure, copy, or move Dropbox content.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\dropbox\\skills\\organize-dropbox-folder\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "3d20344c6451c79c9c0d537ee07b505e6b7e4807cb92ebf98c1acdeeacb56b79",
+  "tags": []
+}

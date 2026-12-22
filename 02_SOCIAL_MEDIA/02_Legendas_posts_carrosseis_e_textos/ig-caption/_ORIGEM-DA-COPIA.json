@@ -1,0 +1,22 @@
+{
+  "name": "ig-caption",
+  "description": "Write the Instagram caption - the line that survives the \"... more\" cut, the body, the single ask, the search terms and the three hashtags - and lint it before it goes out. Use when the user says \"write the caption\", \"caption this\", \"what do I put in the description\", has a reel or a carousel ready and needs the text, or asks about hashtags.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ig-caption\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-agent.zip::instagram-agent/skills/ig-caption/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-agent\\skills\\ig-caption\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local",
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "34bcc213f5510d260971eeac167777f92ed4783042e3b2a3af4b1a9bdbbd67fb",
+  "tags": [
+    "Social media"
+  ]
+}

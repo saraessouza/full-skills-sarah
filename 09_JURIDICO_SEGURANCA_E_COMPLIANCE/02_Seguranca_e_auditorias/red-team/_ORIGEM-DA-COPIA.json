@@ -1,0 +1,18 @@
+{
+  "name": "red-team",
+  "description": "This skill should be used when the user asks to \"plan a red team engagement\", \"scope a penetration test\", \"design a security assessment methodology\", \"create rules of engagement\", or \"plan an adversary simulation\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\red-team\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\red-team\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "86c2c3c3dba117c895d044131736919ded39c38f70eecd54216299fbada44044",
+  "tags": []
+}

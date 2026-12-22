@@ -1,0 +1,33 @@
+{
+  "name": "design-principles",
+  "description": "Define a set of actionable design principles that guide decision-making and resolve trade-offs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design-principles\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::design-principles/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\design-principles\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\design-principles\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::design-principles/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\ux-strategy\\skills\\design-principles\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\design-principles\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::design-principles/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\ux-strategy\\skills\\design-principles\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\ux-strategy\\skills\\design-principles\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\design-principles\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::design-principles/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c44c5978bd5badfff41b060683a9ffcdedd6bde7ac00d5f159d79c386c84310c",
+  "tags": [
+    "Design"
+  ]
+}

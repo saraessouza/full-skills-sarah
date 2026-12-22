@@ -1,0 +1,17 @@
+{
+  "name": "quarkus-tdd",
+  "description": "Desarrollo guiado por pruebas para Quarkus 3.x LTS usando JUnit 5, Mockito, REST Assured, pruebas Camel y JaCoCo. Usar al agregar funcionalidades, corregir bugs o refactorizar servicios orientados a eventos.",
+  "kind": "Skill",
+  "language": "Espanhol",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/es/skills/quarkus-tdd/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Espanhol"
+  ],
+  "fingerprint": "0e6bc761644518053389c05b84c0b344e0a61746958bc9cd684190c834e56973",
+  "tags": []
+}

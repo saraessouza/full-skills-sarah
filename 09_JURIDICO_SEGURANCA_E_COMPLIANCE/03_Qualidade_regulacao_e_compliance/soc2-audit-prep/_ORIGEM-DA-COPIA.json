@@ -1,0 +1,18 @@
+{
+  "name": "soc2-audit-prep",
+  "description": "SOC 2 audit-prep playbook: the 4/8/12-week sprint to audit-ready for a Type I or Type II observation. Use when the audit is scheduled, when readiness assessment surfaced gaps and you need a sprint plan, or when evidence is missing or stale.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "03_Qualidade_regulacao_e_compliance",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\soc2-audit-prep\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\soc2-audit-prep\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4909355aafb2fbeba93c57981b4b8c88c3cdf25f22205d58eb2ec2c875c28760",
+  "tags": []
+}

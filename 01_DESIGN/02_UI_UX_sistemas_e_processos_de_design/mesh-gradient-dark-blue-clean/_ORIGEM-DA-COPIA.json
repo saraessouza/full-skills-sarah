@@ -1,0 +1,22 @@
+{
+  "name": "mesh-gradient-dark-blue-clean",
+  "description": "Create a futuristic, premium, clean dark-blue mesh-gradient design system across background rendering, hero shell, navigation, floating nodes, framed sections, CTAs, and motion. Use when the interface needs a near-black navy foundation, procedural blue mesh atmosphere, disciplined minimal structure, and infrastructural or planetary depth.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\mesh-gradient-dark-blue-clean\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\mesh-gradient-dark-blue-clean\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\mesh-gradient-dark-blue-clean\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4fdf6803092e178ad9ac6f90eb5e040e5304003f471bb9ed5e8e3a1a3f5b65b5",
+  "tags": [
+    "Design"
+  ]
+}

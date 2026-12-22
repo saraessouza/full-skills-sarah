@@ -1,0 +1,20 @@
+{
+  "name": "reels-series",
+  "description": "Planejamento e criação de séries de conteúdo para Instagram Reels e vídeos curtos. Use para escolher temas amplos, validar ideias, criar nomes com promessa/curiosidade/pessoalidade, escrever roteiros episódicos com gancho fixo e dor + reversão de culpa, gerar os próximos episódios, revisar roteiros e diagnosticar travas de produção ou crescimento.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "03_Reels_TikTok_e_YouTube",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\reels-series\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\reels-series\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "15b67455feb22c52a177ece724c0e1d6cb961b8ba2cb8fbfc2ab24376e22133d",
+  "tags": [
+    "Social media"
+  ]
+}

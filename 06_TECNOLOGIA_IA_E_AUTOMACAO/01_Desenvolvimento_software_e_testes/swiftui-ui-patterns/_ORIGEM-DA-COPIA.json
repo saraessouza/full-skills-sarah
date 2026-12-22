@@ -1,0 +1,16 @@
+{
+  "name": "swiftui-ui-patterns",
+  "description": "Build and refactor SwiftUI UI with component patterns and examples. Use when shaping navigation, state, layouts, controls, or screen composition.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-ios-apps\\skills\\swiftui-ui-patterns\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "51930a91ef5685a6a9546dee9b00ad56ac6d7454dcb2ffcc35f331a1f3b8fae2",
+  "tags": []
+}

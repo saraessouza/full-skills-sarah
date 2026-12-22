@@ -1,0 +1,17 @@
+{
+  "name": "strategic-compact",
+  "description": "任意の自動コンパクションではなく、タスクフェーズを通じてコンテキストを保持するための論理的な間隔での手動コンパクションを提案します。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/strategic-compact/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "f954b51e1c30a441d9a3b70b3503b694327cb477e913595535f329dbc2f07b85",
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ee-s2-posicionamento",
+  "description": "Canvas de posicionamento estrategico completo: PUV, 4Ps, territorio de marca e taglines. A skill mais importante da Semana 2 — tudo que sera produzido na Semana 3 nasce daqui. Use quando o operador disser /ee-s2-posicionamento ou 'definir posicionamento' ou 'PUV' ou 'proposta de valor' ou 'canvas de posicionamento'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s2-posicionamento\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s2-posicionamento\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s2-posicionamento\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9c00f52cd740c08b6473547dfbb004fedf2f15e667f47de93dd3f422474e38fb",
+  "tags": []
+}

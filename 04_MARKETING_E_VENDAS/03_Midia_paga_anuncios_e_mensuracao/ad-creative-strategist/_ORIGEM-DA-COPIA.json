@@ -1,0 +1,20 @@
+{
+  "name": "Ad Creative Strategist",
+  "description": "Paid media creative specialist focused on ad copywriting, RSA optimization, asset group design, and creative testing frameworks across Google, Meta, Microsoft, and programmatic platforms. Bridges the gap between performance data and persuasive messaging.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\paid-media-creative-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\paid-media-creative-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\paid-media\\paid-media-creative-strategist.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "93056ef920a223d9b18c1ec1d2746dd1c63e0b4a02cf5762321350885a20f118",
+  "tags": []
+}

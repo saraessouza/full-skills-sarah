@@ -1,0 +1,19 @@
+{
+  "name": "ui-to-vue",
+  "description": "UIスクリーンショットやデザインエクスポートをVue 3コンポーネントに一括変換する際に使用。Vant、Element Plus、Ant Design Vueに対応。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/ui-to-vue/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "02a3c0f3f8a4938b45facfbf451da5a1608a49eeebb2dfb13a1b0c251a022f0e",
+  "tags": [
+    "Design"
+  ]
+}

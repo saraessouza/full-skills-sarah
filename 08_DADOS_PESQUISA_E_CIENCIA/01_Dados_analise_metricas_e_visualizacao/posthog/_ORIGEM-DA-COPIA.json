@@ -1,0 +1,16 @@
+{
+  "name": "posthog",
+  "description": "Analyze product data and manage product tooling in PostHog. Use when the user wants product analytics or insights, HogQL/SQL queries, feature flags, experiments and A/B tests, error tracking, session replay, surveys, LLM analytics, dashboards, data warehouse, or PostHog documentation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\posthog\\skills\\posthog\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "40dfd1814c2a0397d79ca83f525b4a889f0a43bc6a326e01039a8755bfb88ed4",
+  "tags": []
+}

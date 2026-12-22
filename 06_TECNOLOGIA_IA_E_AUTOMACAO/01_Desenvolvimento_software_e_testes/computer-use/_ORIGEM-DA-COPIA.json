@@ -1,0 +1,18 @@
+{
+  "name": "computer-use",
+  "description": "Control Windows apps from ChatGPT",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\bundled-marketplaces\\openai-bundled\\plugins\\computer-use\\skills\\computer-use\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-bundled\\computer-use\\26.1201.41126\\skills\\computer-use\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida",
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "993f10250453a67525fdce204b63eb43895d396f5bc3362ab363feea912a38f1",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cloud-environment-runtime",
+  "description": "Use when a task needs guidance on denied GitHub pushes, workspace files, tools, setup, SSH, network access, or service previews on a managed Codex Cloud computer.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\cloud-environment\\0.2.6\\skills\\runtime\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "6758b8d7e921f687c4c6ef62a9aa8e18a45195a7b86f1a9504b87737e5993c28",
+  "tags": []
+}

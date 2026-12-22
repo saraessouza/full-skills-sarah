@@ -1,0 +1,16 @@
+{
+  "name": "App Store Optimizer",
+  "description": "Expert app store marketing specialist focused on App Store Optimization (ASO), conversion rate optimization, and app discoverability",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\marketing\\marketing-app-store-optimizer.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "b5e953c678ef929fc339ba5b8e751ccdb7e945217199dc95c7ad6982510217f0",
+  "tags": []
+}

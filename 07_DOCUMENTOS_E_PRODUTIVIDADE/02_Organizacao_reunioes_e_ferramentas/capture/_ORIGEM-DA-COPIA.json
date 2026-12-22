@@ -1,0 +1,18 @@
+{
+  "name": "capture",
+  "description": "Build a trusted capture-and-triage front door so no commitment lives in your head. Use when open loops keep slipping, an inbox has become a backlog, or vague notes never turn into action.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\capture\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\capture\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5f796e84678f1cd90f18dcdfa9b42431fcfcd478570bae25c19bd9e444961ebe",
+  "tags": []
+}

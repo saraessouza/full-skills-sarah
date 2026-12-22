@@ -1,0 +1,16 @@
+{
+  "name": "notion-create-my-team-handbook",
+  "description": "Create a team handbook in Notion from scattered processes, team documents, requests, and chat context. Make procedures easy to find, show who maintains them, and track related requests.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\notion\\3.0.9\\skills\\notion-create-my-team-handbook\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "13f6b8ab7b1a3406411c299271ee500027b27d4216bd7e61ade7a0a643a50039",
+  "tags": []
+}

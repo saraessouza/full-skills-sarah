@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conduzir Reuniões Eficazes"
+  short_description: "Reduza reuniões e melhore decisões coletivas"
+  default_prompt: "Use $run-effective-meetings para decidir se precisamos reunir e desenhar a reunião certa."

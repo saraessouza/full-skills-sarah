@@ -1,0 +1,18 @@
+{
+  "name": "rag-architect",
+  "description": "Design RAG pipelines: chunking, retrieval evaluation, and architecture. Use when building a RAG system, selecting a chunking strategy, choosing a vector database, optimizing retrieval quality, or evaluating with RAGAS metrics.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\rag-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\rag-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5a19dc392f0eaf4285913bf60f0b12ebba2862cb1cb6dbb4038642e84f16ba7d",
+  "tags": []
+}

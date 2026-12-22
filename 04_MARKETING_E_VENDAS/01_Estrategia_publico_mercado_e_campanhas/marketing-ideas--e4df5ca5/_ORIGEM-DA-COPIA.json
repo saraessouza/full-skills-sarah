@@ -1,0 +1,20 @@
+{
+  "name": "marketing-ideas",
+  "description": "Library of 139+ proven marketing strategies organized by category, stage, budget, and timeline across content, SEO, paid, social, email, and growth. Use when brainstorming marketing ideas, planning growth strategies, or ideating campaigns.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\marketing-ideas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\marketing-ideas\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e4df5ca574fc9b71a863a563766be91400fa5f8e565b84d4fb6ab53c580a4182",
+  "tags": [
+    "Social media"
+  ]
+}

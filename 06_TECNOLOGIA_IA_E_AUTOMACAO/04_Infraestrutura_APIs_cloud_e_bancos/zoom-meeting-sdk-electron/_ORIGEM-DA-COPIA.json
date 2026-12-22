@@ -1,0 +1,16 @@
+{
+  "name": "zoom-meeting-sdk-electron",
+  "description": "Zoom Meeting SDK for Electron desktop applications. Use when embedding Zoom meetings in an Electron app\nwith the Node addon wrapper, JWT auth, join/start flows, settings controllers, and raw data integration.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\meeting-sdk\\electron\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "1938951ae5e174cb400381077e459f5b53071346d2212bc915b1911203dc2c17",
+  "tags": []
+}

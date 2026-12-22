@@ -1,0 +1,20 @@
+{
+  "name": "brand-packaging",
+  "description": "Create a packaging design brief — structure, visual direction, hierarchy, materials, and unboxing experience. Use when the user says \"packaging design\", \"packaging brief\", \"product packaging\", \"packaging direction\", \"label design\", \"packaging identity\", \"unboxing experience\", \"packaging look and feel\", \"brief my packaging designer\", \"packaging for my product\", \"packaging strategy\", \"retail packaging\", \"e-commerce packaging\", \"what should my packaging look like\", or is briefing a designer, agency, or manufacturer on packaging requirements.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-packaging\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-packaging\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "62277c3aa5bf5f4bbd0ace87eb322a677f6f6f9709ae41f579924023e360c5ae",
+  "tags": [
+    "Design"
+  ]
+}

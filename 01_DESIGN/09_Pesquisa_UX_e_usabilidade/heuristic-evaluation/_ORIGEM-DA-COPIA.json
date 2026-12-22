@@ -1,0 +1,33 @@
+{
+  "name": "heuristic-evaluation",
+  "description": "Conduct expert heuristic evaluations using Nielsen's heuristics and domain-specific criteria.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\heuristic-evaluation\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::heuristic-evaluation/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\heuristic-evaluation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\heuristic-evaluation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\prototyping-testing\\skills\\heuristic-evaluation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::heuristic-evaluation/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\heuristic-evaluation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\prototyping-testing\\skills\\heuristic-evaluation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::heuristic-evaluation/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\prototyping-testing\\skills\\heuristic-evaluation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\heuristic-evaluation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::heuristic-evaluation/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "26a711aad07898a720ebfb1ea1673ab193985d33425a67a6c9faabf9240fe5e3",
+  "tags": [
+    "Design"
+  ]
+}

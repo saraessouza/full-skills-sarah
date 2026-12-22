@@ -1,0 +1,16 @@
+{
+  "name": "run-integration-tests",
+  "description": "Run integration tests to verify that extension components work together correctly. Use this after modifying component interactions or event handling.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.antigravity\\extensions\\ms-python.vscode-python-envs-1.20.1-universal\\.github\\skills\\run-integration-tests\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "f24ca89207ee8a746ddd7d673b1fa68eb0a1ef41c4f8227c4a4555cf084e2b6f",
+  "tags": []
+}

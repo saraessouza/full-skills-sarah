@@ -1,0 +1,18 @@
+{
+  "name": "onboarding-cro",
+  "description": "Post-signup user onboarding optimization covering activation metrics, time-to-value reduction, onboarding flow design, empty state optimization, multi-channel coordination, and stalled user recovery.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\onboarding-cro\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\onboarding-cro\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0c396b4086991b67818ad492ea5b95d2adc084c7842a79620bb3a82cc4bf1e8d",
+  "tags": []
+}

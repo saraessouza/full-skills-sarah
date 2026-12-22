@@ -1,0 +1,17 @@
+{
+  "name": "local-seo",
+  "description": "Audit a Google Business Profile, compare it to local competitors, and map Maps visibility around a location.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/local-seo/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/plugins/openseo/skills/local-seo/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "9d91fe22a6b395306b0227b797b2b19fc842e1a43c4657e96a907c1b1eb17827",
+  "tags": []
+}

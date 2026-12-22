@@ -1,0 +1,18 @@
+{
+  "name": "capa-officer",
+  "description": "CAPA system management for medical device QMS, covering root cause analysis, corrective action planning, and effectiveness verification. Use for CAPA investigations, 5-Why and fishbone analysis, and corrective action tracking.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "03_Qualidade_regulacao_e_compliance",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\capa-officer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\capa-officer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "40a89ad77654b6d27604b5ad0bfddea78265c84552c6ad17b9abcb1d671f6274",
+  "tags": []
+}

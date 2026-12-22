@@ -1,0 +1,20 @@
+{
+  "name": "product-proof-saas",
+  "description": "Create or redesign SaaS and AI product landing pages where a real workflow, interface, or deterministic demo is the central proof. Use for pale atmospheric shells, product UI in the hero, prompt-to-output stories, audience tabs, compact feature modules, honest pricing comparisons, and FAQ handoffs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\product-proof-saas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\product-proof-saas\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\product-proof-saas\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fb61522f8f6ffb69be0c090fcd06d16f7f404b773c748d8e32c236ba8ca97032",
+  "tags": []
+}

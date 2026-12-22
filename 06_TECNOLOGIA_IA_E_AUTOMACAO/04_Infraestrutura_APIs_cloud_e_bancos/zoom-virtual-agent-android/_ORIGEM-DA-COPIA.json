@@ -1,0 +1,17 @@
+{
+  "name": "zoom-virtual-agent-android",
+  "description": "Zoom Virtual Agent Android integration via WebView. Use for Java/Kotlin bridge callbacks, native URL handling, support_handoff relay, and lifecycle-safe embedding.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins-backup-1WQlTl\\repo\\plugins\\zoom\\skills\\virtual-agent\\android\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\virtual-agent\\android\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "c9d64e183e2f7f02a11ff3aed0a04ad63cb6188590bcc6e88eb20b520b4ce4a7",
+  "tags": []
+}

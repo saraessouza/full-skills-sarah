@@ -1,0 +1,18 @@
+{
+  "name": "sprint-retrospective",
+  "description": "Data-driven sprint retrospectives from git history — velocity, cycle/lead time, contributor insights, and churn hotspots. Use to run a retrospective, analyze team velocity or throughput, or generate a retro report from commit history.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\sprint-retrospective\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\sprint-retrospective\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "53d80cfa3b2d5bf37b52a70cde567395878004b543e005821b8296f8b21d390f",
+  "tags": []
+}

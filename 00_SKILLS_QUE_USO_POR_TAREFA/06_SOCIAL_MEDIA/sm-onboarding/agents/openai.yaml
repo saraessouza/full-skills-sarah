@@ -1,0 +1,6 @@
+interface:
+  display_name: "Diagnóstico e entrada de cliente"
+  short_description: "Diagnóstico e entrada de cliente"
+  default_prompt: "Use $sm-onboarding para continuar o trabalho deste cliente a partir do Drive e do estado aprovado."
+policy:
+  allow_implicit_invocation: true

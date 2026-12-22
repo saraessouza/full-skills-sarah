@@ -1,0 +1,18 @@
+{
+  "name": "marketing-strategy-pmm",
+  "description": "Product marketing skill for positioning, GTM strategy, competitive intelligence, and product launches. Covers April Dunford positioning, ICP definition, competitive battlecards, launch playbooks, and international market entry.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\marketing-strategy-pmm\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\marketing-strategy-pmm\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b9baf6c9e884980f9bf5b17686d8c2bd203021a4d8b210cd70d7e66e106875da",
+  "tags": []
+}

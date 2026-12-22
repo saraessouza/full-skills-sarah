@@ -1,0 +1,16 @@
+{
+  "name": "Content Creator",
+  "description": "Expert content strategist and creator for multi-platform campaigns. Develops editorial calendars, creates compelling copy, manages brand storytelling, and optimizes content for engagement across all digital channels.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\marketing\\marketing-content-creator.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "3026fa3207589335d9cfd8ed09b4540726ee53b72ecc80d4f97219ce3b902a9b",
+  "tags": []
+}

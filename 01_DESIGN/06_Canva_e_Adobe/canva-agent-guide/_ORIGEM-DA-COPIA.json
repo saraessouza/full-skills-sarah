@@ -1,0 +1,19 @@
+{
+  "name": "canva-agent-guide",
+  "description": "Start here for any Canva task. Explains how to discover the Canva MCP tools and skills available in the current session, which tool to use for which design job, the shape every multi-step Canva workflow follows, and how to write a new Canva skill. Use whenever the user wants to create, edit, review, resize, brand-check, import, export, or bulk-produce a design, presentation, deck, slides, report, doc, poster, flyer, social post, image, or video, even when they do not name Canva; when it is unclear which Canva tool or skill applies; when no existing skill fits a multi-step Canva workflow; or when asked to build or update a Canva skill. For Canva product questions, use the Help Center or the connected help tool if available.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "06_Canva_e_Adobe",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\canva\\17.0.4\\skills\\canva-agent-guide\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "1e79eb2d8fbd39d47f59bffe002821c46b5b0c013f4231db708fea49052f6acc",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "fitts-law",
+  "description": "Apply Fitts's Law to size and position interactive targets for fast, accurate interaction.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\fitts-law\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::fitts-law/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\fitts-law\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\fitts-law\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::fitts-law/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\fitts-law\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::fitts-law/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\fitts-law\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::fitts-law/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "00a6b3f57c1a94556bde1065720adec9b65dff5608ef2df378e4a54c6f215360",
+  "tags": [
+    "Design"
+  ]
+}

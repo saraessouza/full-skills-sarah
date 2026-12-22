@@ -1,0 +1,16 @@
+{
+  "name": "simple-issue-description",
+  "description": "Turn a rough bug report, feature request, support note, or pull request into a short, plain-language issue focused on the problem and desired behavior. Use when a contributor asks to simplify an issue, explain what a PR is for, create the corresponding issue for a PR, remove implementation detail from a report, or invokes /simple-issue-description.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/simple-issue-description/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "18e8fceac63cc09a1dfb6d304d62e1f61fc5d2eb2a133a1918938674b54bfc9f",
+  "tags": []
+}

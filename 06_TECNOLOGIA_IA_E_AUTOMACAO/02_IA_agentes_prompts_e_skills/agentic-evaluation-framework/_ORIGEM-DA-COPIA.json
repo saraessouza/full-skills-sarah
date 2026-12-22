@@ -1,0 +1,18 @@
+{
+  "name": "agentic-evaluation-framework",
+  "description": "This skill should be used when the user asks to \"evaluate LLM output quality\", \"set up LLM-as-judge\", \"build an eval rubric\", \"compare model outputs pairwise\", or \"measure agent quality\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\agentic-evaluation-framework\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\agentic-evaluation-framework\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "94c9a876f1081608b39c3cfcb0f8f2a502b90f670bd90c30f73e6b07ba835084",
+  "tags": []
+}

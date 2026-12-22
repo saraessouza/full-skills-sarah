@@ -1,0 +1,16 @@
+{
+  "name": "LSP/Index Engineer",
+  "description": "Language Server Protocol specialist building unified code intelligence systems through LSP client orchestration and semantic indexing",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\specialized\\lsp-index-engineer.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "68bb6dd50bc155854edfab86139ef688b0ca01ccb37414b6cfa614d63257737e",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "notion-knowledge-capture",
+  "description": "Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\vendor_imports\\skills\\skills\\.curated\\notion-knowledge-capture\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "45e0ceb52af2c817e257a719c94e1b0ce4b5a8ea3a923f70f3c7691238f2f253",
+  "tags": []
+}

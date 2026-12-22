@@ -1,0 +1,18 @@
+{
+  "name": "api-design-reviewer",
+  "description": "Review REST API designs for quality, consistency, and breaking changes. Lints OpenAPI specs, generates scorecards, and detects breaking changes between versions. Use when designing APIs, reviewing contracts, or managing API versioning.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\api-design-reviewer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\api-design-reviewer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e1b962431ed454208b7d994bdd50c5e5b3958b2daeb554b086b078485372e6e3",
+  "tags": []
+}

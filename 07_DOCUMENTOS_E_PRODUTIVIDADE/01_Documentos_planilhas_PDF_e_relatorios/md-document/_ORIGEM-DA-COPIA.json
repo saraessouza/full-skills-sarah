@@ -1,0 +1,18 @@
+{
+  "name": "md-document",
+  "description": "Convert authored markdown into a polished self-contained HTML document with a table of contents, numbered figures and tables, cross-references, footnotes, and print-ready CSS. Use when publishing a report, whitepaper, or memo.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\md-document\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\md-document\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "46cd242eb7c1f5773a83117c46cf7181ec41554de90b1c7b46e9397b2ce95373",
+  "tags": []
+}

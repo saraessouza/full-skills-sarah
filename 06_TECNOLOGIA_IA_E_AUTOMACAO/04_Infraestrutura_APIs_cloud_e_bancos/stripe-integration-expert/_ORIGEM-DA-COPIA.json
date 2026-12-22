@@ -1,0 +1,18 @@
+{
+  "name": "stripe-integration-expert",
+  "description": "Implement Stripe integrations for SaaS billing: subscriptions, checkout, proration, usage- based billing, idempotent webhooks, customer portal, dunning, and SCA. Use when building billing, handling webhooks, or testing with Stripe CLI.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\stripe-integration-expert\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\stripe-integration-expert\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "36425eba889f2c531998f5ce2d5dfb5aae89587dd9881e744eeb077504f761c1",
+  "tags": []
+}

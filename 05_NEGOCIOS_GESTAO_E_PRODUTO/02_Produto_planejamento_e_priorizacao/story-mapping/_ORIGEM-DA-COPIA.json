@@ -1,0 +1,18 @@
+{
+  "name": "story-mapping",
+  "description": "Jeff Patton-style user story mapping for visualizing user journeys, MVP definition, release planning, backlog sequencing, and cross-team alignment.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\story-mapping\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\story-mapping\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cfb7fc1e42ca0919844980ff8b80beb35403da8a907c9c00cd94b7f7690ef416",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "cycle-time-analyzer",
+  "description": "Flow metrics analyzer (lead time, cycle time, throughput, WIP, aging WIP) for sprint and team health, with cumulative flow diagrams.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\cycle-time-analyzer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\cycle-time-analyzer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4b5baae397fa22041f8af6b0ab66f34c8db15488a7641a075df9c17d79db8154",
+  "tags": []
+}

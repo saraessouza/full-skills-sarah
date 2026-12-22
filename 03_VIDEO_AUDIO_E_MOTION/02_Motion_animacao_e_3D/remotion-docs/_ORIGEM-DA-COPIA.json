@@ -1,0 +1,16 @@
+{
+  "name": "remotion-docs",
+  "description": "Search Remotion documentation",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-docs\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "0c1dfdd4f2393de83c2510d612522633405974ae92499392115dda9d5691a24a",
+  "tags": []
+}

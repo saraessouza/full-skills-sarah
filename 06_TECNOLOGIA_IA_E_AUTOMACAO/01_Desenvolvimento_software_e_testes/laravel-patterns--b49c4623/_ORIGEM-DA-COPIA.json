@@ -1,0 +1,17 @@
+{
+  "name": "laravel-patterns",
+  "description": "Patrones de arquitectura Laravel, routing/controladores, Eloquent ORM, capas de servicio, colas, eventos, caché y API resources para aplicaciones en producción.",
+  "kind": "Skill",
+  "language": "Espanhol",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/es/skills/laravel-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Espanhol"
+  ],
+  "fingerprint": "b49c46233c89fbdd8acfbc03a2beca2d6b40cfc532a539813c2b7df1bd2f0854",
+  "tags": []
+}

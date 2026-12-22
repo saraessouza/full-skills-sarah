@@ -1,0 +1,18 @@
+{
+  "name": "senior-backend",
+  "description": "Backend development with Node.js/Express/Fastify and PostgreSQL. Use when designing REST or GraphQL APIs, optimizing database queries, implementing authentication, building microservices, handling migrations, or reviewing backend code.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-backend\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-backend\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ee108e0c144d588c2e565357c9080df7ba69a3d187dbb1c772cd86f8f5e011e6",
+  "tags": []
+}

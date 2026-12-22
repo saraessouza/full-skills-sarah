@@ -1,0 +1,18 @@
+{
+  "name": "legal-red-team",
+  "description": "Adversarial verification for AI-generated legal content. Use when fact-checking legal documents, validating citations, detecting hallucinations, scoring document quality, or assessing distribution readiness.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "01_Juridico_contratos_e_privacidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\legal-red-team\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\legal-red-team\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2b45e0d556ef2707f28a2aeb59d7a9fdc508cb6918e6850cfc63589b4693dbc1",
+  "tags": []
+}

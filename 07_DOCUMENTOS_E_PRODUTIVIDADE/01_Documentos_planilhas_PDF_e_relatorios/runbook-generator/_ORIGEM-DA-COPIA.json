@@ -1,0 +1,18 @@
+{
+  "name": "runbook-generator",
+  "description": "Generate operational runbooks from codebase analysis covering deployment, incident response, scaling, and monitoring, with copy-paste commands and rollback steps. Use when bootstrapping ops docs, preparing for on-call, or post-incident.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\runbook-generator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\runbook-generator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "bcb6e9a6e163557b57ad07a6397a11e1258986639855e98b4235fabce0b1474b",
+  "tags": []
+}

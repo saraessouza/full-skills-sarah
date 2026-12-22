@@ -1,0 +1,17 @@
+{
+  "name": "hookify-rules",
+  "description": "自動フック実装、イベントドリブン実行、およびルール駆動ワークフロー。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/hookify-rules/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "74ffb180abe27b944b1e95149c43e995cb414211355a474b65a70372a4fe23a0",
+  "tags": []
+}

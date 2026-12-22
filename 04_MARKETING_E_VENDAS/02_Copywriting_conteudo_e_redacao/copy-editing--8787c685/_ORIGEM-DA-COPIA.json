@@ -1,0 +1,20 @@
+{
+  "name": "copy-editing",
+  "description": "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' or 'copy sweep.' This skill provides a systematic approach to editing marketing copy through multiple focused passes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\copy-editing\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\copy-editing\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\copy-editing\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8787c685d56398d95aa8d2ebf9253de7cd7b5fa5a977acd9cd3765343e5ce3f3",
+  "tags": []
+}

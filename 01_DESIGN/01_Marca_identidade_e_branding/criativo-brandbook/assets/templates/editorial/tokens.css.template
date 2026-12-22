@@ -1,0 +1,19 @@
+/* ============================================
+   Brandbook editorial — tokens.css
+   Este arquivo é GERADO POR PROJETO pelo composer.
+   Ele define os tokens de marca (cores e fontes) do cliente.
+
+   Os valores entre {{...}} são substituídos pelo composer.
+   ============================================ */
+
+:root {
+  /* Cores de marca */
+  --brand-primary: {{BRAND_PRIMARY_HEX}};
+  --brand-primary-ink: {{BRAND_PRIMARY_INK}};   /* branco ou preto, calculado por contraste */
+  --brand-accent: {{BRAND_ACCENT_HEX}};
+
+  /* Fontes */
+  --font-display: {{FONT_DISPLAY_STACK}};
+  --font-body: {{FONT_BODY_STACK}};
+  --font-narrow: {{FONT_NARROW_STACK}};
+}

@@ -1,0 +1,20 @@
+{
+  "name": "video-content-strategist",
+  "description": "This skill should be used when the user asks to \"plan video content\", \"create a video calendar\", \"optimize video SEO\", \"analyze thumbnail performance\", \"improve video titles\", \"schedule video production\", or \"build a YouTube strategy\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "03_Reels_TikTok_e_YouTube",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\video-content-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\video-content-strategist\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "945da4b20f18ab6ca446c71e0445832f7c25a1fad009531ad4958173ffbd2533",
+  "tags": [
+    "Social media"
+  ]
+}

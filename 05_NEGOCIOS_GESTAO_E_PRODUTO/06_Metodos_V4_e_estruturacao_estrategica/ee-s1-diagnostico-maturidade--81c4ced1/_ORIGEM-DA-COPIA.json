@@ -1,0 +1,20 @@
+{
+  "name": "ee-s1-diagnostico-maturidade",
+  "description": "Analisa a maturidade digital do cliente (5 pilares: Mídia, Orgânico/SEO, Criativos, CRM, CRO) com base em dados V4MOS ou briefing. Gera score por pilar, benchmark setorial e sequência de turnaround. Use quando o operador disser 'maturidade', 'diagnóstico digital', 'score', ou na Semana 2 (POP 2.4).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s1-diagnostico-maturidade\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s1-diagnostico-maturidade\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s1-diagnostico-maturidade\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "81c4ced11749cbfa2ba08233d0ce7d5d459884e7fc0738590cd0cba2d89c93bf",
+  "tags": []
+}

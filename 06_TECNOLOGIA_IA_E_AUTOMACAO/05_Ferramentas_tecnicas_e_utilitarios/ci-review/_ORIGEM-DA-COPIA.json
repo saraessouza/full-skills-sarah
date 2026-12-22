@@ -1,0 +1,16 @@
+{
+  "name": "ci-review",
+  "description": "The scan that the plugin's GitHub Action runs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\plugins\\marketplaces\\claude-plugins-official\\plugins\\claude-security\\skills\\ci-review\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "a5609d295ce2166d4d88edeee82aa222ec979f2d6945f6fee72a3a3545fdf03a",
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ee-s3-pdv-gmn",
+  "description": "[STUB — conteúdo em desenvolvimento] Audita o perfil (completude, fotos, reviews, posts, insights), faz benchmark vs concorrentes locais e gera plano de ação + tracking de ligações e rotas. Deriva de ee-s3-gmb-otimizacao. Use quando o operador disser /ee-s3-pdv-gmn ou o nome do entregável.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s3-pdv-gmn\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s3-pdv-gmn\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s3-pdv-gmn\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f0e91aebc2cb1ba4f6e0a68be9d1449041ba08aee7f12b4800e32083e8903fdf",
+  "tags": []
+}

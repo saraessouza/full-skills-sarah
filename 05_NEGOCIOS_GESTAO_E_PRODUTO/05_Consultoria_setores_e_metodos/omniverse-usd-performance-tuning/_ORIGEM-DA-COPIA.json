@@ -1,0 +1,16 @@
+{
+  "name": "omniverse-usd-performance-tuning",
+  "description": "Top-level workflow skill for USD performance diagnosis and optimization. Use for slow loading, high memory, low FPS, or 'optimize my scene' requests; delegates auth/runtime setup to Phase 0 owners.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\nvidia\\skills\\omniverse-usd-performance-tuning\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "eacc02e13a333d7ab3df1cedaf9202cc9bffbb2a6f197b33780388ba7233016c",
+  "tags": []
+}

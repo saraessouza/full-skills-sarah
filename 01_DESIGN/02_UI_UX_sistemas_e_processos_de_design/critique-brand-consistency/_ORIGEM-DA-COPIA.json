@@ -1,0 +1,30 @@
+{
+  "name": "critique-brand-consistency",
+  "description": "Critique a screen's brand consistency against mood.md, voice.md, and tokens.md.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\critique-brand-consistency\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::critique-brand-consistency/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\critique-brand-consistency\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\critique-brand-consistency\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::critique-brand-consistency/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\critique-brand-consistency\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::critique-brand-consistency/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\critique-brand-consistency\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::critique-brand-consistency/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1dc3712cc99c3d8e130c664872f5b88377f0ae7d793669f9dd987af257f40d64",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "think",
+  "description": "Deep multi-framework reasoning using Gemini. Use for complex problem analysis, challenging ideas, and evaluating multiple options with structured thinking.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\think\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\think\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\think\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\think\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9b6274aa24bfa82b06145b7888fe4238928beebd7f6578fd9e91d0ca4d11a1e7",
+  "tags": []
+}

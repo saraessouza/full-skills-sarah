@@ -1,0 +1,16 @@
+{
+  "name": "clinicaltrials-skill",
+  "description": "Submit compact ClinicalTrials.gov API v2 requests for study search, metadata, enums, search areas, and field statistics. Use when a user wants concise ClinicalTrials.gov summaries",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\life-science-research\\skills\\clinicaltrials-skill\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "46ed80231fd954d7f07c39ddc5e35b5fef94694d3fa3dc8d367f157ad7ee89de",
+  "tags": []
+}

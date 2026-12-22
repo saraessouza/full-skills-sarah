@@ -1,0 +1,16 @@
+{
+  "name": "ngs-bulk-rnaseq",
+  "description": "Dispatch bulk RNA-seq requests to FASTQ-to-count QC or count-matrix differential-expression skills using nf-core/rnaseq, STAR, Salmon, featureCounts, MultiQC, and R/Bioconductor workflows.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\ngs-analysis\\skills\\ngs-bulk-rnaseq\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "0e3c9287132ece2023d06ac694f1f4540a40f89d3d30e74cdf5105c9e2a1bf36",
+  "tags": []
+}

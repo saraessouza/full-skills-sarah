@@ -1,0 +1,18 @@
+{
+  "name": "target-audience",
+  "description": "Define a brand's target audience with deep personas, psychographics, and ICP (Ideal Customer Profile). Use when the user says \"target audience\", \"ideal customer\", \"customer persona\", \"audience persona\", \"ICP\", \"who is our customer\", \"define our audience\", \"audience research\", \"buyer persona\", \"who should we be targeting\", \"audience profile\", \"customer profile\", \"who buys this\", or needs to understand their audience more deeply before investing in brand or marketing work.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\target-audience\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\target-audience\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ec52e864886fc4b0911b5499a872e698afc98a8db8e5b870a1dcb3e3715d386c",
+  "tags": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "gemini-carousel",
+  "description": "Generate a branded slide-by-slide LinkedIn carousel using Gemini. Takes source content, builds a design brief, waits for approval, then outputs per-slide image generation prompts. 1080x1350 vertical format. Use this skill whenever the user says \"carousel\", \"build a carousel\", \"turn this into a carousel\", \"gemini carousel\", or wants multi-slide LinkedIn content. Always includes an approval gate between brief and image generation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "04_Criativos_sociais_e_carrosseis",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\social-media-skills-main\\skills\\gemini-carousel\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "5422f47ebba3574ebcefb0c7e0c0ccdfa0444a615c545b526a4242244e1cc8b1",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "data-breach-response",
+  "description": "Data breach incident response with ENISA severity scoring, notification timelines, and compliance tracking. Use for breach assessment and response.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\data-breach-response\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\data-breach-response\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a3afad44a670ce3c8e1d70496d3663fdd1aa0deb10a5e66bf296a347302ac323",
+  "tags": []
+}

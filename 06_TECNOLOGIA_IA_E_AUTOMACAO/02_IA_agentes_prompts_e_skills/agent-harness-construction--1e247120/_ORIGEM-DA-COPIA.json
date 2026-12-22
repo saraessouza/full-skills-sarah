@@ -1,0 +1,17 @@
+{
+  "name": "agent-harness-construction",
+  "description": "AI エージェントのアクション空間、ツール定義、観測フォーマットを設計・最適化して完了率を向上させます。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/agent-harness-construction/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "1e247120bc4e8b02fc1d3a26a7527cff9a6cf2a6c3298c23149ea7fcbddcd0be",
+  "tags": []
+}

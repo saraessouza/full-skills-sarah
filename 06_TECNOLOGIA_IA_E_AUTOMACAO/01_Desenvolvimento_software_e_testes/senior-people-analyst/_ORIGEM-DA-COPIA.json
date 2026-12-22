@@ -1,0 +1,16 @@
+{
+  "name": "Senior People Analyst",
+  "description": "Senior people analytics agent for HR datasets, Excel, Power BI, SQL, statistics, metric governance, workforce insights, and stakeholder storytelling.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\people-performance\\people-performance-people-analyst.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "dd8c489d30be71fe5c3207060d96145e0a9f07aa1b1c21aa33e9afca3f4e059a",
+  "tags": []
+}

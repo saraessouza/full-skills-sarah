@@ -1,0 +1,18 @@
+{
+  "name": "saas-scaffolder",
+  "description": "Generate SaaS boilerplate with auth, database schemas, Stripe billing, multi-tenancy, API routes, and dashboard UI on a Next.js/TypeScript/Tailwind stack. Use when starting a new SaaS product, subscription app, or multi-tenant platform.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\saas-scaffolder\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\saas-scaffolder\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b65ae822050d6323a043d32c43d748922f5226b419b6d54f551a978d44779944",
+  "tags": []
+}

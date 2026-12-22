@@ -1,0 +1,22 @@
+{
+  "name": "brand-values-canvas",
+  "description": "Definição e priorização dos valores essenciais de uma marca. Use para criar a declaração de valores, comportamentos observáveis e critérios de decisão.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-values-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-values-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-values-canvas\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1c833d0b1f64f2944c6183ba17987cb97c5621947cfc5671d31aceec810b4491",
+  "tags": [
+    "Design"
+  ]
+}

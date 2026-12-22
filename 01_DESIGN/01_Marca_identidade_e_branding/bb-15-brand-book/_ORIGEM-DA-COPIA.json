@@ -1,0 +1,20 @@
+{
+  "name": "bb-15-brand-book",
+  "description": "BB 15 · Brand Book — consolida todo o trabalho de marca em um brand book (manual/plataforma de marca) pelo método Business Branding: propósito, visão, missão, valores, persona do público, diferencial, posicionamento, persona da marca, tagline, mensagem central, jornada do público e sistema de identidade, com instruções de uso de cada parte, checagem de coerência entre elas e 'história por trás das palavras'. Use quando pedirem brand book, manual de marca, plataforma de marca, guia de marca, brand guidelines (estratégicas e verbais), documento final de branding, ou quiserem juntar as entregas de marca num documento para equipe, agência ou cliente.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-15-brand-book\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-15-brand-book\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cc5308a2107c655edb8a4109bcbd990bec2781a28b1a44f60f22137b8cb9c129",
+  "tags": [
+    "Design"
+  ]
+}

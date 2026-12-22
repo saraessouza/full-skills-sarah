@@ -1,0 +1,17 @@
+{
+  "name": "deep-research",
+  "description": "コンテキスト深い研究を実施し、複雑なテーマについての権威ある答えを生成します。複数のソースをキュレート、相互参照、合成してコンテキスト内の完全な画像を構築します。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/deep-research/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "f19998184af7cef8a54d95006caee86445da337506ab37a3e65678a6b4e37075",
+  "tags": []
+}

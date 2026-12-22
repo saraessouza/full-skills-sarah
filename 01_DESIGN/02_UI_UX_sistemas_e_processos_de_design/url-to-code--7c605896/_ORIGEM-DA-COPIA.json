@@ -1,0 +1,18 @@
+{
+  "name": "url-to-code",
+  "description": "Clone a live URL as a runnable frontend-only local app.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\product-design\\skills\\url-to-code\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "7c6058969744eccbba9019b62fa82f5935a38271c6fa1f74a8233400442554d1",
+  "tags": [
+    "Design"
+  ]
+}

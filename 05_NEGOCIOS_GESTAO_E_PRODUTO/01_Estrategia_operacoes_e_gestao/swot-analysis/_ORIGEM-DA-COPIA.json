@@ -1,0 +1,18 @@
+{
+  "name": "swot-analysis",
+  "description": "SWOT analysis (Strengths, Weaknesses, Opportunities, Threats) for strategic positioning. Use when assessing a new market entry, a strategic pivot, a competitive response, an org restructure, or as input to annual strategic planning.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\swot-analysis\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\swot-analysis\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "87a256b2c9c14086e8e300ecc1440bf790c6151d6d4c34094f34e0527d3a1f49",
+  "tags": []
+}

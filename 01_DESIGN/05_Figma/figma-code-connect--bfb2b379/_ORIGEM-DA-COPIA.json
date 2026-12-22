@@ -1,0 +1,18 @@
+{
+  "name": "figma-code-connect",
+  "description": "Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code translation, or asks to create/update .figma.ts or .figma.js files.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\figma\\skills\\figma-code-connect\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "bfb2b379871055fa38f84e30e6dbd9e7c7212f7991920d3e3019174a7a4a1f7b",
+  "tags": [
+    "Design"
+  ]
+}

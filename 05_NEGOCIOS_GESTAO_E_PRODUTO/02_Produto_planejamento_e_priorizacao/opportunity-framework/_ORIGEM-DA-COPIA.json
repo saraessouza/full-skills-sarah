@@ -1,0 +1,31 @@
+{
+  "name": "opportunity-framework",
+  "description": "Identify, evaluate, and prioritize design opportunities using impact-effort frameworks and strategic criteria.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\opportunity-framework\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::opportunity-framework/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\opportunity-framework\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\opportunity-framework\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::opportunity-framework/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\ux-strategy\\skills\\opportunity-framework\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\opportunity-framework\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::opportunity-framework/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\ux-strategy\\skills\\opportunity-framework\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\ux-strategy\\skills\\opportunity-framework\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\opportunity-framework\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::opportunity-framework/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "72360b9b72d34a0dbea69d3f08af65aff8a058f6f0574ed6e67b41832ed99b83",
+  "tags": []
+}

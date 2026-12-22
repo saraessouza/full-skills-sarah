@@ -1,0 +1,17 @@
+{
+  "name": "quarkus-patterns",
+  "description": "日本語翻訳：このファイルは quarkus-patterns 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/quarkus-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "19f95839fdb20857873550fe6b2c2a644c20cfce6637f63af0a321dc9ea3763c",
+  "tags": []
+}

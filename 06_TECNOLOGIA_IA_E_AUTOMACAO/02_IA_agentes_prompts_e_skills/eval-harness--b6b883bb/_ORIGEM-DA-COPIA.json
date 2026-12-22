@@ -1,0 +1,17 @@
+{
+  "name": "eval-harness",
+  "description": "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles",
+  "kind": "Skill",
+  "language": "Chinês tradicional",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-TW/skills/eval-harness/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês tradicional"
+  ],
+  "fingerprint": "b6b883bbda9046ede108386e745d7508d552d738c9cba4104861133526e95f5d",
+  "tags": []
+}

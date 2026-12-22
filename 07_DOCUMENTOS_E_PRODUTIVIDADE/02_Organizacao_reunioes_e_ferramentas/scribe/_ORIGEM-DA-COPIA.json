@@ -1,0 +1,16 @@
+{
+  "name": "scribe",
+  "description": "Use when using Scribe.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\scribe\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b1dda85eee1d7a42a7a131fcc5ff41ccbf0ed7a054c91164092bffbabffa0ce6",
+  "tags": []
+}

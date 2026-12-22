@@ -1,0 +1,20 @@
+{
+  "name": "landing-page-designer",
+  "description": "Criação, redesign e implementação de landing pages responsivas orientadas à conversão, a partir do MIV/brand book, copy e briefing do cliente. Use para criar páginas com UI/UX sênior, aparência artesanal e humana, arquitetura baseada em frameworks de conversão, microinterações, animações performáticas, acessibilidade e validação final.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\landing-page-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\landing-page-designer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "92db3f59d5de826ee44ec3cfa6fb84db14c3b19eb26f02fd2534a814240409cd",
+  "tags": [
+    "Design"
+  ]
+}

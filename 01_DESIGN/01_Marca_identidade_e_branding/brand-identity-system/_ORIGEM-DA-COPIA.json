@@ -1,0 +1,22 @@
+{
+  "name": "brand-identity-system",
+  "description": "Desenvolvimento estratégico de um sistema de identidade visual de marca. Use para orientar logo, cor, tipografia, imagem, grafismos e aplicações a partir da estratégia verbal e do público.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-identity-system\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-identity-system\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-identity-system\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "79f25713ba514681d87b92cf4e0617b8b8c6a2f19e71d2b3e437a4f41a6e4741",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "fda-qsr-audit-prep",
+  "description": "FDA Quality System Regulation (21 CFR 820 / QMSR) audit-prep playbook for medical devices. Use when an FDA inspection is announced, when preparing for the new QMSR (2026), or when a 483 / Warning Letter response is needed.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "03_Qualidade_regulacao_e_compliance",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\fda-qsr-audit-prep\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\fda-qsr-audit-prep\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0de251e3ceeac056ae3aab8e8be2d85f1d6acddda813e22b694a74330af0159a",
+  "tags": []
+}

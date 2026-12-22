@@ -1,0 +1,16 @@
+{
+  "name": "expo-tailwind-setup",
+  "description": "Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\expo\\skills\\expo-tailwind-setup\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b1f14c2ada52d0d9e34ca41df4bd6b6c8a7285412195119203070fcff49d21b8",
+  "tags": []
+}

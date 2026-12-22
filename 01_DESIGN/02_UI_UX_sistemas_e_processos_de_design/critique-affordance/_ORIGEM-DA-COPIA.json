@@ -1,0 +1,30 @@
+{
+  "name": "critique-affordance",
+  "description": "Critique a screen's interactive affordances — what looks clickable, state visibility, CTA clarity, and action discoverability.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\critique-affordance\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::critique-affordance/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\critique-affordance\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\critique-affordance\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::critique-affordance/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\critique-affordance\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::critique-affordance/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\critique-affordance\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::critique-affordance/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "3b11a0e0017b940b078e0169b57c5dd33479e4d2c4c1ab7a19c04fbc4f98f4bc",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "project-guidelines-example",
+  "description": "Project-specific skill template covering architecture, patterns, testing, and deployment guidance.",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/project-guidelines-example/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "0b66b539d6e90bd9fd35e5d0c322a4a842ab68be7b8989e28917941dd16da19f",
+  "tags": []
+}

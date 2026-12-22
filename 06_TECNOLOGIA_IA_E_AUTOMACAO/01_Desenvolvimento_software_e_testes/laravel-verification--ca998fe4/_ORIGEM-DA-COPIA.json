@@ -1,0 +1,17 @@
+{
+  "name": "laravel-verification",
+  "description": "Bucle de verificación para proyectos Laravel: verificaciones de entorno, linting, análisis estático, pruebas con cobertura, escaneos de seguridad y preparación para despliegue.",
+  "kind": "Skill",
+  "language": "Espanhol",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/es/skills/laravel-verification/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Espanhol"
+  ],
+  "fingerprint": "ca998fe45101d7950d35461b1aedd6adeceb8022074e81a6aff65a2a5f2e1619",
+  "tags": []
+}

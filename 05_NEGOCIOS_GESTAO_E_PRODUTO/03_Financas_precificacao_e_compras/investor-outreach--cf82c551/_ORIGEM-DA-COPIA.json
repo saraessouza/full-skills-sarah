@@ -1,0 +1,17 @@
+{
+  "name": "investor-outreach",
+  "description": "投資家へのアウトリーチ、関係構築、ファンドレイジング戦略、およびパイプラインマネジメント。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/investor-outreach/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "cf82c5518f6cac232ef6fcfa44b2effe30ef5dc941e89552d2e01103b35a8d81",
+  "tags": []
+}

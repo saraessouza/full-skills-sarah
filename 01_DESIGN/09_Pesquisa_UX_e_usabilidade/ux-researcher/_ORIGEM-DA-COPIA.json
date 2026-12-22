@@ -1,0 +1,18 @@
+{
+  "name": "UX Researcher",
+  "description": "Expert user experience researcher specializing in user behavior analysis, usability testing, and data-driven design insights. Provides actionable research findings that improve product usability and user satisfaction",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\design\\design-ux-researcher.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "e72f80352a79c7c0ea62e43091a277d72fc613351cea273a0383558c4709356c",
+  "tags": [
+    "Design"
+  ]
+}

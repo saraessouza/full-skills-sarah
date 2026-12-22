@@ -1,0 +1,16 @@
+{
+  "name": "ee-novo-cliente",
+  "description": "Cadastra um novo cliente no sistema. Cria pasta, puxa dados do V4MOS, faz briefing complementar interativo. Use quando o operador disser /ee-novo-cliente, 'novo cliente', 'cadastrar cliente', ou 'começar projeto'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-novo-cliente\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "cb1e719999cf30a4f022e219062ebed9bf88def833077bd1086318b614090ab4",
+  "tags": []
+}

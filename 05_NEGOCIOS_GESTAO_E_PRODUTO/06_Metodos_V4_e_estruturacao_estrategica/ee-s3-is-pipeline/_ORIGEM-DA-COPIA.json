@@ -1,0 +1,20 @@
+{
+  "name": "ee-s3-is-pipeline",
+  "description": "[STUB — conteúdo em desenvolvimento] Pipeline de 5-7 etapas com critério de avanço, réguas (boas-vindas, nutrição, no-show, reativação), script consultivo SPIN e mapa de objeções para respostas. Use quando o operador disser /ee-s3-is-pipeline ou o nome do entregável.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s3-is-pipeline\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s3-is-pipeline\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s3-is-pipeline\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a29efd5fa0999db5dc0af9af69552a2abc368ab31348b5dfe0bcd1488c677afe",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Level Designer",
+  "description": "Spatial storytelling and flow specialist - Masters layout theory, pacing architecture, encounter design, and environmental narrative across all game engines",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\game-development\\level-designer.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "20d798b31efd803c36ab480e81ee46b907d0d95c0a5fff534eedd9212972585a",
+  "tags": [
+    "Design"
+  ]
+}

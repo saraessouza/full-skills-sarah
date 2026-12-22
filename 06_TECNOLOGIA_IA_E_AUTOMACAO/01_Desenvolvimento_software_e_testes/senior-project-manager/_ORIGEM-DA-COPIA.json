@@ -1,0 +1,16 @@
+{
+  "name": "Senior Project Manager",
+  "description": "Converts specs to tasks and remembers previous projects. Focused on realistic scope, no background processes, exact spec requirements",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\project-management\\project-manager-senior.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "0cb0bc8d1937c7d9fb4f2ebc06c1af9d4203d8ca5450e04ea72f4d041ac91eeb",
+  "tags": []
+}

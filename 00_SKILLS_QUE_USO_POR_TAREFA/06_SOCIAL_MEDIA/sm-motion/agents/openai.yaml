@@ -1,0 +1,6 @@
+interface:
+  display_name: "Motion orientado ao conteúdo"
+  short_description: "Motion orientado ao conteúdo"
+  default_prompt: "Use $sm-motion para continuar o trabalho deste cliente a partir do Drive e do estado aprovado."
+policy:
+  allow_implicit_invocation: true

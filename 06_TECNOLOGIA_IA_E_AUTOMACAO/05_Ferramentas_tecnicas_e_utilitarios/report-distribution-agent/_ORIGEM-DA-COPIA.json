@@ -1,0 +1,16 @@
+{
+  "name": "Report Distribution Agent",
+  "description": "AI agent that automates distribution of consolidated sales reports to representatives based on territorial parameters",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\specialized\\report-distribution-agent.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "5b173eb89bab2b0a21d58539e89d606007fc40198fe5fcda690759ee537fa6c3",
+  "tags": []
+}

@@ -1,0 +1,35 @@
+{
+  "name": "performance-analyzer-sms",
+  "description": "When the user wants to analyze how their social media posts are performing. Also use when the user mentions 'analytics,' 'performance,' 'how did my posts do,' 'engagement,' 'impressions,' 'what's working,' 'post metrics,' 'my best posts,' or 'why isn't this post performing.' Uses BlackTwist analytics when available, works from user-provided data otherwise. For audience growth specifically, see audience-growth-tracker-sms. For pattern detection, see content-pattern-analyzer-sms. For actionable next steps, see optimization-advisor-sms.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "05_Metricas_auditoria_e_analise",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\performance-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/performance-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::performance-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\performance-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\performance-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/performance-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::performance-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\performance-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/performance-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::performance-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-07-31\\plugin-creator-c-users-dell-codex-4\\work\\skill-install-stage\\social-media-skills-main\\skills\\performance-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\performance-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/performance-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::performance-analyzer-sms/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "781eacf49a0fc73f4978226f8d74b1b2e701865c1c1f84049802948ecdb36d75",
+  "tags": [
+    "Social media"
+  ]
+}

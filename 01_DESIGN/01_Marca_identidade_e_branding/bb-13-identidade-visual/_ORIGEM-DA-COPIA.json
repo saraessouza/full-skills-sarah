@@ -1,0 +1,20 @@
+{
+  "name": "bb-13-identidade-visual",
+  "description": "BB 13 · Identidade Visual — traduz a estratégia da marca em estratégia visual (logo, cor, tipografia, estilo de imagem, gráficos, padrões, iconografia e espaço) e em um briefing enxuto para designer, pelo método Business Branding: 4 características do logo eficaz, significado das cores sem cair no 'azul de todo mundo', alinhamento tipográfico, estilo de imagem derivado dos blocos de mensagem e história, checklist de 6 regras para contratar designer. Use quando pedirem identidade visual, direção de arte, moodboard, paleta de cores, escolha de fontes, briefing de logo, rebranding visual, avaliação de logo, prompts de imagem para a marca, ou quando o visual da marca parecer igual ao dos concorrentes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-13-identidade-visual\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-13-identidade-visual\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ef092e5f320241190d2b497882d55c2931cc3dbcd5fcfc2f2c6bf40a84b4538b",
+  "tags": [
+    "Design"
+  ]
+}

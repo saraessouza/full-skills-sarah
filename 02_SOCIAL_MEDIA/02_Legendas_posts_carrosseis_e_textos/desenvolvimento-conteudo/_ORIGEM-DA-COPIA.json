@@ -1,0 +1,18 @@
+{
+  "name": "desenvolvimento-conteudo",
+  "description": "Transforma briefing e mecanismos STEPPS em pautas, carrosséis, posts, reels e roteiros prontos para produção.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/08-desenvolvimento-conteudo/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "46e8c68f047d885e61f730e19e868c5bd5a42fbe23bb8843f7b70ff41fbc60c1",
+  "tags": [
+    "Social media"
+  ]
+}

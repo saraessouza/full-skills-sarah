@@ -1,0 +1,18 @@
+{
+  "name": "web-artifacts-builder",
+  "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\web-artifacts-builder\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1b7c96a15420a46e85eb095a00e5b8907723985a06388692d69fb66348f5571e",
+  "tags": [
+    "Design"
+  ]
+}

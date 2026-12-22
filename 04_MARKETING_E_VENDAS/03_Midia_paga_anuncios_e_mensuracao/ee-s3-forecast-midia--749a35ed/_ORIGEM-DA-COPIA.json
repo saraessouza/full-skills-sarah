@@ -1,0 +1,16 @@
+{
+  "name": "ee-s3-forecast-midia",
+  "description": "Cria o forecast de mídia de 3 meses: modelagem financeira, distribuição por plataforma/funil, cronograma e alertas. Output exportado para Google Sheets. Use quando disser /ee-s3-forecast-midia ou 'planejamento de mídia' ou 'forecast' ou 'budget de anúncios'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s3-forecast-midia\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "749a35ed954a36875da9755eea77a1bf761dff51a5dbe233e3cd14f79f7d9159",
+  "tags": []
+}

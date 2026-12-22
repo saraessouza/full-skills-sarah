@@ -1,0 +1,20 @@
+{
+  "name": "bb-10-storytelling",
+  "description": "BB 10 · Storytelling — estrutura a história da marca pela Jornada do Público (versão simplificada da Jornada do Herói: mundo existente, obstáculo, chamado à ação, encontro com o guia, desafio, transformação, novo mundo), com o público como herói e a marca como guia, gera a versão 'livro de bolso' e um banco de micro histórias para conteúdo, pelo método Business Branding. Use quando pedirem storytelling, história da marca, narrativa, manifesto, 'nossa história' para o site, jornada do herói, roteiro de vídeo institucional, cases narrativos, ou ideias de conteúdo que contem a história da marca — inclusive quando a pessoa só disser que quer 'contar melhor a história' do negócio.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-10-storytelling\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-10-storytelling\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "737a5b3fc66220cbafc502c9daa0d929c2f2417f8761aaafb08a213b733f302d",
+  "tags": [
+    "Design"
+  ]
+}

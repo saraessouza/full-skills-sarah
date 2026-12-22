@@ -1,0 +1,30 @@
+{
+  "name": "design-debt-audit",
+  "description": "Identify, categorize, and prioritize accumulated design inconsistencies and structural problems across a product.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design-debt-audit\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::design-debt-audit/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\design-debt-audit\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\design-debt-audit\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::design-debt-audit/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\design-debt-audit\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::design-debt-audit/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\design-debt-audit\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::design-debt-audit/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c4537c82e3900a6547618ac035eadf8ea8f67fa5845deb31f62cd58ca746a619",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,39 @@
+<!-- PAGE TYPE: Sumário (tipo 2 do catálogo) -->
+<div class="page" data-page-type="toc" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>Brandbook {{YEAR}}</span>
+        <span class="sep">/</span>
+        <span>Sumário</span>
+      </span>
+    </div>
+
+    <div class="toc-body">
+      <div class="side-panel">
+        <div>
+          <div class="side-kicker">Índice</div>
+          <h2 class="side-title">Sumário</h2>
+          <p class="side-description">{{TOC_DESCRIPTION}}</p>
+        </div>
+      </div>
+
+      <div class="toc-list">
+        {{TOC_ENTRIES}}
+        <!-- Cada entrada segue o formato:
+        <div class="toc-entry">
+          <span class="number">01</span>
+          <span class="title">A Marca</span>
+          <span class="page">003</span>
+        </div>
+        -->
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

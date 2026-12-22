@@ -1,0 +1,18 @@
+{
+  "name": "gdpr-dsgvo-expert",
+  "description": "GDPR and German DSGVO compliance. Use for GDPR compliance assessments, privacy audits, scanning codebases for privacy risks, DPIA generation, data protection planning, and data subject rights management.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "01_Juridico_contratos_e_privacidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\gdpr-dsgvo-expert\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\gdpr-dsgvo-expert\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e48c3bb9b35505acb1aaf51c8710564624c3ec8548e527739d4f0a59405b1e48",
+  "tags": []
+}

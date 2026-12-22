@@ -1,0 +1,17 @@
+{
+  "name": "dmux-workflows",
+  "description": "複数のAIエージェントとタスク集約ワークフローを調整します。複数のワーカーで作業を分配し、エラーを処理し、結果をマージ。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/dmux-workflows/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "99c90a477f7bba8f89b4370e1a228b8db3406e51df7dfa43ea135749b5b69810",
+  "tags": []
+}

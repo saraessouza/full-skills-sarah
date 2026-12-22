@@ -1,0 +1,16 @@
+{
+  "name": "V4 Estruturacao IA Orquestrador",
+  "description": "Gerencia o ciclo de vida dos clientes no sistema V4 Estruturacao IA, coordenando progresso, dependencias, checkpoints e transicoes entre semanas.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\v4-estruturacao-ia\\v4-estruturacao-ia-orquestrador.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "663c5048cfa69b18866a51198aebcc615092d41f103490d93aa59a08324fdf32",
+  "tags": []
+}

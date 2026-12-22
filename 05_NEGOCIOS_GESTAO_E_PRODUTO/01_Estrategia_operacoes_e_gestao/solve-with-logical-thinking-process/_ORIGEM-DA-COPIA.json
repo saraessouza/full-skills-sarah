@@ -1,0 +1,25 @@
+{
+  "name": "solve-with-logical-thinking-process",
+  "description": "Estruturar problemas complexos, causas, conflitos, soluções e implementação com o Logical Thinking Process da Teoria das Restrições. Usar quando existirem sintomas conectados, causa-raiz incerta, conflito de políticas, consequências não intencionais, obstáculos à mudança ou necessidade de uma sequência lógica de execução.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\solve-with-logical-thinking-process\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\solve-with-logical-thinking-process\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\solve-with-logical-thinking-process\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\solve-with-logical-thinking-process\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\solve-with-logical-thinking-process.zip::solve-with-logical-thinking-process/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\solve-with-logical-thinking-process\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "32e420946838ea4346026292a3d4207077bdd7abd7b7a6acc23e198de98a3628",
+  "tags": []
+}

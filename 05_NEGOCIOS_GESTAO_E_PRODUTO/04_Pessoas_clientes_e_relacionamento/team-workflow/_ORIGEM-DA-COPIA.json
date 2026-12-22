@@ -1,0 +1,31 @@
+{
+  "name": "team-workflow",
+  "description": "Design team workflows covering task management, collaboration rituals, and tooling.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\team-workflow\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::team-workflow/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\team-workflow\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\design-ops\\skills\\team-workflow\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\team-workflow\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::team-workflow/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\design-ops\\skills\\team-workflow\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\team-workflow\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::team-workflow/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\design-ops\\skills\\team-workflow\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\team-workflow\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::team-workflow/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "bcee33219a8875fef42bdcefb63599ac776501f81a560f37736936c889edf6d0",
+  "tags": []
+}

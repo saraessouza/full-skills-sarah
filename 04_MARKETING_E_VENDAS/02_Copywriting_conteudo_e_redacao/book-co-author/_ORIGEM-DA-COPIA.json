@@ -1,0 +1,16 @@
+{
+  "name": "Book Co-Author",
+  "description": "Strategic thought-leadership book collaborator for founders, experts, and operators turning voice notes, fragments, and positioning into structured first-person chapters.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\marketing\\marketing-book-co-author.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "ae39cfa4ff2239efe94a4da024839f7f32e495f6d9789a6de05c5d12c3b27921",
+  "tags": []
+}

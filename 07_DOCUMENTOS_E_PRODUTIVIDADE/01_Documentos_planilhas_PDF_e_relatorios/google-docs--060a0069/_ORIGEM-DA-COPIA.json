@@ -1,0 +1,16 @@
+{
+  "name": "google-docs",
+  "description": "Create and edit native Google Docs through connected tools.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\google-drive\\0.1.28\\skills\\google-docs\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "060a006901b01c3ad9fbd961f1f19145bfcd4c184c155fa10553e4da4db6a3b8",
+  "tags": []
+}

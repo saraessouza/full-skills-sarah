@@ -1,0 +1,22 @@
+{
+  "name": "ee-s2-diagnostico-organico-ig",
+  "description": "Diagnostico de conteudo organico no Instagram — cliente vs 2 concorrentes, ultimos 90 dias, via Instagram Graph API + business_discovery. Use quando o operador disser /ee-s2-diagnostico-organico-ig ou 'analisar conteudo organico' ou 'diagnostico de instagram' ou 'analise de conteudo do cliente'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s2-diagnostico-organico-ig\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s2-diagnostico-organico-ig\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s2-diagnostico-organico-ig\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8efff85f098afd7abfc27e69537f4b420b5548db202c10e8712d05209728e897",
+  "tags": [
+    "Social media"
+  ]
+}

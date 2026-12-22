@@ -1,0 +1,16 @@
+{
+  "name": "remotion-render",
+  "description": "Export a Remotion video",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-render\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "642f7f4a03d868fb1474161c9baac05eac36b5c3805fc46bcf58356d7ef96342",
+  "tags": []
+}

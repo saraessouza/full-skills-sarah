@@ -1,0 +1,18 @@
+{
+  "name": "outcome-roadmap",
+  "description": "Transform output-based feature lists into outcome-driven Now/Next/Later roadmaps using the \"so what?\" technique. Use when converting a feature-list roadmap to outcomes, communicating product strategy, or running quarterly planning.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\outcome-roadmap\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\outcome-roadmap\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e63b75ae89a551db93333f77cec02fb4431d6ca5f3e56dde66cb9b43bc002e7c",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "flutter-init",
+  "description": "Use when user wants to create a new Flutter project (Todo/Habit/Note/Expense/Custom domain) with Clean Architecture, Riverpod 3.0, Drift, and modern Flutter stack",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\flutter-init\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\flutter-init\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b6a0c3529cdbff3a81aff799768e48d69417a3a727eafe8b685db1c9eecf1db8",
+  "tags": []
+}

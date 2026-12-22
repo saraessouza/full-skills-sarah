@@ -1,0 +1,20 @@
+{
+  "name": "ee-s1-swot",
+  "description": "Análise de Concorrentes + Matriz SWOT estratégica: scorecard digital dos concorrentes (com evidência), SWOT acionável, matriz TOWS, cenários e priorização em Gantt de 90 dias. Use quando o operador disser 'SWOT', 'análise de concorrentes', 'forças e fraquezas', 'análise estratégica', ou na Semana 1.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s1-swot\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s1-swot\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s1-swot\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "09d4a9845eb11bc8af59e85ad9a5e9e26aeb20376cd5c7218245150cc68ce980",
+  "tags": []
+}

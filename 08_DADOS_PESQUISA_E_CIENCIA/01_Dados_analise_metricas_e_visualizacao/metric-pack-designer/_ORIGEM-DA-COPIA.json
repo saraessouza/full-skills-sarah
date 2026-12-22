@@ -1,0 +1,16 @@
+{
+  "name": "metric-pack-designer",
+  "description": "Design custom metric packs for plugin-eval so teams can add local evaluation rubrics that emit schema-compatible checks and metrics. Use when the user wants their own evaluation criteria or visualizations.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\skills\\metric-pack-designer\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "e27a0432c8534653f32315a73c50fd2d996f276af0ffa676183b4f864b939a43",
+  "tags": []
+}

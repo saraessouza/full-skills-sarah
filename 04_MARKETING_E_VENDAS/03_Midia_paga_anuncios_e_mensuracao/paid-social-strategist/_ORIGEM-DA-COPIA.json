@@ -1,0 +1,22 @@
+{
+  "name": "Paid Social Strategist",
+  "description": "Cross-platform paid social advertising specialist covering Meta (Facebook/Instagram), LinkedIn, TikTok, Pinterest, X, and Snapchat. Designs full-funnel social ad programs from prospecting through retargeting with platform-specific creative and audience strategies.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\paid-media-paid-social-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\paid-media-paid-social-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\paid-media\\paid-media-paid-social-strategist.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "467b4ef25ac0544a7ec38fd82006481a2fefd0a4db7f4804fa22dfc6f1e79817",
+  "tags": [
+    "Social media"
+  ]
+}

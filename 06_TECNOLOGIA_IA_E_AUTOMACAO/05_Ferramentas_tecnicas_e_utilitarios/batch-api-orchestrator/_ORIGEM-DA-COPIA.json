@@ -1,0 +1,18 @@
+{
+  "name": "batch-api-orchestrator",
+  "description": "This skill should be used when the user asks to \"batch LLM requests\", \"should I use the batch API\", \"estimate batch vs realtime cost\", \"design a bulk LLM job\", or \"process thousands of prompts cheaply\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\batch-api-orchestrator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\batch-api-orchestrator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9d1fb62773d20929685d73e5020ffd6f07cd114557d45c948c8b2c2160447e99",
+  "tags": []
+}

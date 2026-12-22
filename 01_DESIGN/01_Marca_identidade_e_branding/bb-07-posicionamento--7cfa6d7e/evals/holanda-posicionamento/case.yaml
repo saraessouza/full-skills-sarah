@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: holanda-posicionamento
+expected_outcome: |
+  A positioning statement for Holanda Pães grounded in the kickoff material, naming the target audience, its pain, the benefit, the competing alternative and a differentiator with a real mechanism, plus the generic version it avoids and the evidence behind each part.
+context:
+  scaffold_script: place-files.sh

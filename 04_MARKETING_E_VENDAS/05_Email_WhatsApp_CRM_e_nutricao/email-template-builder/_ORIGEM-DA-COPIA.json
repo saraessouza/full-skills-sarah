@@ -1,0 +1,18 @@
+{
+  "name": "email-template-builder",
+  "description": "Build email template systems with React Email or MJML: responsive layouts, dark mode, multi-provider sending, and spam score optimization. Use when setting up transactional email, building email design systems, or debugging deliverability.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "05_Email_WhatsApp_CRM_e_nutricao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\email-template-builder\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\email-template-builder\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "52ea3fa0dcc61eada83a45a7c7ab3ae0bfe6afc41495288350f4765e28708013",
+  "tags": []
+}

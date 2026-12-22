@@ -1,0 +1,18 @@
+{
+  "name": "cold-email",
+  "description": "Write and optimize B2B cold email outreach sequences that get replies, covering personalization, follow-up cadence, deliverability, and compliance. Use when writing cold outreach, prospecting/SDR emails, or building outbound sequences.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\cold-email\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\cold-email\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "bdd17aaa4d55ded3d99ecdeb9e6aee0c4b2b7cb33379be7f9920a1f3df72fc6d",
+  "tags": []
+}

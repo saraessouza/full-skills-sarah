@@ -1,0 +1,18 @@
+{
+  "name": "prfaq",
+  "description": "Amazon Working Backwards PR/FAQ generator that forces customer-outcome thinking before any code is written. Produces a press release, an internal FAQ, and an external FAQ as a single decision artifact.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\prfaq\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\prfaq\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c5a07bccb33dea725524fc4a7b335ada4da9a436b0857f7e7fbeae74674cc89b",
+  "tags": []
+}

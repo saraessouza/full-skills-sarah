@@ -1,0 +1,22 @@
+{
+  "name": "logo-craft-designer",
+  "description": "Criação profissional de logotipos com símbolo, wordmark ou solução híbrida. Use para transformar um briefing em uma marca original e consistente, aplicando fundamentos de composição, forma, tipografia, proporção, espaço negativo, cor e construção vetorial.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\logo-craft-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\logo-craft-designer\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-update-2a21a1c19437454bb20edd5ab8ce4a36\\logo-craft-designer\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "de34be381672a123bc7e45d5d90452a68049f6ad16229ba8d7e15eb22104ab12",
+  "tags": [
+    "Design"
+  ]
+}

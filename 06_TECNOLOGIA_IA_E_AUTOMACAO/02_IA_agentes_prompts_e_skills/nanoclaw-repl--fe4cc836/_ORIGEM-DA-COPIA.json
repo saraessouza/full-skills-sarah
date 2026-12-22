@@ -1,0 +1,17 @@
+{
+  "name": "nanoclaw-repl",
+  "description": "日本語翻訳：このファイルは nanoclaw-repl 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/nanoclaw-repl/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "fe4cc836a8ef9178d713a4af57accf71315c754c4f5f7555b0677fef92f9a6eb",
+  "tags": []
+}

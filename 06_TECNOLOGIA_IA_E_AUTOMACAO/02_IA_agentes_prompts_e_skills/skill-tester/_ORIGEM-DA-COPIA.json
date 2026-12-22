@@ -1,0 +1,18 @@
+{
+  "name": "skill-tester",
+  "description": "Validate and score Claude Code skill packages for quality, completeness, and best-practice compliance. Tests Python scripts, checks YAML frontmatter, and generates reports. Use when creating, validating, or auditing skill packages.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\skill-tester\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\skill-tester\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "995b41c05bd85c692ee43930bf5d78ede28ab588a424fe179d43b689a04b5bb2",
+  "tags": []
+}

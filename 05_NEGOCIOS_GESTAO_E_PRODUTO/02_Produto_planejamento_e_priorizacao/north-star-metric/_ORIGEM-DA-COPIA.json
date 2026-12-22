@@ -1,0 +1,18 @@
+{
+  "name": "north-star-metric",
+  "description": "Define a North Star Metric (NSM) and its input metric tree, with leading indicators, anti-metrics, and counter-metrics. Includes a Python tool that renders the metric tree as a Mermaid diagram.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\north-star-metric\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\north-star-metric\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5128276988ee733a65f9d41c56b893b455ebead3350275211da9d1b6c9c36c5e",
+  "tags": []
+}

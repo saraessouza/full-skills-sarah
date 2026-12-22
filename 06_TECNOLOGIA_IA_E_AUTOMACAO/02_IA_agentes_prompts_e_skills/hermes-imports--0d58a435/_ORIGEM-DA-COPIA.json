@@ -1,0 +1,17 @@
+{
+  "name": "hermes-imports",
+  "description": "Hermesデータインポート、マッピング、変換、およびデータインテグリティ検証。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/hermes-imports/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "0d58a4354d9fbc9aa7f7a375420795949e6d12579570970873f0ff79fe68d5d4",
+  "tags": []
+}

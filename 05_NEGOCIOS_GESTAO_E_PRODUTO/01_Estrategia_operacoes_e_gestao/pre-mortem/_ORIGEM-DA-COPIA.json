@@ -1,0 +1,18 @@
+{
+  "name": "pre-mortem",
+  "description": "Pre-mortem risk analysis expert that classifies risks as Tigers, Paper Tigers, and Elephants to surface launch-blocking issues before they happen.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\pre-mortem\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\pre-mortem\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b6e098dd32971c00f1da4832c862bcd54c1b87fe0bbdd87cb773ba164e1da124",
+  "tags": []
+}

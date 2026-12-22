@@ -1,0 +1,18 @@
+{
+  "name": "launch-playbook",
+  "description": "Internal and external launch coordination playbook covering pre-launch, launch day, and post-launch with run-of-show, comms, RACI, rollback, and retro. Use to coordinate a GA launch, major release, or re-launch.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\launch-playbook\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\launch-playbook\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "63d38410ed3c56cdb7fce29515d5f307e9b22a15b5ad4a09d7b57223a8f29a95",
+  "tags": []
+}

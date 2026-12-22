@@ -1,0 +1,33 @@
+{
+  "name": "criativo-brandbook",
+  "description": "Gera brandbooks profissionais em HTML/CSS a partir de um briefing em linguagem natural e ativos de marca (logo, cores, tipografia, mockups). Use esta skill SEMPRE que o usuário pedir para criar, gerar, diagramar, compor, montar ou produzir um brandbook, manual de identidade visual, guia de marca, brand guidelines, brand book, manual de marca, identidade visual em documento, apresentação de marca ou similar. Também use quando o usuário referenciar uma pasta em `projetos/` e pedir para gerar o documento, ou quando mencionar que tem logo, cores e mockups e quer apresentar como brandbook. Suporta clientes multi-marca (1 brandbook por marca + capa-índice unificada). Formato de saída: site HTML/CSS responsivo 16:9 paisagem, exportável para Figma/PDF/slides.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\criativo-brandbook\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::criativo-brandbook/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\criativo-brandbook\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\criativo-brandbook\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::criativo-brandbook/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\criativo-brandbook\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::criativo-brandbook/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.agents\\skills\\criativo-brandbook\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.claude\\skills\\criativo-brandbook\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.codex\\skills\\criativo-brandbook\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\criativo-brandbook\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::criativo-brandbook/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e69a1120a0c9090a66a806b5bc1467061122e4911eafc01d4623b6cda51da031",
+  "tags": [
+    "Design"
+  ]
+}

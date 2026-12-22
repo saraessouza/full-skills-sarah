@@ -1,0 +1,16 @@
+{
+  "name": "upgrading-expo",
+  "description": "Guidelines for upgrading Expo SDK versions and fixing dependency issues",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\expo\\skills\\upgrading-expo\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "610d5b0fbd3a137e8ff275d85930d16e0731d96dd9152e9d7b9245ba5fe4892b",
+  "tags": []
+}

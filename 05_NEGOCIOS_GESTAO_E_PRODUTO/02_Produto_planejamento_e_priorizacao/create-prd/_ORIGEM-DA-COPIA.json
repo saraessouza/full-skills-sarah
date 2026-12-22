@@ -1,0 +1,18 @@
+{
+  "name": "create-prd",
+  "description": "PRD scaffolding expert that generates structured product requirements documents using an 8-section framework, problem framing canvas, and working-backwards press release. Use to spec a new product or feature.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\create-prd\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\create-prd\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "bda9e6f10d05b04ca383fbc0ae9ad7b3271d454fdc796ccfca1c581acbee46e8",
+  "tags": []
+}

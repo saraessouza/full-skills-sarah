@@ -1,0 +1,4 @@
+interface:
+  display_name: "Construir Proposta de Valor"
+  short_description: "Converta necessidades em valor percebido"
+  default_prompt: "Use $build-customer-value-proposition para construir uma proposta de valor baseada no cliente."

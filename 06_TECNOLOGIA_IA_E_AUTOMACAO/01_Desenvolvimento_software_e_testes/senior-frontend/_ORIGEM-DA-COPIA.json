@@ -1,0 +1,18 @@
+{
+  "name": "senior-frontend",
+  "description": "Frontend development for React, Next.js, TypeScript, and Tailwind CSS. Use when building React components, optimizing Next.js performance, analyzing bundle sizes, scaffolding projects, implementing accessibility, or reviewing frontend code.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-frontend\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-frontend\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f511e877e5c383de8443567123044457be297080944a9ebd4c8cccb9661e9351",
+  "tags": []
+}

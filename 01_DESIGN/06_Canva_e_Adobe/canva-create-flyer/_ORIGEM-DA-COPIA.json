@@ -1,0 +1,19 @@
+{
+  "name": "canva-create-flyer",
+  "description": "Create a new single-page flyer in Canva from a brief. Collects the facts the flyer must carry, settles paper size and brand starting point, generates an editable design, checks every date, price and contact detail against the source, repairs defects, and returns the edit link plus a print-ready file when asked. Use when the user asks to \"make a flyer\", \"design a flier for our event\", \"create a leaflet or handout\", \"I need something to pin up or hand out\", or wants a printable promo for an event, sale, opening, class, service, job ad or community notice, even if they do not name Canva. Creates a new design; never changes existing ones. Not for many flyers from a spreadsheet (use canva-bulk-create or canva-autofill), changes to an existing flyer (canva-edit-design), social sizes of a flyer (canva-resize-for-social-media), or Instagram posts (canva-instagram-post).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "06_Canva_e_Adobe",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\canva\\17.0.4\\skills\\canva-create-flyer\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "317a7cf724f50f00718f8ff36d602aa16a1fc030acfe9888a8ab57948dd3d410",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

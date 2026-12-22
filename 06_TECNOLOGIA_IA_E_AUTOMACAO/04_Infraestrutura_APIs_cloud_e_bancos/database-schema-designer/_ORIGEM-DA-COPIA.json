@@ -1,0 +1,18 @@
+{
+  "name": "database-schema-designer",
+  "description": "Design relational schemas from requirements with normalization, migrations, ERDs, RLS policies, and indexes for PostgreSQL, MySQL, and SQLite. Use when designing new features, reviewing schemas, or adding multi-tenancy.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\database-schema-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\database-schema-designer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a8b97dcb7a82ae0807be435f9937bcc5200d571aaae5406e9ebe26ed9b6d6a6c",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Legal Client Intake",
+  "description": "Comprehensive legal client intake specialist for qualifying prospects, collecting case information, scheduling consultations, managing conflict checks, and delivering attorney-ready intake summaries across any practice area and firm size",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "01_Juridico_contratos_e_privacidade",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\specialized\\legal-client-intake.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "8d532268ff26c264f324ff4123e83bc353d010315aeaa5ad9b22fef0bc6e0dbb",
+  "tags": []
+}

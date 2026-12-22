@@ -1,0 +1,16 @@
+{
+  "name": "build-zoom-bot",
+  "description": "Use when building bots.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\build-zoom-bot\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "8946328ea3bdf763a12b0b59bd84e71fbf4dcf258479a1947e4136402b646d3d",
+  "tags": []
+}

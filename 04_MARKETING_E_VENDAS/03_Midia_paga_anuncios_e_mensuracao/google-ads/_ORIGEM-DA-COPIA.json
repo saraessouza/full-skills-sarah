@@ -1,0 +1,20 @@
+{
+  "name": "google-ads",
+  "description": "Plan, build, and optimize Google Ads campaigns — Search, Shopping, Performance Max, Display, and YouTube — including keyword research, match types, bidding strategy, Quality Score, ad extensions, conversion tracking, and ROAS optimization. Use when the user says \"Google Ads\", \"Google advertising\", \"Google campaign\", \"search ads\", \"Google Shopping\", \"Performance Max\", \"PMax\", \"Google Display\", \"YouTube ads\", \"keyword targeting\", \"Google Ads strategy\", \"Google Ads optimization\", \"Google Ads account\", \"Google Ads not working\", \"search campaign\", \"Quality Score\", \"bidding strategy\", \"Google conversion tracking\", or wants to run or improve paid advertising on Google.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\google-ads\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\google-ads\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2c010e039f23fa123a9a9cb6649d1e1583490f8aa136611cf894b9def0e18c94",
+  "tags": [
+    "Social media"
+  ]
+}

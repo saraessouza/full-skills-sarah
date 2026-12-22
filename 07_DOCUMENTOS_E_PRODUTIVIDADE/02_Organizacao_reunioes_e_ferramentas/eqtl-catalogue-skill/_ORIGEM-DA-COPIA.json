@@ -1,0 +1,16 @@
+{
+  "name": "eqtl-catalogue-skill",
+  "description": "Submit compact eQTL Catalogue API requests for association retrieval and documented metadata endpoints. Use when a user wants concise public eQTL Catalogue summaries",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\life-science-research\\skills\\eqtl-catalogue-skill\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "26ebfeeffc5be05ae6b34446912b141c0b561752a9022c37fd15395d0f9ce754",
+  "tags": []
+}

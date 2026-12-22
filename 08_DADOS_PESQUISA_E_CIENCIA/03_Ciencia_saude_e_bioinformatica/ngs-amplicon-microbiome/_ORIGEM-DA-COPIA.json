@@ -1,0 +1,16 @@
+{
+  "name": "ngs-amplicon-microbiome",
+  "description": "Kick off public 16S, 18S, ITS, COI, or other marker-gene amplicon microbiome workflows using nf-core/ampliseq, QIIME2, DADA2, and Cutadapt.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\ngs-analysis\\skills\\ngs-amplicon-microbiome\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "715c9c45e89900bda43c09f81a04d519fc19ff6666722dc11c1505ada696d943",
+  "tags": []
+}

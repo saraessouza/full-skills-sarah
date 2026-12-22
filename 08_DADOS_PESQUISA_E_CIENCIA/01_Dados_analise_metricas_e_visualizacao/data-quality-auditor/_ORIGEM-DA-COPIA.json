@@ -1,0 +1,18 @@
+{
+  "name": "data-quality-auditor",
+  "description": "Audit data quality across pipelines, warehouses, and stores. Use when designing a DQ program, defining DQ dimensions, building rule-based checks, detecting schema drift, monitoring freshness SLAs, or responding to a DQ incident.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\data-quality-auditor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\data-quality-auditor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "dc011815b4936e57e41af6f73442fa2142653a23f21323ef6d9ea52f8fde393b",
+  "tags": []
+}

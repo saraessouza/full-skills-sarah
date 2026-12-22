@@ -1,0 +1,16 @@
+{
+  "name": "plan-zoom-integration",
+  "description": "Use when planning Zoom integrations.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\plan-zoom-integration\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "37511a9f6e0cee1cfa1ddae6b42e8ec853003660101d046ed16d27199a9a0d3e",
+  "tags": []
+}

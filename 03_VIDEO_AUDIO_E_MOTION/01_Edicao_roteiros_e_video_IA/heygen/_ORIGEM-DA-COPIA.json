@@ -1,0 +1,18 @@
+{
+  "name": "heygen",
+  "description": "The AI avatar / talking-head mini-skill (HeyGen). Use when someone wants an \"AI avatar video,\" \"talking-head video,\" \"digital twin / clone of myself on camera,\" \"faceless presenter video,\" \"spokesperson video,\" or to \"translate/localize a video into many languages with lip-sync.\" The creator/social avatar lane; enterprise L&D/training/SCORM avatar work routes to synthesia, and a real human on camera (founder/trust content) routes to talking-head-and-piece-to-camera. Scripts and sets up the video; HeyGen renders; the human reviews/edits; WoopSocial schedules/ publishes. Sits below the ai-video router, sibling to veo-3. Consented avatars only; AI disclosure mandatory.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\heygen\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "43f175f3074e7e8cca7d9bb13a081a6978f9ab4cd3270420993f19e95aca9cfc",
+  "tags": [
+    "Social media"
+  ]
+}

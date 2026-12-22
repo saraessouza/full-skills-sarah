@@ -1,0 +1,22 @@
+{
+  "name": "logo-system-designer",
+  "description": "Coordenação de projetos completos de Logo Systems e identidades visuais. Use quando o usuário pedir um sistema de logo de ponta a ponta, desde briefing e estratégia até exploração, construção vetorial, responsividade, motion e brand guidelines.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\logo-system-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\logo-system-designer\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-update-2a21a1c19437454bb20edd5ab8ce4a36\\logo-system-designer\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "967bef1c18b564cfb9883c16a649a5cce2a1d6502866814fef5f159a82a00eb1",
+  "tags": [
+    "Design"
+  ]
+}

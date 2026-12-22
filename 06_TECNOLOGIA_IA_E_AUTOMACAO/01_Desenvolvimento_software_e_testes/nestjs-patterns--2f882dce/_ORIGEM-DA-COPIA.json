@@ -1,0 +1,17 @@
+{
+  "name": "nestjs-patterns",
+  "description": "日本語翻訳：このファイルは nestjs-patterns 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/nestjs-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "2f882dce9ad9a7883aff3ce75ec8af919ad764ab57216fb194f857f2e290fab4",
+  "tags": []
+}

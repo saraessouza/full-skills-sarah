@@ -1,0 +1,16 @@
+{
+  "name": "temporal-serverless",
+  "description": "Deploy and operate Temporal Workers on serverless compute (AWS Lambda) driven by the Worker Controller Instance (WCI). Use when the user mentions: \"serverless worker\", \"Temporal serverless\", \"Worker Controller Instance\", \"WCI\", \"deploy Temporal worker on Lambda\", \"Lambda packaging\", \"Lambda timeout\", \"WCI inspection\", \"CloudFormation Temporal\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\temporal\\skills\\temporal-serverless\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "80d1ef69c294337cefc12a93430240023b5b749a8720b19ff4d0a3f99c0efada",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "earnings-preview",
+  "description": "Use when preparing full pre-earnings preview reports with executive summary, expectation bar, guidance credibility, KPI dashboard, scenarios, and call questions. Do not use after results or for short summaries unless the user explicitly asks for a summary/short version.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\public-equity-investing\\skills\\earnings-preview\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "d74a256b268a3ec14d1ee1a4f7196d6ef9e8d0a4d2a5f40315f4e2fff6e9a928",
+  "tags": []
+}

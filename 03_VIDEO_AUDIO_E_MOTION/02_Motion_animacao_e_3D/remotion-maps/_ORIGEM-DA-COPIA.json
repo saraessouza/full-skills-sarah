@@ -1,0 +1,16 @@
+{
+  "name": "remotion-maps",
+  "description": "Remotion Map animation knowledge",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-maps\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b5ae99d92dd77b639cae80547403fd2eb87e6cc3a71c9562e15400f693a923e7",
+  "tags": []
+}

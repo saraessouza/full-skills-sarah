@@ -1,0 +1,21 @@
+{
+  "name": "deepwiki",
+  "description": "Query DeepWiki for repository documentation and structure. Use to understand open source projects, find API docs, and explore codebases.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\deepwiki\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\deepwiki\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\deepwiki\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\deepwiki\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "bf81aab4034e0a9647038138c36dae17b6e10e81d58a6870e3b0f58960c595e4",
+  "tags": []
+}

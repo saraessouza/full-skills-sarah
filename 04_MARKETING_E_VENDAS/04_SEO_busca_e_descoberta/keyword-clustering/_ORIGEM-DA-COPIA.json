@@ -1,0 +1,17 @@
+{
+  "name": "keyword-clustering",
+  "description": "Cluster keywords by intent and map them to existing or proposed pages.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/keyword-clustering/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/plugins/openseo/skills/keyword-clustering/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "81a19c91005988bd95f55c5c6e0fbde42f4b07bfe28ffa495a779124a8608655",
+  "tags": []
+}

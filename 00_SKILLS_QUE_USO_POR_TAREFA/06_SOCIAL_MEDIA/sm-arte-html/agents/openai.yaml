@@ -1,0 +1,6 @@
+interface:
+  display_name: "Arte estática refinada em HTML"
+  short_description: "Arte estática refinada em HTML"
+  default_prompt: "Use $sm-arte-html para continuar o trabalho deste cliente a partir do Drive e do estado aprovado."
+policy:
+  allow_implicit_invocation: true

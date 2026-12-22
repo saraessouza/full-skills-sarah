@@ -1,0 +1,18 @@
+{
+  "name": "snowflake-development",
+  "description": "This skill should be used when the user asks to \"optimize Snowflake queries\", \"analyze Snowflake SQL performance\", \"size Snowflake warehouses\", \"review Snowflake data models\", or \"troubleshoot Snowflake cost issues\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\snowflake-development\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\snowflake-development\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "30f41479af289aaf104497e3a3d9e3e6d5601c9dcf1a2dbef8df760af89f6199",
+  "tags": []
+}

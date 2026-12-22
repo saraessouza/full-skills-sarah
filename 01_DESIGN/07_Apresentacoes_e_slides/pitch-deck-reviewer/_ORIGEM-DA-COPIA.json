@@ -1,0 +1,20 @@
+{
+  "name": "pitch-deck-reviewer",
+  "description": "Score a pitch deck's structure and content against YC, Sequoia, and a16z heuristics. Use before sending a deck to investors, practicing a pitch, or reviewing a seed or Series A fundraising deck.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "07_Apresentacoes_e_slides",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\pitch-deck-reviewer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\pitch-deck-reviewer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fa8276852d615f34f5479800e692ae1ffa3dd81d52a6e482c56596d1b22273e3",
+  "tags": [
+    "Design"
+  ]
+}

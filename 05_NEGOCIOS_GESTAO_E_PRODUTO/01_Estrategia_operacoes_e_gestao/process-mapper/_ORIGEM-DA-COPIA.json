@@ -1,0 +1,18 @@
+{
+  "name": "process-mapper",
+  "description": "Map, measure and improve business processes — SIPOC and swimlane capture, cycle-time and bottleneck analysis, handoff diagnosis, and a payback-ranked improvement backlog. Use when a process is slow, error-prone, or crosses too many teams.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\process-mapper\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\process-mapper\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4bb2304e3325efb16362b865dee81882967952f5560e82307977bbd54f1972d8",
+  "tags": []
+}

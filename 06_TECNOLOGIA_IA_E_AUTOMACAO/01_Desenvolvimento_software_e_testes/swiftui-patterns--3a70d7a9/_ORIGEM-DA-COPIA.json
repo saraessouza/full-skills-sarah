@@ -1,0 +1,16 @@
+{
+  "name": "swiftui-patterns",
+  "description": "Build macOS SwiftUI scenes and components with desktop patterns. Use when shaping windows, commands, toolbars, settings, split views, or inspectors.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-macos-apps\\skills\\swiftui-patterns\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "3a70d7a927d800f3d83162c2d5bd91fdafed943786f644c5de932c8dc01cb1db",
+  "tags": []
+}

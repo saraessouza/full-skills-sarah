@@ -1,0 +1,18 @@
+{
+  "name": "competitive-intel",
+  "description": "Systematic competitor tracking that feeds positioning, battlecards, and roadmap decisions. Use when analyzing competitors, building battlecards, tracking market moves, conducting win/loss analysis, or updating positioning.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\competitive-intel\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\competitive-intel\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "faa6fd21cd065a4164322e0cf7b944d61f29ae3196d7d12f8da292d1b210028f",
+  "tags": []
+}

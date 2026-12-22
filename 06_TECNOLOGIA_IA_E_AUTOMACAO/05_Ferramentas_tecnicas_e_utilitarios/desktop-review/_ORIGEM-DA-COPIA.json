@@ -1,0 +1,18 @@
+{
+  "name": "desktop-review",
+  "description": "In Codex desktop, format inline code review comments and GitHub PR diff links.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\bundled-marketplaces\\openai-bundled\\plugins\\codex-app-tools\\skills\\desktop-review\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-bundled\\codex-app-tools\\26.1201.41126\\skills\\desktop-review\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida",
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "05c806a25a775bbf96986b19647100764f142678f279fb276cd5850506288ce1",
+  "tags": []
+}

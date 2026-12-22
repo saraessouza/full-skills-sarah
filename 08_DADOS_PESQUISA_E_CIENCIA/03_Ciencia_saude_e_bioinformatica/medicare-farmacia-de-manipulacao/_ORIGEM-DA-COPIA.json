@@ -1,0 +1,16 @@
+{
+  "name": "medicare-farmacia-de-manipulacao",
+  "description": "Fonte de referência para criação de conteúdo, comunicação institucional, orientação editorial e respostas comerciais sobre a Farmácia Medicare, de Brasília/DF. Utilizar somente dados documentados e distinguir informações confirmadas, referências históricas, propostas e pendências.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\medicare-farmacia-de-manipulacao\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ea43a29a1a84b6ed9faea58f93b6404cfd1bd8b5d77c89a9fb022d5a7f0567c0",
+  "tags": []
+}

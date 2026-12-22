@@ -1,0 +1,16 @@
+{
+  "name": "Tool Evaluator",
+  "description": "Expert technology assessment specialist focused on evaluating, testing, and recommending tools, software, and platforms for business use and productivity optimization",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\testing\\testing-tool-evaluator.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "b525d1f1bd4c5925ba0cfb4ed9f09dac48491bf55e47b3ea0c2fb7b5f6f9057b",
+  "tags": []
+}

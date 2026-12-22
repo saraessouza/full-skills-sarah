@@ -1,0 +1,17 @@
+{
+  "name": "golang-patterns",
+  "description": "İdiomatic Go desenler, en iyi uygulamalar ve sağlam, verimli ve bakımı kolay Go uygulamaları oluşturmak için konvansiyonlar.",
+  "kind": "Skill",
+  "language": "tr",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/tr/skills/golang-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: tr"
+  ],
+  "fingerprint": "da43f72241b18de47cf31be9382c4c87a0798d0f252fec7e26f1b54a04f6865a",
+  "tags": []
+}

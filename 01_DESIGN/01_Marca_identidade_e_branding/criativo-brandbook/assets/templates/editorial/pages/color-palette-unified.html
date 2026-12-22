@@ -1,0 +1,39 @@
+<!-- PAGE TYPE: Paleta de cores — unificada (toda a paleta em 1 slide)
+     Layout em 3 faixas: hero (principal) → acento → strip neutros.
+     Usado quando o planner consolida 03 Cores em uma única página. -->
+<div class="page" data-page-type="color-palette-unified" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>Paleta de Cores</span>
+      </span>
+    </div>
+
+    <div class="palette-uni-body">
+      <div class="palette-uni-left">
+        <div>
+          <div class="palette-section-num">03 — Cores</div>
+          <h2 class="palette-title">{{PALETTE_TITLE}}</h2>
+          <p class="palette-description">{{PALETTE_DESCRIPTION}}</p>
+        </div>
+        <div class="palette-legend">
+          {{LEGEND_ROWS}}
+        </div>
+      </div>
+
+      <div class="palette-uni-grid">
+        {{SWATCH_PRINCIPAL}}
+        {{SWATCH_ACENTO}}
+        {{SWATCHES_NEUTRAS}}
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

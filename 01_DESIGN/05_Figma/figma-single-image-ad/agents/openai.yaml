@@ -1,0 +1,6 @@
+interface:
+  display_name: "Criativo de anúncio no Figma"
+  short_description: "Anúncios refinados com camadas editáveis no Figma"
+  default_prompt: "Use $figma-single-image-ad para criar um anúncio de imagem única com direção de arte da marca e camadas editáveis no Figma."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+{
+  "name": "influencer-marketing",
+  "description": "Build an influencer marketing strategy — finding influencers, briefing, contracts, deliverables, performance tracking, micro vs macro strategy, outreach, and FTC compliance. Use when the user says \"influencer marketing\", \"influencer strategy\", \"work with influencers\", \"influencer outreach\", \"influencer brief\", \"find influencers\", \"micro influencer\", \"macro influencer\", \"nano influencer\", \"creator marketing\", \"brand ambassador\", \"influencer campaign\", \"influencer collaboration\", \"seed influencers\", \"gifting influencers\", \"paid influencer\", \"influencer ROI\", or wants to use influencers or creators to grow the brand.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "04_Crescimento_comunidade_e_influencia",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\influencer-marketing\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\influencer-marketing\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "60bceec4e6ba00d4940d1eb36e21c67d56e32c15a550ebf860778c7890d095bd",
+  "tags": [
+    "Social media"
+  ]
+}

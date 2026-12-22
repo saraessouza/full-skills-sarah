@@ -1,0 +1,18 @@
+{
+  "name": "marketing-analyst",
+  "description": "Marketing analytics covering campaign analysis, attribution and marketing mix modeling, ROI measurement, and performance reporting. Use when analyzing campaign ROI, comparing attribution models, or optimizing budget allocation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\marketing-analyst\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\marketing-analyst\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6125df2f38b28403ffaa0bb54002e4764af6fa05ab872b2e35fcc15edcdfe5f3",
+  "tags": []
+}

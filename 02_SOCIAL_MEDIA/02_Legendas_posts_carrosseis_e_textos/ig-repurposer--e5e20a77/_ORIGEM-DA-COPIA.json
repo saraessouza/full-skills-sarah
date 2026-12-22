@@ -1,0 +1,19 @@
+{
+  "name": "ig-repurposer",
+  "description": "Repurpose existing content into a native Instagram post. Take a LinkedIn, blog, YouTube script, or X tweet or thread and rebuild it for Instagram: a long piece becomes a carousel or a caption, re-hooked before the 125-char fold, off-platform artifacts stripped (X @-handles, link in bio), published via Publora on approval. Use to adapt content across platforms into Instagram. Not for writing from scratch (use ig-caption-writer or ig-carousel-planner), not for auditing a draft (ig-humanizer --mode audit).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/skills/ig-repurposer/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/skills/ig-repurposer/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "e5e20a7746b43463706c60bb862ec01e2eabbb59b17f6882db71caf98192fbdd",
+  "tags": [
+    "Social media"
+  ]
+}

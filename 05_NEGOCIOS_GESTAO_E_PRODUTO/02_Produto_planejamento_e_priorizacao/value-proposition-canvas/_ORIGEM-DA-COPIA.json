@@ -1,0 +1,18 @@
+{
+  "name": "value-proposition-canvas",
+  "description": "Strategyzer Value Proposition Canvas (Customer Profile + Value Map) with fit validation across problem-solution, product-market, and business-model dimensions. Use for jobs-to-be-done, pains/gains, and product-market-fit framing.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\value-proposition-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\value-proposition-canvas\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "186a951b6399a79b91a4d69da858beb6837c1fbf3a609b259528e6f7320fa1a3",
+  "tags": []
+}

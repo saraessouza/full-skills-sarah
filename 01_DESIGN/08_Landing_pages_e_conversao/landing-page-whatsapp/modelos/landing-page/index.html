@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- noindex enquanto a LP não for aprovada. Quando for ao ar de verdade, apague esta linha. -->
+<meta name="robots" content="noindex">
+<title>[Marca] · [O que você entrega, em linguagem do cliente]</title>
+<meta name="description" content="[1 frase: o que é, para quem, onde atende.]">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:title" content="[Marca] · [Promessa curta]">
+<meta property="og:description" content="[1 frase]">
+<meta property="og:image" content="img/og.jpg"><!-- 1200x630 -->
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" as="image" href="img/capa-16x9.jpg" media="(min-width:768px)">
+<link rel="preload" as="image" href="img/capa-4x5.jpg" media="(max-width:767px)">
+<!-- Pixel / GA4 / Google Ads: cole os códigos aqui quando as contas estiverem ligadas.
+     O script no fim da página já dispara: generate_lead (formulário) e whatsapp_click / cta_click (botões). -->
+<style>
+/* ============ 1. TOKENS ============
+   Cores: copie do site e da logo OFICIAIS do cliente (nunca da foto, nunca "no olho").
+   --marca  = cor principal da logo   --marca-esc = a mesma, uns 12% mais escura (hover)
+   --cta    = cor do botão principal: precisa CONTRASTAR com a página (ver referencias/02) */
+:root{
+  --marca:#0B5FFF;
+  --marca-esc:#0848C4;
+  --cta:#FF6A00;
+  --cta-esc:#E05C00;
+  --tinta:#16181D;      /* texto */
+  --mudo:#5B616E;       /* texto secundário */
+  --fundo:#FFFFFF;
+  --fundo2:#F3F5F8;     /* faixas alternadas */
+  --linha:#DDE1E8;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --gap:24px;           /* gutter da grade */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html,body{overflow-x:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fundo);-webkit-font-smoothing:antialiased;font-size:18px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+
+/* ============ 2. GRADE DE 12 COLUNAS ============
+   Tudo se alinha nesta grade: .g é o contêiner, .c-N ocupa N colunas, .de-N começa na coluna N. */
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.g{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gap)}
+
+:where(.g>*){grid-column:1/-1}                       /* celular: tudo em 1 coluna cheia */
+@media(min-width:900px){
+  /* .c-N ocupa N colunas; .de-N começa na coluna N (use junto: class="c-5 de-8") */
+  .c-3{--s:3}.c-4{--s:4}.c-5{--s:5}.c-6{--s:6}.c-7{--s:7}.c-8{--s:8}.c-12{--s:12}
+ :where(.g>[class*="c-"]){grid-column:span var(--s)}
+  .de-2{grid-column:2/span var(--s)}.de-3{grid-column:3/span var(--s)}.de-4{grid-column:4/span var(--s)}
+  .de-5{grid-column:5/span var(--s)}.de-6{grid-column:6/span var(--s)}.de-7{grid-column:7/span var(--s)}
+  .de-8{grid-column:8/span var(--s)}.de-9{grid-column:9/span var(--s)}
+}
+section{padding:88px 0}
+section.alt{background:var(--fundo2)}
+@media(max-width:899px){section{padding:56px 0}}
+
+/* ============ 3. TIPOGRAFIA ============
+   Título curto, com verbo, em linguagem do cliente final. Sem sigla técnica. */
+h1{font-size:clamp(34px,5.2vw,64px);line-height:1.12;font-weight:800;letter-spacing:-.015em}
+h2{font-size:clamp(28px,3.4vw,44px);line-height:1.12;font-weight:800;letter-spacing:-.01em;margin-bottom:16px}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+p{color:var(--mudo)}
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--marca);margin-bottom:14px}
+.sub{font-size:clamp(18px,1.7vw,21px);max-width:34em;margin-top:20px}
+
+/* GRIFO: barra reta na cor da marca, UMA barra por linha, texto branco centrado na vertical.
+   Sem ponta inclinada, sem escada. O padding vertical é simétrico (é ele que centra o texto). */
+.grifo{background:var(--marca);color:#fff;padding:.1em .3em;-webkit-box-decoration-break:clone;box-decoration-break:clone;line-height:1.5}
+
+/* ============ 4. BOTÕES ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--cta);color:#fff;font:inherit;font-weight:700;font-size:19px;line-height:1.2;padding:18px 30px;border-radius:10px;border:0;text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background .25s;-webkit-tap-highlight-color:transparent}
+.btn:hover{background:var(--cta-esc);transform:translateY(-2px)}
+.btn:active{transform:none}
+.btn svg{width:24px;height:24px;flex:none;fill:#fff}           /* ícone do WhatsApp sempre branco */
+/* Variante "Fale com um especialista": 2 linhas + seta em bolinha */
+.btn.duas{padding:14px 16px 14px 28px;text-align:left;gap:22px}
+.btn.duas small{display:block;font-size:13px;font-weight:500;opacity:.9;letter-spacing:.02em}
+.btn.duas .seta{width:44px;height:44px;border-radius:50%;background:#fff;color:var(--cta);display:grid;place-items:center;font-size:22px;flex:none}
+
+/* ============ 5. TOPO ============ */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.rolou{border-bottom-color:var(--linha)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.01em;text-decoration:none}  /* troque por <img src="logo/..." alt="[Marca]"> */
+header .btn{font-size:15px;padding:12px 20px}
+
+/* ============ 6. CAPA ============
+   Foto gerada JÁ em 16:9 (com área livre do lado do texto) + versão 4:5 para celular via <picture>.
+   Nunca use foto vertical esticada no desktop. Produto perto e grande. */
+.capa{position:relative;background:#1b1d22;color:#fff;overflow:hidden}
+.capa picture,.capa picture img{display:block;width:100%}
+.capa picture{background:linear-gradient(135deg,#2c3038,#1b1d22)}  /* aparece enquanto a foto carrega (ou se faltar) */
+.capa picture img{aspect-ratio:4/5;object-fit:cover}
+.capa .txt{padding:36px 24px 44px;background:#1b1d22}
+.capa h1{color:#fff}
+.capa .sub{color:#d6dae2}
+@media(min-width:768px){
+  .capa{min-height:min(78vh,720px);display:flex;align-items:center}
+  .capa picture{position:absolute;inset:0;height:100%}
+  .capa picture img{height:100%;aspect-ratio:auto;object-position:70% 50%}
+  .capa .txt{position:relative;background:none;padding:96px 0}
+  .capa .txt .g>div{--s:6;grid-column:1/span 6}      /* texto nas 6 colunas da esquerda: área livre da foto */
+}
+.capa .acoes{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+
+/* ============ 7. FAIXA DE SELOS / PROVAS ============
+   Abaixo do topo. Itens JUNTOS numa linha, alinhados à esquerda, separados por traço vertical fino. */
+.selos{background:var(--fundo);border-bottom:1px solid var(--linha)}
+.selos ul{list-style:none;display:flex;align-items:stretch;justify-content:flex-start;padding:22px 0}
+.selos li{display:flex;flex-direction:column;justify-content:center;padding:0 28px;border-left:1px solid var(--linha);line-height:1.25}
+.selos li:first-child{padding-left:0;border-left:0}
+.selos b{font-size:22px;font-weight:800;color:var(--tinta)}
+.selos span{font-size:14px;color:var(--mudo)}
+@media(max-width:600px){.selos li{padding:0 12px}.selos b{font-size:17px}.selos span{font-size:12px}}
+
+/* ============ 8. DOBRAS ============ */
+.cards{display:grid;gap:var(--gap);grid-template-columns:1fr}
+@media(min-width:900px){.cards.q3{grid-template-columns:repeat(3,1fr)}.cards.q4{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--fundo);border:1px solid var(--linha);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:12px;scroll-margin-top:90px;transition:transform .3s var(--ease),border-color .3s}
+.card:hover{transform:translateY(-4px);border-color:var(--marca)}
+.card.destaque{border-color:var(--marca);box-shadow:0 0 0 4px rgba(11,95,255,.15)}   /* quando o anúncio aponta para #ancora */
+.card .btn{margin-top:auto;font-size:16px;padding:14px 18px}
+.passos{list-style:none;display:grid;gap:18px;counter-reset:p}
+.passos li{display:flex;gap:16px;align-items:flex-start}
+.passos li:before{counter-increment:p;content:counter(p);flex:none;width:38px;height:38px;border-radius:8px;background:var(--marca);color:#fff;font-weight:800;display:grid;place-items:center}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
+.num b{display:block;font-size:clamp(34px,4vw,52px);line-height:1;font-weight:800;color:var(--marca)}
+.num span{display:block;margin-top:8px;font-size:15px;color:var(--mudo)}
+.ph{background:var(--fundo2);border:1px dashed var(--linha);border-radius:14px;aspect-ratio:4/3;display:grid;place-items:center;color:var(--mudo);font-size:15px}  /* troque por <img> real */
+details{border-bottom:1px solid var(--linha);padding:20px 0}
+summary{font-weight:700;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:24px;line-height:1;color:var(--marca)}
+details[open] summary:after{content:"–"}
+details p{margin-top:12px}
+
+/* ============ 9. FORMULÁRIO → WHATSAPP ============ */
+.final{background:var(--marca);color:#fff}
+.final h2,.final p{color:#fff}
+form{background:#fff;color:var(--tinta);border-radius:16px;padding:28px;display:grid;gap:12px}
+label{font-size:14px;font-weight:600}
+input,select{font:inherit;font-size:17px;padding:14px;border:1.5px solid var(--linha);border-radius:10px;width:100%;background:#fff;color:var(--tinta)}
+input:focus,select:focus{outline:none;border-color:var(--marca)}
+.erro{color:#C62828;font-size:14px;min-height:18px}
+.priv{font-size:13px;color:var(--mudo)}
+footer{padding:32px 0;font-size:14px;color:var(--mudo)}
+
+/* barra fixa de ação no celular (some quando o formulário aparece) */
+.flutua{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--linha);z-index:40;transform:translateY(110%);transition:transform .3s var(--ease)}
+.flutua.on{transform:none}
+.flutua .btn{width:100%}
+@media(min-width:900px){.flutua{display:none}}
+
+/* ============ 10. MOVIMENTO PRÓPRIO DA MARCA ============
+   Cada projeto precisa de um movimento que só faz sentido para AQUELA marca (tirado da logo ou do negócio).
+   Escreva aqui, em 1 linha, qual é e por quê, e mostre na aprovação. Não reaproveite @keyframes de outro projeto.
+   Abaixo, só a revelação genérica ao rolar (sobe + aparece). */
+[data-r]{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+[data-r].vis{opacity:1;transform:none}
+.sem-js [data-r]{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-r]{opacity:1;transform:none}}
+/* Modo ?estatico: para tirar print sem esperar animação (ver scripts/print_lp.py --estatico) */
+.estatico *{animation:none!important;transition:none!important}
+.estatico [data-r]{opacity:1!important;transform:none!important;clip-path:none!important}
+</style>
+</head>
+<body>
+
+<!-- ícone do WhatsApp (símbolo reutilizável) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.27-1.38A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.2 15.04l-.3-.18-3.13.82.84-3.05-.2-.31A8.1 8.1 0 0 1 12.04 3.8zm-3.1 3.9c-.17 0-.45.06-.69.32-.23.26-.9.88-.9 2.15s.92 2.5 1.05 2.67c.13.17 1.8 2.9 4.45 3.95 2.2.87 2.65.7 3.12.66.48-.04 1.53-.62 1.75-1.23.22-.6.22-1.12.15-1.23-.06-.1-.23-.17-.49-.3-.26-.13-1.53-.76-1.77-.84-.24-.09-.4-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.1-.4-2.1-1.3-.77-.69-1.3-1.55-1.45-1.8-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.45.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.07-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5z"/></symbol></svg>
+
+<header id="topo"><div class="w">
+  <a class="logo" href="#">[Marca]</a>
+  <a class="btn" href="#" data-wa="Olá! Vim pelo site e quero saber mais." data-cat="topo"><svg><use href="#wa"/></svg>Falar no WhatsApp</a>
+</div></header>
+
+<!-- ============ CAPA ============ -->
+<main>
+<section class="capa" style="padding:0">
+  <!-- img/capa-16x9.jpg: foto gerada em 16:9, com área livre à ESQUERDA para o texto
+       img/capa-4x5.jpg : a mesma cena em 4:5 para o celular. Nunca estique foto vertical no desktop. -->
+  <picture>
+    <source media="(min-width:768px)" srcset="img/capa-16x9.jpg">
+    <img src="img/capa-4x5.jpg" alt="[Descreva a foto: produto/serviço em uso]" width="1080" height="1350" fetchpriority="high" onerror="this.style.visibility='hidden'">
+  </picture>
+  <div class="txt"><div class="w"><div class="g"><div>
+    <p class="eyebrow" style="color:#9DB8FF">[Categoria · cidade ou região]</p>
+    <h1><span class="grifo">[Verbo + o que o cliente ganha]</span><br><span class="grifo">[em até duas linhas curtas]</span></h1>
+    <p class="sub">[Subtítulo: o que é, para quem, onde atende. A explicação que não coube no título vem aqui.]</p>
+    <div class="acoes">
+      <a class="btn duas" href="#" data-wa="Olá! Quero falar com um especialista." data-cat="capa" data-ev="capa">
+        <span>Fale com um<br>especialista<small>Resposta rápida no WhatsApp</small></span><span class="seta">→</span>
+      </a>
+    </div>
+  </div></div></div></div>
+</section>
+
+<!-- ============ FAIXA DE SELOS ============ -->
+<div class="selos"><div class="w"><ul>
+  <li><b>[+00 anos]</b><span>[de mercado]</span></li>
+  <li><b>[0.000]</b><span>[clientes atendidos]</span></li>
+  <li><b>[00 dias]</b><span>[prazo de entrega]</span></li>
+</ul></div></div>
+<!-- Só use selo/número CONFIRMADO. Sem prova real, tire a faixa. Nunca invente depoimento. -->
+
+<!-- ============ BENEFÍCIOS ============ -->
+<section id="beneficios"><div class="w">
+  <div class="g"><div class="c-8" data-r>
+    <p class="eyebrow">[Por que escolher]</p>
+    <h2>[Título curto da dobra]</h2>
+    <p>[1 a 2 frases. Linguagem de quem compra.]</p>
+  </div></div>
+  <div class="cards q3" style="margin-top:36px">
+    <article class="card" data-r><h3>[Benefício 1]</h3><p>[Uma frase concreta.]</p></article>
+    <article class="card" data-r><h3>[Benefício 2]</h3><p>[Uma frase concreta.]</p></article>
+    <article class="card" data-r><h3>[Benefício 3]</h3><p>[Uma frase concreta.]</p></article>
+  </div>
+</div></section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section class="alt" id="como"><div class="w"><div class="g" style="align-items:center">
+  <div class="c-6" data-r>
+    <p class="eyebrow">[Como funciona]</p>
+    <h2>[Em 3 passos simples]</h2>
+    <ol class="passos" style="margin-top:24px">
+      <li><div><h3>[Passo 1]</h3><p>[Uma frase.]</p></div></li>
+      <li><div><h3>[Passo 2]</h3><p>[Uma frase.]</p></div></li>
+      <li><div><h3>[Passo 3]</h3><p>[Uma frase.]</p></div></li>
+    </ol>
+  </div>
+  <div class="c-6 de-7" data-r><div class="ph">[foto real ou gerada]</div></div>
+</div></div></section>
+
+<!-- ============ AUTORIDADE (números confirmados) ============ -->
+<section id="numeros"><div class="w"><div class="g" style="align-items:center">
+  <div class="c-5" data-r><div class="ph">[foto real: fábrica, loja, equipe]</div></div>
+  <div class="c-6 de-7" data-r>
+    <p class="eyebrow">[Quem faz]</p>
+    <h2>[Título curto]</h2>
+    <div class="nums" style="margin-top:24px">
+      <div class="num"><b>[00]</b><span>[o que mede]</span></div>
+      <div class="num"><b>[00]</b><span>[o que mede]</span></div>
+    </div>
+  </div>
+</div></div></section>
+
+<!-- ============ PARA QUEM SERVE (um card por segmento, âncora por anúncio) ============ -->
+<section class="alt" id="para-quem"><div class="w">
+  <div class="g"><div class="c-8" data-r><p class="eyebrow">[Para quem]</p><h2>[Título curto]</h2></div></div>
+  <div class="cards q3" style="margin-top:36px">
+    <article class="card" id="segmento-a" data-r><h3>[Segmento A]</h3><p>[Dor + solução em 1 frase.]</p>
+      <a class="btn" href="#" data-wa="Olá! Sou do segmento A e quero saber mais." data-cat="segmento-a"><svg><use href="#wa"/></svg>Falar no WhatsApp</a></article>
+    <article class="card" id="segmento-b" data-r><h3>[Segmento B]</h3><p>[Dor + solução em 1 frase.]</p>
+      <a class="btn" href="#" data-wa="Olá! Sou do segmento B e quero saber mais." data-cat="segmento-b"><svg><use href="#wa"/></svg>Falar no WhatsApp</a></article>
+    <article class="card" id="segmento-c" data-r><h3>[Segmento C]</h3><p>[Dor + solução em 1 frase.]</p>
+      <a class="btn" href="#" data-wa="Olá! Sou do segmento C e quero saber mais." data-cat="segmento-c"><svg><use href="#wa"/></svg>Falar no WhatsApp</a></article>
+  </div>
+</div></section>
+
+<!-- ============ OBJEÇÕES ============ -->
+<section id="duvidas"><div class="w"><div class="g"><div class="c-8" data-r>
+  <h2>[Dúvidas comuns]</h2>
+  <details><summary>[Pergunta que trava a compra?]</summary><p>[Resposta direta.]</p></details>
+  <details><summary>[Pergunta sobre prazo ou preço?]</summary><p>[Resposta direta.]</p></details>
+  <details><summary>[Pergunta sobre garantia ou risco?]</summary><p>[Resposta direta.]</p></details>
+</div></div></div></section>
+
+<!-- ============ CHAMADA FINAL + FORMULÁRIO ============ -->
+<section class="final" id="contato"><div class="w"><div class="g" style="align-items:center">
+  <div class="c-6" data-r>
+    <h2>[Chamada final com verbo]</h2>
+    <p style="font-size:20px">[1 frase: o que acontece depois que a pessoa envia.]</p>
+  </div>
+  <form id="form" class="c-5 de-8" data-r novalidate>
+    <input type="hidden" name="utm_source" id="f_utm_source"><input type="hidden" name="utm_medium" id="f_utm_medium">
+    <input type="hidden" name="utm_campaign" id="f_utm_campaign"><input type="hidden" name="utm_content" id="f_utm_content">
+    <input type="hidden" name="utm_term" id="f_utm_term"><input type="hidden" name="gclid" id="f_gclid">
+    <input type="hidden" name="fbclid" id="f_fbclid"><input type="hidden" name="wbraid" id="f_wbraid"><input type="hidden" name="gbraid" id="f_gbraid">
+    <input type="hidden" name="landing_page" id="f_landing_page"><input type="hidden" name="referrer" id="f_referrer">
+    <label for="nome">Seu nome</label>
+    <input id="nome" name="nome" required placeholder="Ex.: Maria Silva" autocomplete="name">
+    <label for="cidade">Cidade</label>
+    <input id="cidade" name="cidade" required placeholder="Ex.: Recife (PE)" autocomplete="address-level2">
+    <label for="interesse">O que você precisa?</label>
+    <select id="interesse" name="interesse" required><option value="">Escolha</option><option>[Opção 1]</option><option>[Opção 2]</option><option>Outro</option></select>
+    <button class="btn" type="submit"><svg><use href="#wa"/></svg>Enviar pelo WhatsApp</button>
+    <div class="erro" id="erro"></div>
+    <div class="priv">Seus dados vão só para a conversa com [Marca] no WhatsApp.</div>
+  </form>
+</div></div></section>
+</main>
+
+<footer><div class="w">[Marca] · [Cidade/UF] · [CNPJ, se o cliente quiser mostrar]</div></footer>
+
+<div class="flutua" id="flutua"><a class="btn" href="#contato" data-ev="barra-celular">Quero meu orçamento</a></div>
+
+<script>
+(function(){
+  var NUM='5500000000000'; // TROCAR: número do WhatsApp com DDI+DDD, só dígitos (confirmar com o cliente)
+  var MARCA='[Marca]';
+  if(/estatico/.test(location.search))document.documentElement.classList.add('estatico');
+
+  /* ---- UTMs: guarda a PRIMEIRA origem por 30 dias e preenche os campos escondidos ---- */
+  var CH=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid','wbraid','gbraid'];
+  var q=new URLSearchParams(location.search),U={},KEY='lp_utm';
+  CH.forEach(function(k){var v=q.get(k);if(v)U[k]=v.slice(0,200);});
+  try{
+    var tem=Object.keys(U).length,ant=JSON.parse(localStorage.getItem(KEY)||'null');
+    if(tem){U.landing_page=location.origin+location.pathname;U.referrer=(document.referrer||'').slice(0,200);U._t=Date.now();
+      if(!ant||Date.now()-ant._t>2592e6)localStorage.setItem(KEY,JSON.stringify(U));else U=ant;}
+    else if(ant&&Date.now()-ant._t<=2592e6)U=ant;
+  }catch(e){}
+  if(!U.landing_page)U.landing_page=location.origin+location.pathname;
+  if(U.referrer===undefined)U.referrer=(document.referrer||'').slice(0,200);
+  var origem=[U.utm_source||(U.gclid?'google':U.fbclid?'meta':''),U.utm_campaign].filter(Boolean).join('/');
+  var TODOS=CH.concat(['landing_page','referrer']);
+  function preenche(){TODOS.forEach(function(k){var el=document.getElementById('f_'+k);if(el)el.value=U[k]||'';});}
+  function dados(){var o={};TODOS.forEach(function(k){if(U[k])o[k]=U[k];});return o;}
+  preenche();
+
+  /* ---- eventos de conversão ---- */
+  function track(ev,cat){
+    try{window.dataLayer=window.dataLayer||[];dataLayer.push(Object.assign({event:ev,categoria:cat,origem:origem},dados()));}catch(e){}
+    try{if(window.fbq)fbq('track',ev==='generate_lead'?'Lead':'Contact',{content_category:cat});}catch(e){}
+    try{if(window.gtag)gtag('event',ev,Object.assign({categoria:cat,origem:origem},dados()));}catch(e){}
+  }
+  function wa(msg){return 'https://wa.me/'+NUM+'?text='+encodeURIComponent(msg+(origem?' (ref: '+origem+')':''));}
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.href=wa(a.getAttribute('data-wa'));a.target='_blank';a.rel='noopener';
+    a.addEventListener('click',function(){track('whatsapp_click',a.getAttribute('data-cat'));});
+  });
+  document.querySelectorAll('[data-ev]').forEach(function(a){a.addEventListener('click',function(){track('cta_click',a.getAttribute('data-ev'));});});
+
+  /* ---- formulário: valida, monta a mensagem e abre o WhatsApp ---- */
+  var f=document.getElementById('form');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var c={nome:f.nome.value.trim(),cidade:f.cidade.value.trim(),interesse:f.interesse.value},falta=[];
+    if(!c.nome)falta.push('nome');if(!c.cidade)falta.push('cidade');if(!c.interesse)falta.push('o que você precisa');
+    document.getElementById('erro').textContent=falta.length?'Falta preencher: '+falta.join(', ')+'.':'';
+    if(falta.length)return;
+    var msg='Olá! Sou '+c.nome+', de '+c.cidade+'.\nPreciso de: '+c.interesse;
+    preenche();track('generate_lead',c.interesse);
+    window.open(wa(msg),'_blank','noopener');
+  });
+
+  /* ---- revelar ao rolar, com 3 reforços (sem eles a dobra pode ficar invisível) ---- */
+  var els=[].slice.call(document.querySelectorAll('[data-r]'));
+  function mostra(el){el.classList.add('vis');}
+  if(!('IntersectionObserver' in window)){document.documentElement.classList.add('sem-js');}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){mostra(e.target);io.unobserve(e.target);}});},{threshold:.12});
+    els.forEach(function(el){io.observe(el);});
+  }
+  function reforco(){var h=innerHeight*.92;els.forEach(function(el){if(el.getBoundingClientRect().top<h)mostra(el);});}
+  addEventListener('scroll',reforco,{passive:true});
+  setTimeout(reforco,1200);
+
+  /* ---- topo com borda ao rolar + barra fixa do celular (some perto do formulário) ---- */
+  var topo=document.getElementById('topo'),fl=document.getElementById('flutua'),fim=document.getElementById('contato');
+  function barra(){
+    topo.classList.toggle('rolou',scrollY>8);
+    var r=fim.getBoundingClientRect();
+    fl.classList.toggle('on',scrollY>innerHeight*.6&&!(r.top<innerHeight&&r.bottom>0));
+  }
+  addEventListener('scroll',barra,{passive:true});barra();
+
+  /* ---- âncora de anúncio: #segmento-a destaca o card ---- */
+  if(location.hash){var al=document.querySelector(location.hash);if(al&&al.classList.contains('card'))al.classList.add('destaque');}
+})();
+</script>
+</body>
+</html>

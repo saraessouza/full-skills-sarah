@@ -1,0 +1,16 @@
+{
+  "name": "swiftpm-macos",
+  "description": "Build, run, and test SwiftPM macOS packages and executables. Use when the repo is package-first or has no Xcode project.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-macos-apps\\skills\\swiftpm-macos\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b70358f329b3c885101d663cbdc62f9537b89b917d78ac04044a4713acc1bf2a",
+  "tags": []
+}

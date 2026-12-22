@@ -1,0 +1,18 @@
+{
+  "name": "holanda-paes",
+  "description": "Base de conhecimento oficial da Holanda Pães, padaria de fermentação natural do Artur Holanda na Vila Progredior, São Paulo (cliente da V4 Company · Alfradique & Co). Use sempre que a tarefa envolver a Holanda Pães, o Artur Holanda ou o perfil @holanda_paes, mesmo que o nome não apareça explicitamente, por exemplo legendas, carrosséis, roteiros de vídeo, stories, bio, respostas a clientes, cardápio, preços, horários, endereço, briefing de imagem com IA, calendário editorial ou qualquer pergunta sobre produtos, público, tom de voz ou identidade visual da padaria. Consulte este arquivo antes de escrever qualquer coisa para a marca, porque ele diz o que é fato confirmado, o que está pendente e o que não pode ser dito.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "01_Juridico_contratos_e_privacidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\holanda-paes\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "afbc2330810b7c64cb1112081cba10ee0bb138c8dbbe1eacff35a546dd993b0a",
+  "tags": [
+    "Social media"
+  ]
+}

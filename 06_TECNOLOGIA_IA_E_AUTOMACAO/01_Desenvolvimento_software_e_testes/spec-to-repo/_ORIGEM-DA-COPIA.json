@@ -1,0 +1,18 @@
+{
+  "name": "spec-to-repo",
+  "description": "Translate product specs (PRDs, user stories) into a ship-ready repo plan: ticket decomposition, branch strategy, and PR sequencing. Use when breaking a PRD into tickets or designing the branch/PR sequence.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\spec-to-repo\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\spec-to-repo\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f6023828612660347881d3b98bdef2b98c6e4866e05ff2d144698897a546e324",
+  "tags": []
+}

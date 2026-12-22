@@ -1,0 +1,375 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagnóstico de CRO de E-commerce (PDP + Carrinho + Checkout)",
+  "description": "Output estruturado de ee-s3-ecom-cro (POP 3.1 — E-commerce). Audita PDP, carrinho e checkout, mapeia o funil de conversão por etapa, audita a saúde de tracking (pixel/CAPI/dedup/catálogo) e gera hipóteses A/B priorizadas por ICE. Regra de completude: todo campo é obrigatório no output; quando o dado não existe, usar null + unavailable_reason no objeto pai (ver shared-templates/PADRAO-OUTPUT.md).",
+  "type": "object",
+  "required": [
+    "client_name",
+    "summary",
+    "summary_headline",
+    "summary_highlights",
+    "summary_key_findings",
+    "pdp_audit",
+    "cart_audit",
+    "checkout_audit",
+    "conversion_funnel_stages",
+    "tracking_health",
+    "mobile_experience",
+    "test_hypotheses",
+    "key_leverage_point"
+  ],
+  "properties": {
+    "client_name": {
+      "type": "string",
+      "description": "Nome do cliente — sempre presente."
+    },
+    "segment": {
+      "type": ["string", "null"],
+      "description": "Segmento/nicho da loja (moda, suplementos, pet, etc.)."
+    },
+    "store_url": {
+      "type": ["string", "null"],
+      "description": "URL da loja auditada."
+    },
+    "platform": {
+      "type": ["string", "null"],
+      "description": "Plataforma de e-commerce (Shopify, Nuvemshop, Tray, VTEX, WooCommerce, Loja Integrada, outra)."
+    },
+    "current_conversion_rate": {
+      "type": ["number", "null"],
+      "description": "Taxa de conversão geral atual (pedidos pagos / sessões), em %. null se não disponível."
+    },
+    "aov_brl": {
+      "type": ["number", "null"],
+      "description": "Ticket médio / AOV em R$. null se não disponível."
+    },
+    "unavailable_reason": {
+      "type": "string",
+      "description": "Se current_conversion_rate/aov_brl forem null: explique por que (ex.: 'GA4 e-commerce não instrumentado; painel da plataforma sem dado de sessão')."
+    },
+    "summary": {
+      "type": "string",
+      "description": "Resumo de 1-2 frases: conversão vs. benchmark, principal etapa de vazamento e a hipótese A/B prioritária. Específico, com dados reais."
+    },
+    "summary_headline": {
+      "type": "string",
+      "description": "Manchete em 1 linha (~120 caracteres) com o veredito. Ex.: 'Loja converte 0,7% (metade do benchmark BR) — vazamento é frete-surpresa no checkout, não tráfego.'"
+    },
+    "summary_highlights": {
+      "type": "array",
+      "description": "4-6 KPIs visuais. Ex.: taxa de conversão vs. benchmark, add-to-cart rate, checkout→pago, saúde de tracking, upside estimado.",
+      "minItems": 3,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["category", "label", "value", "tone"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["posicao", "competicao", "janela", "maturidade", "oportunidade", "risco"],
+            "description": "Categoria do KPI para agrupamento visual."
+          },
+          "label": { "type": "string", "description": "Rótulo curto (max ~30 char)." },
+          "value": { "type": "string", "description": "Valor em destaque (número, %, status)." },
+          "subtext": { "type": "string", "description": "Contexto em 1 linha (max ~60 char)." },
+          "tone": {
+            "type": "string",
+            "enum": ["green", "yellow", "red", "blue", "gray"],
+            "description": "Tom semântico: green=vantagem, yellow=atenção, red=risco, blue=contexto, gray=ausente. Nunca decorativo."
+          }
+        }
+      }
+    },
+    "summary_key_findings": {
+      "type": "array",
+      "description": "3-5 achados que embasam a manchete. Cobrir ao menos 3 dos 4 tipos.",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["category", "text"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["vantagem", "contexto", "ameaca", "acao"],
+            "description": "vantagem (o que joga a favor), contexto (fato de mercado), ameaca (o que pode dar errado), acao (o que fazer)."
+          },
+          "text": { "type": "string", "description": "Achado em 1-2 linhas, específico e acionável." }
+        }
+      }
+    },
+    "pdp_audit": {
+      "type": "object",
+      "description": "Auditoria da página de produto (PDP): fotos, título, preço/âncora, variações, prova social, urgência, frete/prazo, CTA, cross-sell, confiança.",
+      "required": ["elements", "pdp_diagnosis", "biggest_pdp_gap"],
+      "properties": {
+        "pdps_reviewed": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "URLs das PDPs auditadas (carro-chefe, produto de entrada)."
+        },
+        "elements": {
+          "type": "array",
+          "description": "Checklist de elementos de PDP avaliados.",
+          "minItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["element", "present", "quality", "issue"],
+            "properties": {
+              "element": {
+                "type": "string",
+                "description": "Elemento avaliado (fotos/mídia, título+descrição, preço+âncora, variações, prova social, urgência/escassez, frete/prazo, CTA de compra, cross-sell/upsell, confiança/segurança)."
+              },
+              "present": { "type": "boolean", "description": "Se o elemento existe na PDP." },
+              "quality": {
+                "type": ["integer", "null"],
+                "minimum": 1,
+                "maximum": 5,
+                "description": "Qualidade do elemento (1-5). null se ausente."
+              },
+              "issue": { "type": "string", "description": "Problema principal / observação específica do que foi visto." }
+            }
+          }
+        },
+        "pdp_diagnosis": { "type": "string", "description": "Narrativa: como a PDP performa em conversão e comunica a PUV aprovada." },
+        "biggest_pdp_gap": { "type": "string", "description": "O item que mais custa conversão na PDP." }
+      }
+    },
+    "cart_audit": {
+      "type": "object",
+      "description": "Auditoria do carrinho: transparência de frete, cupom, edição, upsell, resumo de valores, progress bar de frete grátis, CTA de checkout.",
+      "required": ["elements", "cart_diagnosis", "has_surprise_cost"],
+      "properties": {
+        "elements": {
+          "type": "array",
+          "description": "Checklist de elementos do carrinho.",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["element", "present", "quality", "issue"],
+            "properties": {
+              "element": {
+                "type": "string",
+                "description": "Elemento (transparência de frete, campo de cupom, editar quantidade/remover, upsell/progress bar frete grátis, resumo de valores, CTA finalizar compra)."
+              },
+              "present": { "type": "boolean" },
+              "quality": { "type": ["integer", "null"], "minimum": 1, "maximum": 5 },
+              "issue": { "type": "string", "description": "Problema principal / observação específica." }
+            }
+          }
+        },
+        "has_shipping_calculator": { "type": ["boolean", "null"], "description": "Frete/prazo calculados já no carrinho." },
+        "has_free_shipping_progress": { "type": ["boolean", "null"], "description": "Barra 'faltam R$X para frete grátis'." },
+        "has_surprise_cost": {
+          "type": "boolean",
+          "description": "Custo (frete/taxa) aparece só no checkout, surpreendendo o comprador — principal causa de abandono no BR."
+        },
+        "cart_diagnosis": { "type": "string", "description": "Narrativa do carrinho + onde perde comprador entre PDP e checkout." }
+      }
+    },
+    "checkout_audit": {
+      "type": "object",
+      "description": "Auditoria do checkout: nº de etapas/campos, guest checkout, meios de pagamento (PIX/parcelamento), selos de segurança, autofill mobile, gatilhos de abandono.",
+      "required": ["steps_count", "fields_count", "guest_checkout", "payment_methods", "checkout_diagnosis", "biggest_checkout_leak"],
+      "properties": {
+        "steps_count": { "type": ["integer", "null"], "description": "Número de etapas/telas até pagar. null se não avaliado." },
+        "fields_count": { "type": ["integer", "null"], "description": "Número de campos obrigatórios no checkout." },
+        "checkout_friction_count": { "type": ["integer", "null"], "description": "Contagem consolidada de pontos de fricção (etapas + campos extras)." },
+        "guest_checkout": { "type": ["boolean", "null"], "description": "Permite comprar sem criar conta. Forçar cadastro = abandono." },
+        "payment_methods": {
+          "type": "object",
+          "description": "Meios de pagamento disponíveis.",
+          "required": ["pix", "credit_card_installments", "boleto"],
+          "properties": {
+            "pix": { "type": ["boolean", "null"], "description": "PIX disponível (essencial no BR, idealmente com desconto)." },
+            "pix_discount": { "type": ["boolean", "null"], "description": "Desconto no PIX/à vista." },
+            "credit_card_installments": { "type": ["boolean", "null"], "description": "Parcelamento no cartão." },
+            "installments_detail": { "type": ["string", "null"], "description": "Ex.: '12x sem juros', '6x com juros'." },
+            "boleto": { "type": ["boolean", "null"], "description": "Boleto disponível." },
+            "wallets": { "type": ["boolean", "null"], "description": "Carteiras (Google Pay/Apple Pay/Mercado Pago)." },
+            "missing": {
+              "type": "array",
+              "items": { "type": "string" },
+              "description": "Meios ausentes que fazem falta ao ICP (ex.: 'PIX', 'parcelamento sem juros')."
+            }
+          }
+        },
+        "security_seals": { "type": ["boolean", "null"], "description": "Selos de segurança/gateway visíveis no checkout." },
+        "autofill_cep": { "type": ["boolean", "null"], "description": "Preenchimento automático de endereço por CEP." },
+        "abandonment_triggers": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Gatilhos de abandono observados (frete-surpresa, cadastro obrigatório, timer negativo, poucos meios de pagamento, etc.)."
+        },
+        "captures_email_early": { "type": ["boolean", "null"], "description": "Captura e-mail no início do checkout (habilita recuperação de carrinho)." },
+        "checkout_diagnosis": { "type": "string", "description": "Narrativa do checkout com os pontos de fricção priorizados." },
+        "biggest_checkout_leak": { "type": "string", "description": "O maior vazamento do checkout." }
+      }
+    },
+    "conversion_funnel_stages": {
+      "type": "array",
+      "description": "Funil de conversão por etapa (visita → PDP → add-to-cart → início de checkout → pedido pago). Cada etapa com taxa, benchmark, volume_index (obrigatório p/ renderizar largura), drop_off e diagnóstico.",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["name", "conversion_rate", "benchmark", "volume_index", "drop_off", "diagnosis"],
+        "properties": {
+          "name": { "type": "string", "description": "Nome da etapa (ex.: 'PDP → Add-to-cart')." },
+          "conversion_rate": { "type": ["number", "null"], "description": "% que avança para a próxima etapa. null se não instrumentado (+ unavailable_reason)." },
+          "benchmark": { "type": "string", "description": "Referência de e-commerce BR para a etapa (ex.: 'add-to-cart ~8-10%', 'checkout→pago ~30-40%')." },
+          "volume_index": {
+            "type": ["integer", "null"],
+            "minimum": 0,
+            "maximum": 100,
+            "description": "Índice 0-100 do volume relativo da etapa (base 100 no topo). OBRIGATÓRIO para o funil renderizar a largura proporcional; sem isso o funil quebra."
+          },
+          "drop_off": { "type": ["number", "null"], "description": "% que abandona nesta etapa." },
+          "diagnosis": { "type": "string", "description": "Por que sai + o que fazer nesta etapa." },
+          "estimated": { "type": "boolean", "description": "true se a taxa é estimada (sem fonte instrumentada)." },
+          "unavailable_reason": { "type": "string", "description": "Se conversion_rate é null: por quê." }
+        }
+      }
+    },
+    "conversion_funnel_stages_note": {
+      "type": "string",
+      "description": "Nota geral do funil (ex.: fonte dos dados, se todo estimado por ausência de GA4). Preencher se as etapas usam null/estimativa."
+    },
+    "tracking_health": {
+      "type": "object",
+      "description": "Saúde de tracking transacional. Sem isso, mídia roda no escuro e a recuperação de carrinho falha. Comum quebrar em Shopify (dedup e IDs de catálogo).",
+      "required": ["pixel", "capi", "event_dedup", "catalog", "diagnosis", "severity"],
+      "properties": {
+        "pixel": {
+          "type": "object",
+          "required": ["status", "detail"],
+          "properties": {
+            "status": { "type": "string", "enum": ["ok", "partial", "broken", "absent"], "description": "Estado do Meta Pixel." },
+            "id": { "type": ["string", "null"], "description": "ID do pixel se detectado." },
+            "events_detected": { "type": "array", "items": { "type": "string" }, "description": "Eventos vistos (ViewContent, AddToCart, InitiateCheckout, Purchase)." },
+            "detail": { "type": "string", "description": "Diagnóstico específico." }
+          }
+        },
+        "capi": {
+          "type": "object",
+          "required": ["status", "detail"],
+          "properties": {
+            "status": { "type": "string", "enum": ["ok", "partial", "broken", "absent"], "description": "Estado da Conversions API (server-side)." },
+            "detail": { "type": "string", "description": "Diagnóstico específico." }
+          }
+        },
+        "event_dedup": {
+          "type": "object",
+          "description": "Deduplicação pixel+CAPI via event_id compartilhado. Sem dedup, Purchase conta em dobro e infla ROAS/otimização.",
+          "required": ["status", "detail"],
+          "properties": {
+            "status": { "type": "string", "enum": ["ok", "partial", "broken", "absent"], "description": "Estado da deduplicação por event_id." },
+            "detail": { "type": "string", "description": "Ex.: 'App CAPI e pixel do tema não compartilham event_id — Purchase duplicado.'" }
+          }
+        },
+        "catalog": {
+          "type": "object",
+          "description": "Catálogo/feed (Meta/Google Merchant) e correspondência de IDs de produto com a PDP (content_id). Comum quebrar em Shopify (variant_id vs product_id).",
+          "required": ["status", "detail"],
+          "properties": {
+            "status": { "type": "string", "enum": ["ok", "partial", "broken", "absent"], "description": "Estado do catálogo e do casamento de IDs." },
+            "id_match": { "type": ["boolean", "null"], "description": "Se os content_id da PDP batem com os IDs do catálogo." },
+            "detail": { "type": "string", "description": "Diagnóstico específico." }
+          }
+        },
+        "ga4_ecommerce": {
+          "type": "object",
+          "description": "Instrumentação GA4 e-commerce (view_item, add_to_cart, begin_checkout, purchase com items[]).",
+          "properties": {
+            "status": { "type": "string", "enum": ["ok", "partial", "broken", "absent"] },
+            "detail": { "type": ["string", "null"] }
+          }
+        },
+        "diagnosis": { "type": "string", "description": "Narrativa consolidada da saúde de tracking + impacto em mídia/recuperação." },
+        "severity": {
+          "type": "string",
+          "enum": ["critical", "high", "medium", "low"],
+          "description": "Gravidade agregada. Dedup/catálogo quebrados → high/critical e vira hipótese P1."
+        }
+      }
+    },
+    "mobile_experience": {
+      "type": "object",
+      "description": "Avaliação mobile-first (maioria do tráfego de e-commerce BR): CTA sticky, tap targets, zoom de foto, checkout sem zoom involuntário, autofill CEP, PIX copia-e-cola.",
+      "required": ["mobile_diagnosis"],
+      "properties": {
+        "cta_sticky": { "type": ["boolean", "null"], "description": "CTA de compra fixo (sticky) no mobile." },
+        "tap_targets_ok": { "type": ["boolean", "null"], "description": "Alvos de toque adequados (sem cliques errados)." },
+        "photo_zoom": { "type": ["boolean", "null"], "description": "Zoom de foto no toque." },
+        "checkout_no_involuntary_zoom": { "type": ["boolean", "null"], "description": "Checkout sem zoom involuntário em campos." },
+        "autofill_cep": { "type": ["boolean", "null"], "description": "Autofill de endereço por CEP no mobile." },
+        "pix_copy_paste_easy": { "type": ["boolean", "null"], "description": "PIX copia-e-cola fácil na finalização." },
+        "mobile_diagnosis": { "type": "string", "description": "Narrativa da experiência mobile." },
+        "mobile_vs_desktop_gap": { "type": ["string", "null"], "description": "Maior diferença entre mobile e desktop que custa conversão." }
+      }
+    },
+    "test_hypotheses": {
+      "type": "array",
+      "description": "Hipóteses de teste A/B priorizadas por ICE (Impact/Confidence/Ease 1-10). Ordenar por ice_score decrescente. Pelo menos 1 ligada a tracking se houver falha crítica.",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "hypothesis",
+          "element",
+          "ice_impact",
+          "ice_confidence",
+          "ice_ease",
+          "ice_score",
+          "current_version",
+          "proposed_version",
+          "success_metric",
+          "estimated_impact",
+          "priority"
+        ],
+        "properties": {
+          "hypothesis": { "type": "string", "description": "Descrição da hipótese (se mudarmos X, então Y porque Z)." },
+          "element": {
+            "type": "string",
+            "enum": ["pdp", "carrinho", "checkout", "tracking", "mobile", "funil"],
+            "description": "Área do teste."
+          },
+          "ice_impact": { "type": "integer", "minimum": 1, "maximum": 10, "description": "Impacto na conversão se der certo (1-10)." },
+          "ice_confidence": { "type": "integer", "minimum": 1, "maximum": 10, "description": "Confiança de que funciona, baseada em achado + benchmark (1-10)." },
+          "ice_ease": { "type": "integer", "minimum": 1, "maximum": 10, "description": "Facilidade de implementar na plataforma do cliente (1-10)." },
+          "ice_score": { "type": "number", "description": "Score ICE (média dos três, ou I×C×E — manter consistente na lista)." },
+          "current_version": { "type": "string", "description": "Como está hoje." },
+          "proposed_version": { "type": "string", "description": "Como deveria ficar." },
+          "success_metric": { "type": "string", "description": "Métrica que valida a hipótese (ex.: 'add-to-cart rate', 'checkout→pago %')." },
+          "estimated_impact": { "type": "string", "description": "Melhoria estimada, marcada como estimativa (ex.: '+15-25% na taxa de add-to-cart [E]')." },
+          "priority": { "type": "string", "enum": ["P1", "P2", "P3"], "description": "Prioridade derivada do ice_score (P1 = maior score)." }
+        }
+      }
+    },
+    "key_leverage_point": {
+      "type": "object",
+      "description": "O UM ponto para a conversa com o stakeholder — em geral a etapa do funil com maior queda vs. benchmark ou o gargalo de maior ICE. Ganha hero visual no portal.",
+      "required": ["headline", "context", "numbered_reasons", "discussion_anchor"],
+      "properties": {
+        "headline": { "type": "string", "description": "Frase-manchete do ponto (pode ir como quote). Ex.: 'O gargalo não é tráfego, é o checkout: 62% abandonam ao ver o frete na última etapa.'" },
+        "context": { "type": "string", "description": "Contexto em 2-3 linhas explicando o cenário." },
+        "numbered_reasons": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 5,
+          "items": { "type": "string" },
+          "description": "Razões numeradas (parse-friendly) que sustentam o ponto."
+        },
+        "discussion_anchor": { "type": "string", "description": "Por que este é o ponto de decisão com o stakeholder." }
+      }
+    },
+    "honesty_alert": {
+      "type": ["string", "null"],
+      "description": "Se a loja tem fragilidade estrutural (tracking totalmente quebrado, checkout força cadastro, conversão < 0,5% por tráfego errado e não por CRO, sem PIX), diga sem rodeio. null se não houver."
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Data/hora de conclusão."
+    }
+  }
+}

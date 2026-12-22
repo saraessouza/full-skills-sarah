@@ -1,0 +1,18 @@
+{
+  "name": "marketing-psychology",
+  "description": "Apply behavioral psychology, cognitive biases, and 70+ mental models to marketing for conversion optimization, pricing, copy, and campaigns. Use for persuasion, behavioral science, why people buy, consumer behavior, or neuromarketing.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\marketing-psychology\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\marketing-psychology\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "49cd4b9abfe90f98e2cbde10c7028dff68df35e44330985a1e9eb4edf99744ab",
+  "tags": []
+}

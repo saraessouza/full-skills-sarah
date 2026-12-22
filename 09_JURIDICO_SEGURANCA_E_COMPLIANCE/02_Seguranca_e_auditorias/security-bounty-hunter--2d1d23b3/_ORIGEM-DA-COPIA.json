@@ -1,0 +1,17 @@
+{
+  "name": "security-bounty-hunter",
+  "description": "リポジトリ内の悪用可能なバウンティ対象のセキュリティ問題を発見します。ノイズの多いローカルのみの発見ではなく、実際のレポートに適格なリモートから到達可能な脆弱性に焦点を当てます。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/security-bounty-hunter/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "2d1d23b392ba933092b02f596cee0c6879fd78bd8a60045dc88fc7b9db83c189",
+  "tags": []
+}

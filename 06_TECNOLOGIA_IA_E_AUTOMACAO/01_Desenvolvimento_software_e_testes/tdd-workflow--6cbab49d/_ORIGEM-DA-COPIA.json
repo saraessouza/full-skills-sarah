@@ -1,0 +1,17 @@
+{
+  "name": "tdd-workflow",
+  "description": "Yeni özellikler yazarken, hata düzeltirken veya kod refactor ederken bu skill'i kullanın. Unit, integration ve E2E testlerini içeren %80+ kapsam ile test güdümlü geliştirmeyi zorlar.",
+  "kind": "Skill",
+  "language": "tr",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/tr/skills/tdd-workflow/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: tr"
+  ],
+  "fingerprint": "6cbab49d1fe2824912f4c2c5129522cf82cebe2ab3238d2c10fb39c7167b2dc1",
+  "tags": []
+}

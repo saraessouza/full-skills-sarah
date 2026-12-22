@@ -1,0 +1,17 @@
+{
+  "name": "coding-standards",
+  "description": "Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development.",
+  "kind": "Skill",
+  "language": "Chinês tradicional",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-TW/skills/coding-standards/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês tradicional"
+  ],
+  "fingerprint": "480d0981e0cfb4e213984e4b8f4baafd044ef8d3acc876f8bb787065984ab6d0",
+  "tags": []
+}

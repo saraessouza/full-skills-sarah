@@ -1,0 +1,17 @@
+{
+  "name": "github-ops",
+  "description": "GitHub操作、自動化、APIインテグレーション、およびCI/CDワークフロー。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/github-ops/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "bdff587240b707e92197fff3103475742ddd172da0fd7e51c69f1e118ace1476",
+  "tags": []
+}

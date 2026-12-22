@@ -1,0 +1,20 @@
+{
+  "name": "rebranding",
+  "description": "Plan and execute a brand transformation — from diagnosis to new brand definition to rollout. Use when the user says \"rebrand\", \"rebranding\", \"brand refresh\", \"update the brand\", \"modernize the brand\", \"our brand is outdated\", \"we've outgrown our brand\", \"the brand needs to change\", \"brand transformation\", \"pivot the brand\", \"we're changing the brand\", \"the old brand doesn't fit anymore\", or when a brand has evolved in direction, audience, or market position and needs its identity to catch up.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\rebranding\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\rebranding\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0e5ec3350ea83824d375b135c1d7b821a31dc21f5869ebb1a99f5847ec5d1660",
+  "tags": [
+    "Design"
+  ]
+}

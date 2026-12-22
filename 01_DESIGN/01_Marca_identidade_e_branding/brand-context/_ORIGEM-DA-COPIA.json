@@ -1,0 +1,20 @@
+{
+  "name": "brand-context",
+  "description": "Foundation skill that captures and stores core brand context — identity, audience, positioning, values, and voice. Use when the user says \"set brand context\", \"save my brand info\", \"store brand details\", \"brand profile\", \"create brand context file\", \"update brand context\", or when starting any brand project for the first time. Every other brand skill reads this file first. Always run this before beginning any brand work if the context file doesn't exist yet.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-context\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-context\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "295fea1fbce139fa472766214f0c3fbbcf3f07228706a177ea8c39f3cbc09e8f",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "agentic-engineering",
+  "description": "評価ファースト実行、分解、コスト対応モデルルーティングを使用してエージェニックエンジニアとして動作します。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/agentic-engineering/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "3179d580be8466ccbcbf11ee2a1e01f4835daacf90a6904db80dcbd2bb823ee0",
+  "tags": []
+}

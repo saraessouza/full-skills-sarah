@@ -1,0 +1,18 @@
+{
+  "name": "eol-communication",
+  "description": "End-of-life product messaging and sunset communication framework for clear, empathetic EOL announcements that preserve customer trust. Use when sunsetting a product, feature, service, API version, or pricing tier.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\eol-communication\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\eol-communication\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "90aed5794282d436d85ac45d7a5edf442d41e39a6fd4372b3a4bc6ffb5065620",
+  "tags": []
+}

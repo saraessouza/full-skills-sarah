@@ -1,0 +1,16 @@
+{
+  "name": "chief-data-officer-advisor",
+  "description": "Data leadership advisor on data strategy, governance, quality, and platform decisions. Use when defining a data strategy, scoring data maturity, auditing data governance, evaluating a data platform, or designing the data org.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\chief-data-officer-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "e973c1d23003a8c7f142a62265fb4b1e96fb27980fe9cd1b515d1629977f1636",
+  "tags": []
+}

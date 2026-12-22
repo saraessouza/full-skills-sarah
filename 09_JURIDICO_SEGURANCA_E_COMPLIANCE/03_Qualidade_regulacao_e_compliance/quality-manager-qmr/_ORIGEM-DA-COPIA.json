@@ -1,0 +1,18 @@
+{
+  "name": "quality-manager-qmr",
+  "description": "Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech. Use for management reviews, quality objectives and KPIs, quality culture, and Notified Body / FDA inspection prep per ISO 13485 Clause 5.5.2.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "03_Qualidade_regulacao_e_compliance",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\quality-manager-qmr\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\quality-manager-qmr\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "df677706d291436f4b068a441ff779ab8f26aba2363f5bb82bb3643b2bc898b9",
+  "tags": []
+}

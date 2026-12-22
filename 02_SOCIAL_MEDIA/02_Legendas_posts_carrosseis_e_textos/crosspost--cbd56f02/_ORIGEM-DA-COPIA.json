@@ -1,0 +1,19 @@
+{
+  "name": "crosspost",
+  "description": "X、LinkedIn、Threads、Bluesky間のマルチプラットフォームコンテンツ配布。content-engineパターンを使用してプラットフォームごとにコンテンツを適応します。同一コンテンツをクロスプラットフォームで投稿することはありません。コンテンツをソーシャルプラットフォーム間で配布したい場合に使用します。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/crosspost/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "cbd56f023c48ffcfca0f6e15c64c2185331465ec62541c3104942de0bf02be55",
+  "tags": [
+    "Social media"
+  ]
+}

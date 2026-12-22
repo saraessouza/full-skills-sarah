@@ -1,0 +1,35 @@
+{
+  "name": "optimization-advisor-sms",
+  "description": "When the user wants concrete recommendations on how to improve their social media performance. Also use when the user mentions 'what should I do next,' 'how do I improve,' 'optimize my social media,' 'recommendations,' 'suggestions,' 'next steps,' 'what's my biggest opportunity,' or 'help me grow.' Synthesizes insights from performance, audience, and pattern analysis into prioritized actions. For raw analytics, see performance-analyzer-sms. For growth tracking, see audience-growth-tracker-sms. For pattern detection, see content-pattern-analyzer-sms.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "05_Metricas_auditoria_e_analise",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\optimization-advisor-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/optimization-advisor-sms/SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::optimization-advisor-sms/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\optimization-advisor-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\optimization-advisor-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/optimization-advisor-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::optimization-advisor-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\optimization-advisor-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/optimization-advisor-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::optimization-advisor-sms/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-07-31\\plugin-creator-c-users-dell-codex-4\\work\\skill-install-stage\\social-media-skills-main\\skills\\optimization-advisor-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\optimization-advisor-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/optimization-advisor-sms/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::optimization-advisor-sms/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b2c14ec6cf2abd44626a2254731d10c20c69ea1c9672da6463c40e42b655c9a6",
+  "tags": [
+    "Social media"
+  ]
+}

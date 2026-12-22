@@ -1,0 +1,16 @@
+{
+  "name": "zoom-video-sdk-unity",
+  "description": "Zoom Video SDK for Unity wrapper integrations. Use when building custom Unity-based\nvideo session experiences and mapping Unity scene/UI state to Video SDK events.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\video-sdk\\unity\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "5117c03c73980dfb4fd3d3ce7c357a43df0ee741831c0d2ec6a4c3984318f05d",
+  "tags": []
+}

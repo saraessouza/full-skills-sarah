@@ -1,0 +1,17 @@
+{
+  "name": "mysql-patterns",
+  "description": "日本語翻訳：このファイルは mysql-patterns 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/mysql-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "12cc5b776371ef6fb3b6f602a624cac27cbdebda744428b3ae42bd59239f0c45",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ee-s3-copy-anuncios",
+  "description": "Gera 30+ variações de copy de anúncios por funil e plataforma (Meta Ads + Google Ads). Output exportado para Google Sheets. Use quando disser /ee-s3-copy-anuncios ou 'copy de ads' ou 'textos de anúncio' ou 'copy para Meta'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s3-copy-anuncios\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "daf60eabb2b3e33dcead27497edf6db782a2a5f2305f96d19a9cbbe9e76f749a",
+  "tags": []
+}

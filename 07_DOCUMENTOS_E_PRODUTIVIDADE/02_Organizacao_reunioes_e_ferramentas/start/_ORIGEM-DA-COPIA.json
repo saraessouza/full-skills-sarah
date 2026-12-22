@@ -1,0 +1,16 @@
+{
+  "name": "start",
+  "description": "Use when starting Zoom work.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\start\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "e39c455a4c1c8f0663e5724b0f95b8346bbbff59663be399129bbabef761cc6c",
+  "tags": []
+}

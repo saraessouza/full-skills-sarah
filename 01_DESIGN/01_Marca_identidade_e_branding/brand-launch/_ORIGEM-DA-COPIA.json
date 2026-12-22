@@ -1,0 +1,20 @@
+{
+  "name": "brand-launch",
+  "description": "Plan and execute a new brand launch — from internal rollout to public debut. Use when the user says \"launch the brand\", \"brand launch plan\", \"how do we introduce the brand\", \"brand reveal\", \"brand debut\", \"going public with the brand\", \"announcing the new brand\", \"brand launch strategy\", \"pre-launch brand\", \"brand rollout\", \"introducing our brand to the market\", or is ready to take a new or refreshed brand from internal to external. Also use for soft launches, hard launches, and phased rollouts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-launch\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-launch\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0277a5fc7c5599cc92c6059441ef0b5f7cf4c9a475aca200e84ab06ed995542c",
+  "tags": [
+    "Design"
+  ]
+}

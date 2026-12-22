@@ -1,0 +1,19 @@
+{
+  "name": "design-system",
+  "description": "使用此技能生成或审计设计系统，检查视觉一致性，并审查涉及样式的PR。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/design-system/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "e4e9582d185cb644ee442d2890ac19c566613a2afb3948990b75197fd0e7f59d",
+  "tags": [
+    "Design"
+  ]
+}

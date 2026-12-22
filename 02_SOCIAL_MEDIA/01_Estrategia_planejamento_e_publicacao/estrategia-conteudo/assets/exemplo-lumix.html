@@ -1,0 +1,515 @@
+<title>Estratégia de Conteúdo Lumix</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=News+Cycle:wght@400;700&display=swap">
+<style>
+/* Layout: documento editorial de uma coluna, índice fixo à esquerda em telas largas; a cor segue o brand book da Lumix (deep teal, base clara, dourado como ponto de luz). */
+:root{
+  --bg:#F4F1EA; --surface:#FBF9F4; --ink:#12343B; --muted:#4F6569; --line:#D8D0BF;
+  --gold:#C5A46D; --gold-ink:#7E6230; --chip:#E9E3D6; --teal-soft:#DCE6E5;
+  --f-display: Georgia, "Times New Roman", serif;
+  --f-body: "News Cycle", "Arial Narrow", Arial, sans-serif;
+  --measure: 68ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0D262B; --surface:#12323A; --ink:#ECE6DA; --muted:#A7B8BA; --line:#2B4D55;
+  --gold:#D3B47C; --gold-ink:#DCC08E; --chip:#1A3F47; --teal-soft:#183C44; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D262B; --surface:#12323A; --ink:#ECE6DA; --muted:#A7B8BA; --line:#2B4D55;
+  --gold:#D3B47C; --gold-ink:#DCC08E; --chip:#1A3F47; --teal-soft:#183C44; color-scheme:dark}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:48px;padding-block:40px 96px}
+@media (min-width:1100px){.wrap{grid-template-columns:220px minmax(0,1fr)}}
+nav.toc{display:none}
+@media (min-width:1100px){nav.toc{display:block;position:sticky;top:calc(env(safe-area-inset-top,0px) + 24px);align-self:start;font-size:14px}}
+nav.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:6px;border-left:1px solid var(--line)}
+nav.toc a{display:block;padding-left:14px;color:var(--muted);text-decoration:none;line-height:1.35}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--ink);border-left:2px solid var(--gold);margin-left:-1px;padding-left:13px;outline:none}
+nav.toc .eyebrow{margin-bottom:12px}
+main{min-width:0;max-width:860px}
+a{color:var(--ink);text-decoration-color:var(--gold);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(2.3rem,5vw,3.6rem);font-style:italic;letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);font-style:italic}
+h3{font-size:1.25rem}
+p{margin:0;max-width:var(--measure)}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);font-weight:700}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+section{display:grid;gap:20px;padding-top:56px;margin-top:56px;border-top:1px solid var(--line);scroll-margin-top:24px}
+section > header{display:grid;gap:8px}
+ul.list{margin:0;padding-left:1.1em;display:grid;gap:8px;max-width:var(--measure)}
+ul.list li::marker{color:var(--gold)}
+
+/* hero */
+.hero{display:grid;gap:20px;padding-bottom:8px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--muted)}
+.prism{width:100%;max-width:520px;height:auto;display:block}
+.lede{font-size:1.15rem;max-width:62ch}
+
+/* decisões */
+.decisions{display:grid;gap:0;counter-reset:d;border-top:1px solid var(--line)}
+.decisions li{list-style:none;display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.decisions li::before{counter-increment:d;content:counter(d);font-family:var(--f-display);font-style:italic;font-size:1.5rem;color:var(--gold-ink);line-height:1.1}
+.decisions{margin:0;padding:0}
+
+/* fact tags */
+.tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:2px 7px;border-radius:3px;vertical-align:2px;white-space:nowrap}
+.tag.fato{background:var(--ink);color:var(--bg)}
+.tag.leitura{background:var(--teal-soft);color:var(--ink)}
+.tag.estimativa{border:1px solid var(--gold);color:var(--gold-ink)}
+
+/* tabelas */
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:4px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;background:var(--chip)}
+tr:last-child td{border-bottom:0}
+td strong{font-weight:700}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+table.wide{min-width:760px}
+
+/* séries */
+.series{display:grid;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:20px;display:grid;gap:12px;min-width:0}
+.card .top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px}
+.card h3{font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;background:var(--chip);border-radius:3px;padding:2px 8px;color:var(--ink)}
+.kv{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:6px 14px;font-size:15px}
+.kv dt{color:var(--muted);font-size:13px;letter-spacing:.04em;padding-top:2px}
+.kv dd{margin:0}
+@media (max-width:560px){.kv{grid-template-columns:1fr}.kv dt{padding-top:6px}}
+.quote{font-family:var(--f-display);font-style:italic;font-size:1.1rem;border-left:2px solid var(--gold);padding-left:14px;max-width:var(--measure)}
+
+/* duas colunas */
+.split{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:720px){.split{grid-template-columns:1fr 1fr}}
+.split > div{min-width:0;display:grid;gap:8px;align-content:start}
+.box{border:1px solid var(--line);border-radius:4px;padding:16px;background:var(--surface)}
+.box h3{font-size:1.05rem;font-family:var(--f-body);font-weight:700;font-style:normal;letter-spacing:.02em}
+
+/* checklist */
+ol.check{margin:0;padding:0;list-style:none;display:grid;gap:10px;max-width:var(--measure)}
+ol.check li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px}
+ol.check li::before{content:"";width:14px;height:14px;border:1.5px solid var(--gold-ink);border-radius:2px;margin-top:5px}
+
+/* fontes */
+.sources{font-size:14px;display:grid;gap:6px;margin:0;padding-left:1.1em;color:var(--muted)}
+.sources a{color:var(--ink)}
+.plan2{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink);font-weight:700;white-space:nowrap}
+footer.end{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:grid;gap:6px}
+@media (prefers-reduced-motion:no-preference){nav.toc a{transition:color .15s}}
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Índice">
+  <p class="eyebrow">Índice</p>
+  <ol>
+    <li><a href="#decisoes">Resumo</a></li>
+    <li><a href="#partida">Ponto de partida</a></li>
+    <li><a href="#tese">Tese e posicionamento</a></li>
+    <li><a href="#publicos">Públicos e temperamento</a></li>
+    <li><a href="#pilares">Pilares e funções</a></li>
+    <li><a href="#series">As seis séries</a></li>
+    <li><a href="#linguagem">Linguagem</a></li>
+    <li><a href="#conversa">Do conteúdo à conversa</a></li>
+    <li><a href="#calendario">Calendário de dezembro</a></li>
+    <li><a href="#stories">Stories</a></li>
+    <li><a href="#noventa">Próximos 90 dias</a></li>
+    <li><a href="#metricas">Métricas e testes</a></li>
+    <li><a href="#checklist">Antes de publicar</a></li>
+    <li><a href="#fontes">Fontes</a></li>
+  </ol>
+</nav>
+
+<main>
+<div class="hero">
+  <p class="eyebrow">Lumix Imóveis · Instagram · Ciclo 1</p>
+  <h1>Imóveis em perspectiva, um post de cada vez</h1>
+  <svg class="prism" viewBox="0 0 520 90" role="img" aria-label="Uma linha de luz entra num prisma e sai em outro ângulo, como no conceito de refração deslocada da marca">
+    <line x1="0" y1="62" x2="226" y2="46" stroke="var(--line)" stroke-width="2"/>
+    <polygon points="230,10 280,80 180,80" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+    <line x1="252" y1="44" x2="520" y2="22" stroke="var(--gold)" stroke-width="3"/>
+    <line x1="226" y1="46" x2="252" y2="44" stroke="var(--gold)" stroke-width="2" stroke-dasharray="3 3"/>
+  </svg>
+  <p class="lede">Estratégia de conteúdo para o lançamento do perfil da Lumix, de dezembro de 2026 a fevereiro de 2027. Ela junta a plataforma de marca, a proposta comercial, uma leitura do mercado de Copacabana e Leme e a base técnica de conteúdo.</p>
+  <div class="meta"><span>Versão 1 · 25/11/2026</span><span>Escopo: Plano 2 (16 posts + 4 Reels + Stories). O Plano 1 está indicado no calendário.</span></div>
+</div>
+
+<section id="decisoes" style="border-top:0;margin-top:24px;padding-top:24px">
+  <header><p class="eyebrow">Resumo</p><h2>Cinco decisões que guiam tudo</h2></header>
+  <ol class="decisions">
+    <li><p><strong>O perfil não é vitrine de anúncios.</strong> É o lugar onde se aprende a ler um imóvel em Copacabana e Leme. A curadoria de imóveis entra como prova desse olhar, não como catálogo.</p></li>
+    <li><p><strong>Tudo é organizado em seis séries fixas</strong>, cada uma com estrutura de roteiro e elementos visuais que se repetem. A repetição cria memória e permite medir o que funciona.</p></li>
+    <li><p><strong>Todo dado vem marcado como <span class="tag fato">Fato</span>, <span class="tag leitura">Leitura</span> ou <span class="tag estimativa">Estimativa</span>.</strong> Isso transforma o valor "clareza antes da persuasão" em algo que o público vê em cada post.</p></li>
+    <li><p><strong>A abertura da própria Lumix vira conteúdo.</strong> O perfil começa do zero, então documentar a jornada (efeito jornada) gera conexão enquanto a carteira de imóveis ainda é pequena.</p></li>
+    <li><p><strong>A métrica que importa é conversa qualificada</strong>: mensagens no direct ou WhatsApp com objetivo claro (comprar, vender, investir, avaliar). O primeiro mês serve de linha de base, sem metas numéricas inventadas.</p></li>
+  </ol>
+</section>
+
+<section id="partida">
+  <header><p class="eyebrow">01 · Diagnóstico</p><h2>Ponto de partida</h2></header>
+  <div class="split">
+    <div class="box">
+      <h3>A marca</h3>
+      <ul class="list small">
+        <li>Imobiliária nova, com loja de rua, atuando primeiro em Copacabana e Leme.</li>
+        <li>Faz compra, venda e avaliação. Locação talvez no futuro.</li>
+        <li>Atende compradores, vendedores e investidores com o mesmo peso.</li>
+        <li>Propósito: ampliar a clareza para escolhas imobiliárias mais conscientes.</li>
+        <li>Personalidade pedida pelos sócios: líder, confiável, determinada. Nunca arrogante, nerd ou comum.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>O perfil</h3>
+      <ul class="list small">
+        <li>Bio, destaques e identidade visual prontos. Zero seguidores e nenhum histórico.</li>
+        <li>Canal principal: Instagram (feed, Reels e Stories).</li>
+        <li>Vídeos gravados pelo cliente e editados por nós. Captação presencial é um adicional.</li>
+        <li>Sem mídia paga no escopo. O alcance inicial depende de Reels, compartilhamentos e da rede dos sócios.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>O mercado em seis leituras</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Sinal</th><th>O que diz</th><th>Uso no conteúdo</th></tr></thead>
+    <tbody>
+      <tr><td><span class="tag fato">Fato</span></td><td>No 3º trimestre de 2026, o Rio teve 34% mais lançamentos e 19% mais vendas que um ano antes, mas o valor total vendido caiu 6,7%. Os compactos foram 37% dos lançamentos. O m² médio da cidade chegou a R$ 13.340 (+9%).</td><td>Série <em>Em perspectiva</em>: vender mais unidades por um preço médio menor muda a conversa para quem vende.</td></tr>
+      <tr><td><span class="tag estimativa">Estimativa</span></td><td>Copacabana fica entre R$ 12,7 mil e R$ 14,2 mil por m², conforme a fonte. Uma delas cita +10% em 12 meses. O Leme gira em torno de R$ 13 mil, e um levantamento do Secovi aponta −1,2% no ano.</td><td>Mostrar como ler índices de preço: preço anunciado não é preço fechado. Antes de publicar números, conferir no FipeZAP oficial.</td></tr>
+      <tr><td><span class="tag leitura">Leitura</span></td><td>O aluguel por temporada é o assunto mais quente do bairro. Uma decisão do STJ de 2026 reforçou o poder da convenção do condomínio para proibir, e há projetos de lei na Câmara do Rio.</td><td>Tema central para investidores e moradores. Antes de publicar, um advogado ou fonte oficial precisa revisar.</td></tr>
+      <tr><td><span class="tag leitura">Leitura</span></td><td>Prédio antigo virou ativo: retrofit e o ciclo "comprar, reformar e revender" estão em alta no Rio.</td><td>Conteúdo para o investidor de reforma. Copacabana tem estoque grande de prédios antigos.</td></tr>
+      <tr><td><span class="tag fato">Fato</span></td><td>No mesmo prédio, unidades de frente e de fundos têm preços por m² bem diferentes. No alto padrão, a negociação direta entre proprietários é comum, e a mesma unidade aparece em várias imobiliárias.</td><td>Mostra por que a leitura do imóvel vale mais do que o anúncio. É gancho natural para a série <em>O que o anúncio não mostra</em>.</td></tr>
+      <tr><td><span class="tag estimativa">Estimativa</span></td><td>O financiamento pelo SBPE está entre 10,5% e 12% ao ano mais TR. A Abecip projeta crescimento de 16% no crédito imobiliário em 2026.</td><td>Conteúdo para o comprador do primeiro imóvel: quanto custa financiar e o que entra na conta.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Concorrência</h3>
+  <p>A proposta comercial já registra o padrão do setor no Instagram: catálogo despejado, lentes que distorcem o imóvel e gatilhos como "imperdível" e "última chance". Isso abre espaço para um perfil de leitura e curadoria.</p>
+</section>
+
+<section id="tese">
+  <header><p class="eyebrow">02 · Debriefing 01 e 13 · Autenticidade, aula 2</p><h2>Tese e posicionamento</h2></header>
+  <p class="quote">Ajudamos quem compra, vende ou investe em Copacabana e Leme a decidir com contexto, e não só com anúncio.</p>
+
+  <h3>Framing: mudar a percepção antes de mudar o produto</h3>
+  <div class="tbl"><table>
+    <tbody>
+      <tr><th scope="row">Percepção atual</th><td>Imobiliária é vitrine de anúncios e corretor que pressiona.</td></tr>
+      <tr><th scope="row">Percepção desejada</th><td>A Lumix é quem me ajuda a ler a decisão antes de eu decidir.</td></tr>
+      <tr><th scope="row">Barreira</th><td>Desconfiança por assimetria de informação e excesso de oferta sem contexto.</td></tr>
+      <tr><th scope="row">Contexto legítimo</th><td>Dados públicos com fonte, conhecimento de quadra e processo mostrado por dentro.</td></tr>
+      <tr><th scope="row">Prova</th><td>Marcação de fato, leitura e estimativa. Critérios de curadoria publicados. Bastidores de como a venda é conduzida.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Contra quem a Lumix é comparada</h3>
+  <p>As alternativas reais do cliente são os portais (ZAP, QuintoAndar, Imovelweb), o corretor autônomo ou a imobiliária tradicional e a negociação direta com o proprietário. O critério em que a Lumix quer vencer é <strong>clareza de leitura local e comunicação durante o processo</strong>. Ainda é uma promessa em construção, então o conteúdo mostra o método antes de alegar resultado.</p>
+
+  <h3>Branding primitivo aplicado</h3>
+  <div class="tbl"><table class="wide">
+    <thead><tr><th>Elemento</th><th>Na Lumix</th><th>Situação</th></tr></thead>
+    <tbody>
+      <tr><td><strong>História de criação</strong></td><td>Por que os sócios abriram uma imobiliária em Copacabana em 2026.</td><td>Falta coletar com os sócios</td></tr>
+      <tr><td><strong>Crenças</strong></td><td>Ver um imóvel não é o mesmo que entender a decisão. Clareza antes da persuasão.</td><td>Definido</td></tr>
+      <tr><td><strong>Descrentes</strong></td><td>Urgência fabricada, foto distorcida, valorização prometida sem prova.</td><td>Definido</td></tr>
+      <tr><td><strong>Linguagem</strong></td><td>"Em perspectiva", "leitura", "critério", "fato, leitura, estimativa".</td><td>Definido</td></tr>
+      <tr><td><strong>Ritual</strong></td><td>Séries em dias fixos. "Quadra a quadra" todo sábado.</td><td>Proposto</td></tr>
+      <tr><td><strong>Símbolos</strong></td><td>Prisma e refração, dourado como ponto de luz, as três etiquetas.</td><td>Proposto</td></tr>
+      <tr><td><strong>Líder</strong></td><td>Um sócio ou corretor como rosto fixo dos Reels.</td><td>Falta definir quem</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="publicos">
+  <header><p class="eyebrow">03 · Dimensões do temperamento</p><h2>Públicos e temperamento</h2></header>
+  <p>As quatro dimensões do temperamento de Cloninger servem como <strong>hipóteses de tom</strong>, e não para diagnosticar pessoas. Não vamos traçar perfil psicológico de seguidores com dados pessoais. Isso iria contra o valor "inteligência com humanidade" e contra a LGPD.</p>
+  <div class="tbl"><table class="wide">
+    <thead><tr><th>Dimensão</th><th>Quem na Lumix</th><th>O que comunica</th><th>Formato</th><th>Limite ético</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Evitação de dano</strong><br><span class="muted small">a dominante no imobiliário</span></td><td>Primeiro imóvel, vendedor inseguro com o preço, quem compra para temporada</td><td>Checklists, custos escondidos, regras do condomínio, documentação, o que pode dar errado</td><td>Carrossel <em>Antes de assinar</em></td><td>Informar o risco sem gerar medo para vender</td></tr>
+      <tr><td><strong>Busca por novidade</strong></td><td>Recém-chegados ao Rio, estrangeiros, investidores atentos a oportunidade</td><td>Imóvel recém-captado, novidades do bairro, primeira leitura de dados</td><td>Reels <em>Em perspectiva</em>, curadoria</td><td>"Acabou de chegar" sim; "últimas unidades" falso, nunca</td></tr>
+      <tr><td><strong>Dependência de recompensa</strong></td><td>Moradores antigos, famílias, vendedores que querem ser atualizados</td><td>Pertencimento ao bairro, atendimento humano, histórias de moradores</td><td><em>Quadra a quadra</em>, <em>Lumix do zero</em></td><td>Depoimentos só reais e autorizados</td></tr>
+      <tr><td><strong>Persistência</strong></td><td>Investidor de reforma e revenda, vendedor em negociação longa</td><td>Processo em etapas, metas, diário de obra, cenários</td><td>Séries longas, diário de reforma (mês 3)</td><td>Cenário não é promessa de retorno</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="pilares">
+  <header><p class="eyebrow">04 · Debriefing 10</p><h2>Pilares e funções da grade</h2></header>
+  <p>Os quatro pilares da proposta continuam iguais. Cada peça recebe também uma <strong>função dominante</strong>: atrair gente nova, construir autoridade ou levar à conversa. No primeiro mês o peso vai para atração, porque a conta começa em zero.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Pilar</th><th>Foco</th><th>Séries</th><th class="num">Dez</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Curadoria de imóveis</strong></td><td>Compra</td><td>O que o anúncio não mostra</td><td class="num">3</td></tr>
+      <tr><td><strong>Inteligência e cenários</strong></td><td>Investimento</td><td>Em perspectiva, Antes de assinar</td><td class="num">5</td></tr>
+      <tr><td><strong>Método e transparência</strong></td><td>Venda</td><td>Jeito errado x jeito certo, manifestos</td><td class="num">3</td></tr>
+      <tr><td><strong>Olhar local</strong></td><td>Marca e comunidade</td><td>Quadra a quadra, Lumix do zero</td><td class="num">5</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted small">Função em dezembro: cerca de 50% atração, 30% autoridade e 20% conversão. A partir de janeiro, a conversão sobe conforme a base cresce.</p>
+</section>
+
+<section id="series">
+  <header><p class="eyebrow">05 · Roteiro, aulas 1 a 11 · Autenticidade, aula 7</p><h2>As seis séries</h2></header>
+  <p>Cada série é um formato criativo: um padrão de roteiro mais um padrão visual. O que é fixo se repete em todo episódio. Só o tema muda.</p>
+  <div class="series">
+
+    <article class="card">
+      <div class="top"><h3>Em perspectiva</h3><div class="chips"><span class="chip">Reels e carrossel</span><span class="chip">Investimento</span><span class="chip">Autoridade</span></div></div>
+      <p>Pega uma manchete ou dado do mercado e mostra o que ele significa para Copacabana e Leme.</p>
+      <dl class="kv">
+        <dt>Estrutura</dt><dd>Análise: conflito universal → fonte e autoridade do dado → três leituras → moral com CTA.</dd>
+        <dt>Repetição</dt><dd>Abre com "A manchete diz…" e fecha com "Em perspectiva: …" sobre a linha dourada do prisma.</dd>
+        <dt>STEPPS</dt><dd>Moeda social: quem compartilha parece bem informado.</dd>
+        <dt>Exemplo</dt><dd>"O Rio vendeu 19% mais imóveis e faturou menos. Para quem vende em Copacabana, isso muda o preço de saída."</dd>
+      </dl>
+    </article>
+
+    <article class="card">
+      <div class="top"><h3>O que o anúncio não mostra</h3><div class="chips"><span class="chip">Carrossel e estático</span><span class="chip">Compra</span><span class="chip">Conversão</span></div></div>
+      <p>Curadoria de um imóvel real, com ficha técnica fiel e a leitura do que importa: quadra, face e sol, ruído, andar, condomínio, regras de uso e liquidez do prédio.</p>
+      <dl class="kv">
+        <dt>Estrutura</dt><dd>Foto fiel → ficha técnica → três pontos fortes e uma concessão → para quem faz sentido → CTA.</dd>
+        <dt>Repetição</dt><dd>Sempre mostra uma concessão ("o que você aceita aqui"). É a prova visível do valor "respeito pela realidade".</dd>
+        <dt>Temperamento</dt><dd>Evitação de dano e busca por novidade.</dd>
+        <dt>Mês 1</dt><dd>Se ainda não houver captações publicáveis, o post vira "Os 7 critérios que usamos para ler um imóvel".</dd>
+      </dl>
+    </article>
+
+    <article class="card">
+      <div class="top"><h3>Quadra a quadra</h3><div class="chips"><span class="chip">Carrossel</span><span class="chip">Olhar local</span><span class="chip">Atração</span></div></div>
+      <p>Microrregiões de Copacabana e Leme: o Leme, o Bairro Peixoto, o Lido, cada Posto. Arquitetura, rotina, serviços e o que muda de uma rua para outra.</p>
+      <dl class="kv">
+        <dt>Estrutura</dt><dd>I.H.C.: identificação (cena que o morador reconhece) → história da rua ou do prédio → conteúdo útil.</dd>
+        <dt>Repetição</dt><dd>Frase de abertura fixa: "Quem passa vê ___. Quem mora sabe ___." Mapa com ponto de luz dourado na quadra.</dd>
+        <dt>STEPPS</dt><dd>Gatilho (o bairro está sempre presente) e moeda social. É a série com mais chance de ser compartilhada por moradores.</dd>
+        <dt>Ritual</dt><dd>Todo sábado.</dd>
+      </dl>
+    </article>
+
+    <article class="card">
+      <div class="top"><h3>Antes de assinar</h3><div class="chips"><span class="chip">Carrossel</span><span class="chip">Compra e investimento</span><span class="chip">Autoridade</span></div></div>
+      <p>Checklists práticos para não errar: custos além do preço (ITBI, escritura, registro), convenção do condomínio e temporada, documentação do vendedor, financiamento.</p>
+      <dl class="kv">
+        <dt>Estrutura</dt><dd>Debriefing 02: uma dúvida delimitada → pré-requisitos → etapas → erro comum → teste final que a pessoa consegue fazer.</dd>
+        <dt>Repetição</dt><dd>Último card sempre "Salve para a sua próxima visita".</dd>
+        <dt>STEPPS</dt><dd>Valor prático: é o formato mais salvo e enviado.</dd>
+        <dt>Cuidado</dt><dd>Alíquotas e regras jurídicas conferidas em fonte oficial antes de cada post.</dd>
+      </dl>
+    </article>
+
+    <article class="card">
+      <div class="top"><h3>Jeito errado x jeito certo</h3><div class="chips"><span class="chip">Reels</span><span class="chip">Venda</span><span class="chip">Autoridade</span></div></div>
+      <p>Erros comuns de quem vende ou compra e como a Lumix faz diferente.</p>
+      <dl class="kv">
+        <dt>Estrutura</dt><dd>Conflito → jeito errado → descoberta → jeito certo → mudança.</dd>
+        <dt>Repetição</dt><dd>Tela dividida: o errado em tom frio e o certo com a luz dourada.</dd>
+        <dt>Exemplos</dt><dd>"Colocar o preço para negociar". "Fotografar com grande-angular". "Sumir depois da captação".</dd>
+      </dl>
+    </article>
+
+    <article class="card">
+      <div class="top"><h3>Lumix do zero</h3><div class="chips"><span class="chip">Reels e Stories</span><span class="chip">Marca</span><span class="chip">Atração</span></div></div>
+      <p>A abertura da imobiliária mostrada enquanto acontece: a loja sendo montada, a primeira captação, a primeira visita, os primeiros erros e aprendizados.</p>
+      <dl class="kv">
+        <dt>Estrutura</dt><dd>I.H.C. e "Ele, eu, você e o futuro" para os episódios com história dos sócios.</dd>
+        <dt>Repetição</dt><dd>Contador "Dia ___ da Lumix" no primeiro quadro.</dd>
+        <dt>Base</dt><dd>Efeito jornada: o público torce por quem viu começar. Sacar dinheiro do passado: histórias dos sócios como prova de autoridade.</dd>
+        <dt>Depende de</dt><dd>Gravar desde já, inclusive antes da inauguração.</dd>
+      </dl>
+    </article>
+  </div>
+  <p class="muted small">Além das séries, entram três manifestos fixados no topo do perfil (ver calendário) e posts estáticos pontuais.</p>
+</section>
+
+<section id="linguagem">
+  <header><p class="eyebrow">06 · Palavras Mágicas · Debriefing 08</p><h2>Linguagem</h2></header>
+  <div class="tbl"><table class="wide">
+    <thead><tr><th>Tipo de palavra</th><th>Como a Lumix usa</th><th>Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Identidade e agência</strong></td><td>Substantivos que dão identidade em vez de ordens. "Você" quando o leitor é quem age.</td><td>"Para quem decide com critério" em vez de "Decida melhor!"</td></tr>
+      <tr><td><strong>Confiança</strong></td><td>Firmeza no que é fato e honestidade explícita no que é estimativa.</td><td>"O índice diz X. Nossa leitura é Y, e ela pode mudar se Z."</td></tr>
+      <tr><td><strong>Perguntas certas</strong></td><td>Perguntas de acompanhamento nos Stories e no direct, que fazem a pessoa falar do próprio objetivo.</td><td>"O que pesa mais para você: andar alto ou rua silenciosa?"</td></tr>
+      <tr><td><strong>Concretude</strong></td><td>Rua, quadra, Posto, m², andar, face. Nada de adjetivo vazio.</td><td>"2 quartos, 5º andar, frente, sol da manhã" em vez de "lindo apartamento"</td></tr>
+      <tr><td><strong>Emoção</strong></td><td>Alternar tensão e alívio ao longo do carrossel. A volatilidade prende mais que a positividade constante.</td><td>Card 2: o risco. Card 5: o que fazer.</td></tr>
+      <tr><td><strong>Semelhança e diferença</strong></td><td>Falar como o bairro fala (semelhança) e se diferenciar no método (diferença).</td><td>"Todo mundo anuncia. Pouca gente explica."</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="split">
+    <div class="box"><h3>Usar</h3><p class="small">perspectiva · leitura · critério · contexto · quadra · concessão · "o que você aceita e o que recusa" · fato, leitura, estimativa · próximo passo</p></div>
+    <div class="box"><h3>Evitar</h3><p class="small">imperdível · oportunidade única · última chance · "o imóvel dos seus sonhos" · exclusivo (sem prova) · valorização garantida · líder de mercado · urgência de prazo inventado</p></div>
+  </div>
+
+  <h3>Banco de ganchos</h3>
+  <p class="muted small">Regra do debriefing 08: detalhe concreto, tensão que o público reconhece e uma resposta entregue logo nos segundos seguintes.</p>
+  <ul class="list">
+    <li>"Mesmo prédio, mesma metragem, preços diferentes. A diferença está na janela."</li>
+    <li>"Antes de comprar para alugar por temporada em Copacabana, leia uma página: a convenção do prédio."</li>
+    <li>"Preço anunciado não é preço de venda. Veja como ler um índice de m² sem se enganar."</li>
+    <li>"A foto do seu imóvel pode estar fazendo ele parecer maior. Isso atrapalha a venda."</li>
+    <li>"Três perguntas para fazer antes de visitar qualquer apartamento no Leme."</li>
+    <li>"Você não precisa decidir hoje. Precisa saber o que está decidindo."</li>
+    <li>"Quem passa pela orla vê o mar. Quem mora sabe o que acontece no dia 31."</li>
+  </ul>
+</section>
+
+<section id="conversa">
+  <header><p class="eyebrow">07 · Switch · Contagioso</p><h2>Do conteúdo à conversa</h2></header>
+  <p>Com zero seguidores, o conteúdo precisa ser compartilhado (STEPPS) e cada leitor precisa ter um caminho simples até a conversa (Switch).</p>
+  <div class="split">
+    <div class="box">
+      <h3>Switch: o caminho para a mensagem</h3>
+      <ul class="list small">
+        <li><strong>Cavaleiro (razão).</strong> Um CTA por peça, sempre o mesmo gesto: "Escreva COMPRAR, VENDER ou INVESTIR no direct".</li>
+        <li><strong>Elefante (emoção).</strong> O sentimento a provocar é alívio: "alguém vai me explicar". O primeiro passo precisa ser pequeno, como uma conversa curta para definir o objetivo (formato a combinar com a Lumix).</li>
+        <li><strong>Caminho (ambiente).</strong> Destaques Comprar, Vender, Investir, Bairro e Método. Link da bio com três mensagens prontas de WhatsApp. Resposta automática no direct com as três perguntas iniciais.</li>
+        <li><strong>Pontos de luz.</strong> Repetir o que já funcionou: a cada mês, os 2 posts com mais conversas viram série ou impulsionamento.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>STEPPS: por que alguém compartilharia</h3>
+      <ul class="list small">
+        <li><strong>Moeda social:</strong> saber coisas do bairro que pouca gente sabe.</li>
+        <li><strong>Gatilhos:</strong> a orla, os Postos, o Réveillon, o carnê do IPTU. Coisas que o público encontra toda semana.</li>
+        <li><strong>Emoção:</strong> surpresa com dados e admiração pela arquitetura art déco do bairro.</li>
+        <li><strong>Público:</strong> as etiquetas e o prisma tornam o post reconhecível no feed. O adesivo da vitrine leva ao perfil.</li>
+        <li><strong>Valor prático:</strong> os checklists de <em>Antes de assinar</em>.</li>
+        <li><strong>Histórias:</strong> <em>Lumix do zero</em> e histórias de moradores, com o conteúdo útil dentro da narrativa.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="calendario">
+  <header><p class="eyebrow">08 · Mês 1</p><h2>Calendário de dezembro</h2></header>
+  <p>Ritmo fixo: <strong>terça</strong> Reels · <strong>quarta</strong> carrossel educativo · <strong>quinta</strong> curadoria ou método · <strong>sábado</strong> Quadra a quadra. As datas exatas dependem da assinatura do contrato. Os itens marcados <span class="plan2">Só plano 2</span> saem se o plano escolhido for o 1.</p>
+  <div class="tbl"><table class="wide">
+    <thead><tr><th class="num">#</th><th>Semana</th><th>Formato · Série</th><th>Peça</th><th>Público</th><th>Função</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td>1 · lançamento</td><td>Carrossel · Manifesto (fixado)</td><td>"Ver um imóvel não é o mesmo que entender a decisão." Crenças e descrentes da marca.</td><td>Todos</td><td>Autoridade</td></tr>
+      <tr><td class="num">2</td><td>1 · lançamento</td><td>Carrossel · Manifesto (fixado)</td><td>"Comprar, vender ou investir: o que fazemos em cada caso." Três caminhos e um CTA.</td><td>Todos</td><td>Conversão</td></tr>
+      <tr><td class="num">3</td><td>1 · lançamento</td><td>Reels · Lumix do zero #1 (fixado)</td><td>Por que abrimos uma imobiliária em Copacabana em 2026. História de criação dos sócios.</td><td>Todos</td><td>Atração</td></tr>
+      <tr><td class="num">4</td><td>1 · sábado</td><td>Carrossel · Quadra a quadra #1</td><td>O Leme: onde Copacabana termina e o bairro muda de ritmo.</td><td>Comprador</td><td>Atração</td></tr>
+      <tr><td class="num">5</td><td>2 · terça</td><td>Reels · Em perspectiva #1</td><td>Rio vendeu 19% mais e faturou 6,7% menos no 3º trimestre. O que isso diz para quem vende em Copacabana.</td><td>Vendedor e investidor</td><td>Autoridade</td></tr>
+      <tr><td class="num">6</td><td>2 · quarta</td><td>Carrossel · Antes de assinar #1</td><td>A convenção do prédio decide se você pode alugar por temporada. O que mudou com o STJ em 2026.</td><td>Investidor</td><td>Autoridade</td></tr>
+      <tr><td class="num">7</td><td>2 · quinta</td><td>Carrossel · O que o anúncio não mostra</td><td>Os 7 critérios que usamos para ler um imóvel em Copacabana. Vira imóvel real assim que houver captação.</td><td>Comprador</td><td>Conversão</td></tr>
+      <tr><td class="num">8</td><td>2 · sábado</td><td>Carrossel · Quadra a quadra #2 <span class="plan2">Só plano 2</span></td><td>Bairro Peixoto, o bairro dentro do bairro.</td><td>Comprador e família</td><td>Atração</td></tr>
+      <tr><td class="num">9</td><td>3 · terça</td><td>Reels · Jeito errado x jeito certo #1</td><td>"Colocar o preço para negociar": por que o imóvel fica parado e o que fazer no lugar.</td><td>Vendedor</td><td>Autoridade</td></tr>
+      <tr><td class="num">10</td><td>3 · quarta</td><td>Carrossel · Antes de assinar #2</td><td>Custos além do preço: ITBI, escritura, registro e o que mais entra na conta.</td><td>Comprador</td><td>Autoridade</td></tr>
+      <tr><td class="num">11</td><td>3 · quinta</td><td>Estático · Método <span class="plan2">Só plano 2</span></td><td>Fato, leitura, estimativa: como marcamos cada informação e por quê.</td><td>Todos</td><td>Autoridade</td></tr>
+      <tr><td class="num">12</td><td>3 · sábado</td><td>Carrossel · Quadra a quadra #3</td><td>Posto 2 ao Posto 4: o que muda de uma quadra para outra na orla.</td><td>Comprador e investidor</td><td>Atração</td></tr>
+      <tr><td class="num">13</td><td>4 · terça</td><td>Reels · Lumix do zero #2</td><td>Bastidores: a loja ficando pronta, a primeira captação ou a primeira visita.</td><td>Todos</td><td>Atração</td></tr>
+      <tr><td class="num">14</td><td>4 · quarta</td><td>Carrossel · Em perspectiva #2 <span class="plan2">Só plano 2</span></td><td>"Copacabana valorizou 10%?" Como ler um índice de m² sem se enganar.</td><td>Vendedor e investidor</td><td>Autoridade</td></tr>
+      <tr><td class="num">15</td><td>4 · sábado</td><td>Carrossel · Quadra a quadra especial</td><td>O que o Réveillon muda na rotina de quem mora na orla, e o que isso significa para quem aluga.</td><td>Morador e investidor</td><td>Atração</td></tr>
+      <tr><td class="num">16</td><td>4 · fim de ano</td><td>Estático · Convite <span class="plan2">Só plano 2</span></td><td>"Qual decisão você quer colocar em perspectiva em 2027?" Caixa de perguntas e CTA para o direct.</td><td>Todos</td><td>Conversão</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted small">Os Reels são os itens 3, 5, 9 e 13. O item 3 depende da história dos sócios e o 13 de material gravado na loja.</p>
+</section>
+
+<section id="stories">
+  <header><p class="eyebrow">09 · Plano 2</p><h2>Stories</h2></header>
+  <p>Os quatro templates editáveis no Canva seguem um roteiro semanal. As respostas abastecem as pautas do mês seguinte (debriefing 12: uma pauta vira muitos conteúdos).</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Dia</th><th>Template</th><th>O que faz</th></tr></thead>
+    <tbody>
+      <tr><td>Segunda</td><td><strong>Diagnóstico</strong></td><td>Enquete: "Hoje você está comprando, vendendo, investindo ou só de olho?" Separa os públicos e alimenta a métrica principal.</td></tr>
+      <tr><td>Quarta</td><td><strong>Fato ou leitura?</strong></td><td>Quiz baseado no carrossel da semana. Ensina a marcação da marca brincando.</td></tr>
+      <tr><td>Sexta</td><td><strong>Bastidor</strong></td><td>Visita, loja, rotina de captação. Continua a série <em>Lumix do zero</em> entre os Reels.</td></tr>
+      <tr><td>Domingo</td><td><strong>Pergunta respondida</strong></td><td>Caixa de perguntas na semana, resposta no domingo. As melhores viram post.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="noventa">
+  <header><p class="eyebrow">10 · Dezembro a fevereiro</p><h2>Próximos 90 dias</h2></header>
+  <div class="tbl"><table class="wide">
+    <thead><tr><th>Mês</th><th>Foco</th><th>Pautas principais</th><th>Decisão no fim do mês</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Dezembro</strong></td><td>Lançamento e linha de base</td><td>Manifestos, as seis séries no ar, Réveillon na orla.</td><td>Primeira leitura de cada série. Nenhuma série é cortada ainda.</td></tr>
+      <tr><td><strong>Janeiro</strong></td><td>Verão e temporada</td><td>Temporada e regras de condomínio, IPTU 2027, documentação do vendedor, "fotografar com grande-angular", Posto 5 e 6, Lido.</td><td>As 2 séries com melhor sinal ganham mais espaço. Primeiro teste A/B.</td></tr>
+      <tr><td><strong>Fevereiro</strong></td><td>Recém-chegados e investidores de reforma</td><td>Guia para quem vai morar em Copacabana, comprar ou alugar ao chegar ao Rio, custo de reforma em prédio antigo, Carnaval e a rotina do bairro.</td><td>Escolher o formato principal do trimestre. Avaliar mídia paga (fora do escopo atual) para os 2 posts com mais conversas.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Exemplo de desdobramento: temporada em Copacabana</h3>
+  <p class="muted small">Debriefing 12: um tema central dividido em perspectivas, cada uma com um tratamento diferente.</p>
+  <ul class="list">
+    <li><strong>Investidor que quer comprar para temporada:</strong> checklist da convenção (Antes de assinar).</li>
+    <li><strong>Morador incomodado com rotatividade:</strong> o que o condomínio pode e não pode decidir (Em perspectiva).</li>
+    <li><strong>Vendedor em prédio que proíbe temporada:</strong> como isso afeta o público comprador (Jeito errado x jeito certo).</li>
+    <li><strong>Comprador que quer morar:</strong> como descobrir se o prédio é residencial na prática (O que o anúncio não mostra).</li>
+    <li><strong>Recém-chegado que aluga por temporada antes de comprar:</strong> roteiro para conhecer o bairro primeiro (Quadra a quadra).</li>
+    <li><strong>Síndico ou conselho:</strong> o que mudou com a decisão do STJ, revisado por advogado (Em perspectiva).</li>
+  </ul>
+</section>
+
+<section id="metricas">
+  <header><p class="eyebrow">11 · Debriefing 07 · Roteiro, aula 6</p><h2>Métricas e testes</h2></header>
+  <div class="tbl"><table>
+    <thead><tr><th>Nível</th><th>Métrica</th><th>Para quê</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Principal</strong></td><td>Conversas qualificadas no direct ou WhatsApp, por objetivo</td><td>Mostra se o conteúdo gera negócio. É registrada junto com o comercial.</td></tr>
+      <tr><td>Atração</td><td>Alcance de não-seguidores; seguidores novos no Rio</td><td>Mostra se a série chega a gente nova.</td></tr>
+      <tr><td>Autoridade</td><td>Salvamentos e envios por alcance</td><td>Mostra utilidade (salvar) e moeda social (enviar).</td></tr>
+      <tr><td>Conversão</td><td>Cliques no link, mensagens iniciadas, leads repassados</td><td>Mostra o caminho do post até a conversa.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Dezembro é linha de base. A partir de janeiro, rodamos <strong>no máximo uma ou duas hipóteses por mês</strong>, mudando uma variável de cada vez:</p>
+  <ul class="list">
+    <li><strong>H1:</strong> Reels com o rosto da Lumix falando para a câmera alcançam mais não-seguidores do que Reels só com imagens do bairro, na mesma série.</li>
+    <li><strong>H2:</strong> Carrosséis <em>Antes de assinar</em> geram mais salvamentos por alcance do que <em>Em perspectiva</em>.</li>
+    <li><strong>H3:</strong> Ganchos com dado concreto (número, rua) retêm mais nos 3 primeiros segundos do que ganchos com pergunta.</li>
+  </ul>
+  <p class="muted small">Relatório até o 5º dia útil, com a decisão tomada para cada hipótese: confirmada, descartada ou ainda sem resposta.</p>
+</section>
+
+<section id="checklist">
+  <header><p class="eyebrow">12 · Valores da marca</p><h2>Antes de publicar</h2></header>
+  <ol class="check">
+    <li>Cada número tem fonte e data, e está marcado como fato, leitura ou estimativa.</li>
+    <li>A imagem é fiel ao imóvel: sem grande-angular extrema e sem filtro que mude cor ou tamanho.</li>
+    <li>Não há urgência fabricada, superlativo sem prova ou promessa de valorização.</li>
+    <li>A peça tem um público principal, e o mês está equilibrado entre comprador, vendedor e investidor.</li>
+    <li>A peça tem um único CTA.</li>
+    <li>Anúncio de imóvel tem autorização do proprietário e os dados exigidos pelo CRECI-RJ (conferir as regras de publicidade).</li>
+    <li>Pessoas, moradores e fachadas identificáveis só aparecem com autorização de imagem.</li>
+    <li>Afirmações jurídicas (STJ, leis, impostos) foram revisadas em fonte oficial ou por advogado.</li>
+    <li>A peça segue o brand book: tipografia, proporção de cores e respiro do logo.</li>
+  </ol>
+</section>
+
+<section id="fontes">
+  <header><p class="eyebrow">Fontes</p><h2>De onde vem cada informação</h2></header>
+  <p class="small"><strong>Internas:</strong> Plataforma Estratégica de Marca (ago/2026), formulário de identidade visual (18/08/2026), Proposta Comercial de Redes Sociais (18/11/2026), Debriefing temático de 13 vídeos, Roteiro simplificado (11 aulas), Autenticidade com Estratégia (7 aulas), Dimensões do temperamento, <em>Contagioso</em> e <em>Palavras Mágicas</em> (Jonah Berger), <em>Switch</em> (Chip e Dan Heath).</p>
+  <p class="small"><strong>Mercado</strong> (pesquisa de 25/11/2026; parte das fontes é blog do setor, então os números precisam ser conferidos antes de virar post):</p>
+  <ul class="sources">
+    <li><a href="https://diariodorio.com/economia/mercado-imobiliario/2026/11/13/mercado-imobiliario-do-rio-cresce-34-em-lancamentos-e-19-em-vendas-no-terceiro-trimestre.html">Diário do Rio · balanço ADEMI-RJ do 3º trimestre de 2026</a></li>
+    <li><a href="https://lancamentosrj.com/guias/morar-em-copacabana">Lançamentos RJ · Morar em Copacabana em 2026</a></li>
+    <li><a href="https://www.creditas.com/exponencial/preco-metro-quadrado-rj/">Creditas · Preço do m² no RJ por bairro</a></li>
+    <li><a href="https://www.quintoandar.com.br/regioes-atendidas/leme-rio-de-janeiro-rj-brasil-ed5otxm6pm">QuintoAndar · Como é morar no Leme</a></li>
+    <li><a href="https://www.diariodorio.com/leblon-ainda-tem-o-metro-quadrado-mais-caro-do-rio-mas-ipanema-se-aproxima-cada-vez-mais/">Diário do Rio · levantamento Secovi-Rio por bairro</a></li>
+    <li><a href="https://boletimrj.com.br/sem-regras-predios-residenciais-viram-hoteis-no-rio-e-copacabana-ja-concentra-a-maior-oferta-de-airbnb-do-planeta/">Boletim RJ · Temporada em Copacabana</a></li>
+    <li><a href="https://www.oabitat.com/en/airbnb-condominium-rules-rio-de-janeiro/">Oabitat · Decisão do STJ sobre temporada em condomínios</a></li>
+    <li><a href="https://www.walkerimobiliaria.com.br/noticia/blog-da-walker/aluguel-por-temporada-rio-de-janeiro-lei-2026">Walker Imobiliária · Aluguel por temporada no Rio em 2026</a></li>
+    <li><a href="https://diariodorio.com/economia/mercado-imobiliario/2026/10/16/predios-antigos-viram-ativos-valiosos-e-impulsionam-nova-fase-de-revitalizacao-do-centro-do-rio.html">Diário do Rio · Prédios antigos viram ativos</a></li>
+    <li><a href="https://www.bloomberglinea.com.br/negocios/saida-de-moradores-do-chopin-ao-lado-do-copacabana-palace-movimenta-mercado-de-luxo/">Bloomberg Línea · Edifício Chopin e o mercado de luxo</a></li>
+    <li><a href="https://portas.com.br/noticias/financiamento-imobiliario-deve-crescer-16-em-2026/">Portas · Projeção da Abecip para 2026</a></li>
+    <li><a href="https://www.direcional.com.br/blog/financas/sbpe/">Direcional · Guia do SBPE em 2026</a></li>
+    <li><a href="https://www.diariodorio.com/economia/mercado-imobiliario/2026/09/01/dolar-alto-e-nomades-digitais-transformam-ipanema-em-polo-de-investimento-estrangeiro.html">Diário do Rio · Estrangeiros e nômades digitais na Zona Sul</a></li>
+  </ul>
+</section>
+
+<footer class="end">
+  <p>Lumix Imóveis · Estratégia de conteúdo para Instagram · Ciclo 1 (dezembro de 2026 a fevereiro de 2027)</p>
+  <p>Documento de trabalho. Valores, tagline e números de mercado ainda passam por validação antes de uso público.</p>
+</footer>
+</main>
+</div>

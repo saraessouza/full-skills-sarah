@@ -1,0 +1,17 @@
+{
+  "name": "production-audit",
+  "description": "日本語翻訳：このファイルは production-audit 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/production-audit/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "2651d94e8f1716ff17e45b68ae4147da90535446a227f017ddab57ce8854ed70",
+  "tags": []
+}

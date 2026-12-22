@@ -1,0 +1,18 @@
+{
+  "name": "seo-specialist",
+  "description": "SEO covering technical SEO, content optimization, link building, keyword research, and search analytics. Use when auditing technical SEO, researching keywords, optimizing on-page elements, or analyzing organic search performance.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\seo-specialist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\seo-specialist\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "3ef11a3bf327265ca09d3743c219d4db51af917178f7df42eceeffce082d5d7e",
+  "tags": []
+}

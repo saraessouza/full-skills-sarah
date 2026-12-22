@@ -1,0 +1,18 @@
+{
+  "name": "brainstorm-okrs",
+  "description": "OKR brainstorming and validation using the Radical Focus framework — outcome objectives, measurable key results, counter-metrics. Use for setting or validating quarterly OKRs, aligning team goals, or teaching outcomes vs outputs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brainstorm-okrs\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brainstorm-okrs\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c65dfc41ffe4895f723eb3b5abd3bdf3568408e99e2239d2a7e15db14f124839",
+  "tags": []
+}

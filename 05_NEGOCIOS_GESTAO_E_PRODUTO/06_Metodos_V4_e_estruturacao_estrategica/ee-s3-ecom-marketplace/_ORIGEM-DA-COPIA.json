@@ -1,0 +1,22 @@
+{
+  "name": "ee-s3-ecom-marketplace",
+  "description": "Avalia canais de distribuição e marketplaces (Mercado Livre, Amazon BR, Shopee, Magalu, Westwing/Etsy/Elo7, Google Shopping, Meta Shops, TikTok Shop) sem ferir o posicionamento da marca: decide go/no-go/testar por canal com fit_score, comissão, risco à marca e esforço operacional, define guardrails de posicionamento e um rollout faseado. Use quando o operador disser /ee-s3-ecom-marketplace ou 'avaliar marketplaces' ou 'entrar no Mercado Livre/Amazon/Shopee' ou 'estratégia de canais de venda' ou o nome do entregável.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s3-ecom-marketplace\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s3-ecom-marketplace\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s3-ecom-marketplace\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7008fd4ec42737e6390e8b7c9b0d094b61ae46fb6bc7b8faab80922ec9c0df65",
+  "tags": [
+    "Social media"
+  ]
+}

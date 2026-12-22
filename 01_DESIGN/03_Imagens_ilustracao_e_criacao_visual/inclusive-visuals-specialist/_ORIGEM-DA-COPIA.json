@@ -1,0 +1,18 @@
+{
+  "name": "Inclusive Visuals Specialist",
+  "description": "Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical images and video.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\design\\design-inclusive-visuals-specialist.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "4987e64f336b2ec6b3ef0358da0d91d6308991ba30eb6d7355b8925c8a35fd1b",
+  "tags": [
+    "Design"
+  ]
+}

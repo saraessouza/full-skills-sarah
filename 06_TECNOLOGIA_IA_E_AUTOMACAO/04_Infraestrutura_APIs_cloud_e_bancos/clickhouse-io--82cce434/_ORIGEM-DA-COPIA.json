@@ -1,0 +1,17 @@
+{
+  "name": "clickhouse-io",
+  "description": "고성능 분석 워크로드를 위한 ClickHouse 데이터베이스 패턴, 쿼리 최적화, 분석 및 데이터 엔지니어링 모범 사례.",
+  "kind": "Skill",
+  "language": "Coreano",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ko-KR/skills/clickhouse-io/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Coreano"
+  ],
+  "fingerprint": "82cce4342111d8dd12a7ffe605ae9e25948ef5106a2701cef04abd7fd6bd3659",
+  "tags": []
+}

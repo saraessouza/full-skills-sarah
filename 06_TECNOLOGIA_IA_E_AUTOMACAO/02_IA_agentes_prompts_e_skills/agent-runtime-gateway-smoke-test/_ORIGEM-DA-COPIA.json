@@ -1,0 +1,16 @@
+{
+  "name": "agent-runtime-gateway-smoke-test",
+  "description": "Verify a local agent API, temporary gateway tunnel, and remote sandbox callback with a tool-free task, then restore the original app connection.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/agent-runtime-gateway-smoke-test/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "c88a21684e8681572bdcf47dd87fc4d59083445fd349cd321743679806e2d215",
+  "tags": []
+}

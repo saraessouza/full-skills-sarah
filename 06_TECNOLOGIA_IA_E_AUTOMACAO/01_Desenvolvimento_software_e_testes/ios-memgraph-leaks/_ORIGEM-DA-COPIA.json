@@ -1,0 +1,16 @@
+{
+  "name": "ios-memgraph-leaks",
+  "description": "Capture and inspect iOS leaks and memgraphs. Use when debugging leaked objects, retain cycles, memory growth, or before/after leak evidence.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-ios-apps\\skills\\ios-memgraph-leaks\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "041c4e3a2db69ed36e538baf0b9a5fdcb9c0cf5b3858a6be141a7837ea1352ef",
+  "tags": []
+}

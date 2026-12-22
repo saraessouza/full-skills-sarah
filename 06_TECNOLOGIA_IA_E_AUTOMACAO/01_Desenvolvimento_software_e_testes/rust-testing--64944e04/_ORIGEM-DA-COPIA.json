@@ -1,0 +1,17 @@
+{
+  "name": "rust-testing",
+  "description": "Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage. Follows TDD methodology.",
+  "kind": "Skill",
+  "language": "tr",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/tr/skills/rust-testing/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: tr"
+  ],
+  "fingerprint": "64944e044c4c305af0b54190f89531bdc634270bcab34657b38f28008f388b51",
+  "tags": []
+}

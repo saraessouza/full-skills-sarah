@@ -1,0 +1,18 @@
+{
+  "name": "viralidade-valiosa",
+  "description": "Revisa se atenção e compartilhamento carregam a mensagem estratégica, em vez de produzir entretenimento desconectado.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/09-viralidade-valiosa/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "d5d9acd24cc7f60d30391eb8e2d82ece448fb61f0604f5e16a7ee18e931463dd",
+  "tags": [
+    "Social media"
+  ]
+}

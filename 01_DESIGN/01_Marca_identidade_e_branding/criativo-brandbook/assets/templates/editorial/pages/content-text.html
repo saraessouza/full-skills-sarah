@@ -1,0 +1,52 @@
+<!-- PAGE TYPE: Página de texto (tipo 4 do catálogo)
+     Usado para: manifesto, valores, sobre, tom de voz.
+     Modos: "prose" (parágrafo único) ou "list" (valores nomeados).
+     O composer decide qual bloco popular com base em body_layout. -->
+<div class="page" data-page-type="content-text" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="text-body">
+      <div class="side-panel">
+        <div>
+          <div class="side-kicker">{{SUBSECTION_NUMBER}} — {{SUBSECTION_TITLE}}</div>
+          <h2 class="side-title">{{CONTENT_TITLE}}</h2>
+          <p class="side-description">{{CONTENT_DESCRIPTION}}</p>
+        </div>
+      </div>
+
+      <div class="text-right">
+        {{CONTENT_BODY}}
+        <!-- Modo prose:
+          <div class="text-prose">
+            <p>Parágrafo 1.</p>
+            <p>Parágrafo 2.</p>
+          </div>
+
+          Modo list:
+          <div class="text-list">
+            <div class="text-list-item">
+              <span class="num">01</span>
+              <div>
+                <div class="name">Nome do valor</div>
+                <div class="desc">Descrição curta do valor.</div>
+              </div>
+            </div>
+          </div>
+        -->
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

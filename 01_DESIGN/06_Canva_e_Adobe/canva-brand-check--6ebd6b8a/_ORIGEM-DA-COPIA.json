@@ -1,0 +1,18 @@
+{
+  "name": "canva-brand-check",
+  "description": "Check a Canva design against a brand kit and report where it diverges — off-palette colors, non-brand fonts, logo misuse, and off-tone copy. Read-only; makes no changes. Use when the user asks \"is this on brand\", \"check this against our brand kit\", \"do a brand review\", \"does this match our brand guidelines\", or \"brand-check my design\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "06_Canva_e_Adobe",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\canva\\17.0.4\\skills\\canva-brand-check\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "6ebd6b8a92267be3ca960d8990f4d4c4101765edcab8f48ceb4640b9b56745ec",
+  "tags": [
+    "Design"
+  ]
+}

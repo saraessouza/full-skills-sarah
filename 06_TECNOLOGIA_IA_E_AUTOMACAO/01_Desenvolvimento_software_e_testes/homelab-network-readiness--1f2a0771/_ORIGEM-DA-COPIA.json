@@ -1,0 +1,17 @@
+{
+  "name": "homelab-network-readiness",
+  "description": "ホームラボネットワーク準備、セキュリティ評価、パフォーマンステスト、および展開準備。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/homelab-network-readiness/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "1f2a07715fa9b307de0d7428f7de97b4b89b7aeb576002ff23110362b6773d5f",
+  "tags": []
+}

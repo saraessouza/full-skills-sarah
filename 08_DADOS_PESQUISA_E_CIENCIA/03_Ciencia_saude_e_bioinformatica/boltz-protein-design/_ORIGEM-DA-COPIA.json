@@ -1,0 +1,16 @@
+{
+  "name": "boltz-protein-design",
+  "description": "Design new protein binders with Boltz. Use when generating protein, peptide, antibody, nanobody, or custom binder candidates for a target. Not for screening existing proteins or small molecules.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\boltz-api-cli\\skills\\boltz-protein-design\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "07b7cc6381e6b0bb4ebadf30d9af6a1c19289cb802da7cd466961077930f54b5",
+  "tags": []
+}

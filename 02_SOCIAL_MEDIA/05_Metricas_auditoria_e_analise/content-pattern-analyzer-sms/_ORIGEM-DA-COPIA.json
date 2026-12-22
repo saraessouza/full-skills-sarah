@@ -1,0 +1,35 @@
+{
+  "name": "content-pattern-analyzer-sms",
+  "description": "When the user wants to find patterns in what content works and what doesn't. Also use when the user mentions 'what's working,' 'content patterns,' 'best topics,' 'best format,' 'best time to post,' 'analyze my content,' 'do more of,' 'do less of,' or 'what should I change.' For raw metrics, see performance-analyzer-sms. For audience-specific analysis, see audience-growth-tracker-sms. For actionable recommendations, see optimization-advisor-sms.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "05_Metricas_auditoria_e_analise",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\content-pattern-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-pattern-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::content-pattern-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\content-pattern-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\content-pattern-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-pattern-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::content-pattern-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\content-pattern-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-pattern-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::content-pattern-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-07-31\\plugin-creator-c-users-dell-codex-4\\work\\skill-install-stage\\social-media-skills-main\\skills\\content-pattern-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\content-pattern-analyzer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-pattern-analyzer-sms/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::content-pattern-analyzer-sms/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "078c63c41f6ae7a99074af5c8af4554f5e7d0bcc10f30cd0d84d4030a065ea12",
+  "tags": [
+    "Social media"
+  ]
+}

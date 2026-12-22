@@ -1,0 +1,17 @@
+{
+  "name": "docker-patterns",
+  "description": "Yerel geliştirme, konteyner güvenliği, ağ, volume stratejileri ve multi-servis orkestrasyon için Docker ve Docker Compose kalıpları.",
+  "kind": "Skill",
+  "language": "tr",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/tr/skills/docker-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: tr"
+  ],
+  "fingerprint": "d026c091b25cadb439eb7ce34a1d1fe1525e7e99c0967dacc0e8b587c2c9ab83",
+  "tags": []
+}

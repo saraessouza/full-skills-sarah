@@ -1,0 +1,16 @@
+{
+  "name": "catalyst-calendar",
+  "description": "Use when building public-equity-investing catalyst calendars. Do not use for full event underwriting; use event-driven-analyzer.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\public-equity-investing\\skills\\catalyst-calendar\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "e19059baa8a4986a4a2b98a1c72ce99f76f3561cc3065a26998c1e03a592bbd5",
+  "tags": []
+}

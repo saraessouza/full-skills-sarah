@@ -1,0 +1,20 @@
+{
+  "name": "bb-09-mensagem-central",
+  "description": "BB 09 · Mensagem Central e Promessa — constrói a core message da marca em blocos de mensagem (primários: público, dores, benefício-chave, alternativa, diferencial; secundários: propósito, visão, valores, missão), a promessa de marca e as mensagens-chave de cada bloco, pelo método Business Branding (simplicidade, emoção, estados antes/depois, 5 chaves de neuromarketing, escrever feio primeiro). Use quando pedirem mensagem central, core message, mensagens-chave, pilares de mensagem, messaging house, plataforma de mensagem, promessa de marca, big idea, 'o que a marca precisa comunicar', ou quando a comunicação estiver confusa, cheia de jargão ou parecida com a dos concorrentes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-09-mensagem-central\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-09-mensagem-central\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "702e04fbe0907a301ff95a6390150667ed11a23b441cca6134bba6103bb94420",
+  "tags": [
+    "Design"
+  ]
+}

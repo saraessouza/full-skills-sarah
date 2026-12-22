@@ -1,0 +1,30 @@
+{
+  "name": "creator-profile-teardown",
+  "description": "Use when the user wants to analyze a creator, influencer, founder, or brand social account and understand positioning, content pillars, outlier posts, hooks, format choices, audience reaction, and what can be copied or tested.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "04_Crescimento_comunidade_e_influencia",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\creator-profile-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::creator-profile-teardown/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\creator-profile-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\creator-profile-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::creator-profile-teardown/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\creator-profile-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::creator-profile-teardown/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\creator-profile-teardown\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::creator-profile-teardown/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "57808923e2b4d4bff7cfe85530047ded6528ffae31307e56041d095e525a0e82",
+  "tags": [
+    "Social media"
+  ]
+}

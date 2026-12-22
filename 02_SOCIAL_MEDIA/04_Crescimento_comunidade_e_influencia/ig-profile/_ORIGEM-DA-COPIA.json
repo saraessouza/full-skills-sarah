@@ -1,0 +1,22 @@
+{
+  "name": "ig-profile",
+  "description": "Score an Instagram profile out of 100 against a 12-part rubric and rewrite the parts that lose points - name field, bio, link, highlights, pinned three, grid. Use when the user says \"optimize my profile\", \"fix my bio\", \"score my Instagram\", \"why don't people follow me\", or pastes their profile and asks how it reads.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "04_Crescimento_comunidade_e_influencia",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ig-profile\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-agent.zip::instagram-agent/skills/ig-profile/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-agent\\skills\\ig-profile\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local",
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "601b0a36a753c3f008bafbd8bf8b747f89f23d934af2beb3e4312e238ac209f4",
+  "tags": [
+    "Social media"
+  ]
+}

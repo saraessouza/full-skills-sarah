@@ -1,0 +1,18 @@
+{
+  "name": "observabilidade",
+  "description": "Transforma experiências e comportamentos em evidências públicas observáveis e compartilháveis.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/05-observabilidade/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "6a56d95bedbd1514e11e3f5dd21edecd1506592a1386cd465c1530e6366acd71",
+  "tags": [
+    "Social media"
+  ]
+}

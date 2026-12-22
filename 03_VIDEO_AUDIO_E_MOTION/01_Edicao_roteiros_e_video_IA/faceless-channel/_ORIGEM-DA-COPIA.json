@@ -1,0 +1,18 @@
+{
+  "name": "faceless-channel",
+  "description": "Use only when the user asks to produce a finished multi-scene narrator-led\nvideo and explicitly requests a faceless channel, YouTube automation, narrated\nexplainer/story/education, documentary, storybook or myth retelling, or kids\nsong video. Topic alone is never enough: a generic video of/about something,\nincluding a historical topic, uses ordinary video generation. Do not use for\nplanning or ideas, single clips, silent animation, image-to-video, footage\nedits, ads, product demos, or UGC. This workflow requires a consistent\nnon-photoreal style, reusable assets, narrator voiceover, and burned subtitles.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\higgsfield\\skills\\faceless-channel\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "19bbc9cd3923db54c69b55c9138c6375c1d7cbbe1fad5dc0cc4b4523041824aa",
+  "tags": [
+    "Social media"
+  ]
+}

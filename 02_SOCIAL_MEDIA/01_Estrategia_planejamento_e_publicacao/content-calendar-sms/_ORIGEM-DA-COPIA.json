@@ -1,0 +1,35 @@
+{
+  "name": "content-calendar-sms",
+  "description": "When the user wants to plan a posting schedule, create a content calendar, or organize when and what to post. Also use when the user mentions 'content calendar,' 'posting schedule,' 'when should I post,' 'weekly plan,' 'monthly plan,' 'batch content,' 'scheduling,' 'how often should I post,' or 'content cadence.' For deciding what topics to cover, see content-strategy-sms. For writing the actual posts, see post-writer-sms.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\content-calendar-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-calendar-sms/SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::content-calendar-sms/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\content-calendar-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\content-calendar-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-calendar-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::content-calendar-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\content-calendar-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-calendar-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::content-calendar-sms/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-07-31\\plugin-creator-c-users-dell-codex-4\\work\\skill-install-stage\\social-media-skills-main\\skills\\content-calendar-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\content-calendar-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-calendar-sms/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::content-calendar-sms/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "15b281bb6ca6af03fcce603f3c62af445f54d993079151331e5e468a0f7a1c66",
+  "tags": [
+    "Social media"
+  ]
+}

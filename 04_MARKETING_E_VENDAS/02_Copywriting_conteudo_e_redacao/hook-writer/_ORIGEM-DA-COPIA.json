@@ -1,0 +1,18 @@
+{
+  "name": "hook-writer",
+  "description": "Use to write the hook — the opening that earns attention — for any social content: a caption's first line, a video's first three seconds, a carousel cover slide, a thread opener, a YouTube title, or an email subject. Run when the user says \"write a hook,\" \"hook for this,\" \"opening line,\" \"first three seconds,\" \"cover slide,\" \"make this scroll-stopping,\" or when good content keeps getting ignored. Reads brand-profile and voice first so hooks sound like the brand, not viral-bait templates. Hooks must be TRUE to the content that follows — this skill extracts the hook from the post's strongest element and never overpromises. For full captions use caption-writer; for full video scripts use the video skills. This writes the opening itself.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\hook-writer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "1a1c5dafd0eeda2846de50863aad2d90c2b245d6dc3899b9b369d1347307a5a0",
+  "tags": [
+    "Social media"
+  ]
+}

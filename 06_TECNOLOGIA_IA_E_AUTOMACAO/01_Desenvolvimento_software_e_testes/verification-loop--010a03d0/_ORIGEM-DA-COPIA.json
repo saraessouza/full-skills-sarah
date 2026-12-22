@@ -1,0 +1,17 @@
+{
+  "name": "verification-loop",
+  "description": "Claude Code 세션을 위한 포괄적인 검증 시스템.",
+  "kind": "Skill",
+  "language": "Coreano",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ko-KR/skills/verification-loop/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Coreano"
+  ],
+  "fingerprint": "010a03d00461005314576ee93a84ac83f77ff4eecd7d96afb57d89a0c55b53ef",
+  "tags": []
+}

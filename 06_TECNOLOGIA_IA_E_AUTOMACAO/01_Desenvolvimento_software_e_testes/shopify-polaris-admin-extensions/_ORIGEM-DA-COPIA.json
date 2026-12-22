@@ -1,0 +1,16 @@
+{
+  "name": "shopify-polaris-admin-extensions",
+  "description": "Add custom actions and blocks from your app at contextually relevant spots throughout the Shopify Admin. Admin UI Extensions also supports scaffolding new adminextensions using Shopify CLI commands.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\shopify\\skills\\shopify-polaris-admin-extensions\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "cdf33f6aafb4be690d0e8c172479db4537a07c46c7fe313b381fc7aa9d7f90df",
+  "tags": []
+}

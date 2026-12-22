@@ -1,0 +1,20 @@
+{
+  "name": "design-auditor",
+  "description": "Audit UI/UX designs for quality, AI-generated slop, and accessibility. Use when reviewing designs, detecting slop patterns, validating WCAG compliance, checking design-token adherence, or reviewing responsive design across breakpoints.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design-auditor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\design-auditor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0ac386f3149cde14f73618ca92fbf6625ca549f912a96c76219c3a0504a0bc42",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "operate-champ-growth-culture",
+  "description": "Traduzir os princípios CHAMP e GROWTH em comportamentos, decisões, feedback, rituais e mecanismos operacionais observáveis. Usar para onboarding cultural, definição de expectativas, avaliação de comportamentos, resolução de desalinhamento ou desenho de práticas de liderança e execução em equipes V4.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\operate-champ-growth-culture\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\operate-champ-growth-culture\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\operate-champ-growth-culture\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\operate-champ-growth-culture\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\operate-champ-growth-culture.zip::operate-champ-growth-culture/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\operate-champ-growth-culture\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5dcdb036360944dc0cfcfb0df7e84509f937605b16e60cdc41bbc60c4a2b4320",
+  "tags": []
+}

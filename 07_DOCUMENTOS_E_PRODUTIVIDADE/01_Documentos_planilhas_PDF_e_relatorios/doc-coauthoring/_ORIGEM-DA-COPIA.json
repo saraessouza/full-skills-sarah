@@ -1,0 +1,16 @@
+{
+  "name": "doc-coauthoring",
+  "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\doc-coauthoring\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0bfdc1d60b2c915b2668d42b663f0010d7d6d9a7ca648724b8cd7c220cb4b439",
+  "tags": []
+}

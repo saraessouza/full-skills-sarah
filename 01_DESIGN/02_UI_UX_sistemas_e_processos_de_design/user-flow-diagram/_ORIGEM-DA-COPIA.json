@@ -1,0 +1,33 @@
+{
+  "name": "user-flow-diagram",
+  "description": "Create user flow diagrams showing paths, decisions, and branch logic.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::user-flow-diagram/SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\user-flow-diagram\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\user-flow-diagram\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\prototyping-testing\\skills\\user-flow-diagram\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::user-flow-diagram/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\user-flow-diagram\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\prototyping-testing\\skills\\user-flow-diagram\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::user-flow-diagram/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\user-flow-diagram\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\prototyping-testing\\skills\\user-flow-diagram\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::user-flow-diagram/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\user-flow-diagram\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "05a0558cbec6ae17a99444bac7f85cb5b12c301478178f9fc4abbaf8899df96c",
+  "tags": [
+    "Design"
+  ]
+}

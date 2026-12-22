@@ -1,0 +1,25 @@
+{
+  "name": "run-dr-ote-cycle",
+  "description": "Converter um diagnóstico de receita em um ciclo operacional DR-OTE de aproximadamente 90 dias, com foco em uma restrição, cadência de execução e governança de resultados. Usar após um DR-X ou diagnóstico equivalente para otimizar, alinhar, expandir capacidade e reiniciar o ciclo de melhoria.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\run-dr-ote-cycle\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\run-dr-ote-cycle\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\run-dr-ote-cycle\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\run-dr-ote-cycle\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\run-dr-ote-cycle.zip::run-dr-ote-cycle/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\run-dr-ote-cycle\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "54258366ac3fbd718c1ea98bf5c4ffd27123e8e4c1300190568cb36f1b628465",
+  "tags": []
+}

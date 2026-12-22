@@ -1,0 +1,18 @@
+{
+  "name": "design-system-lead",
+  "description": "Design systems leadership across component libraries, design tokens, and design-dev collaboration. Use when architecting a token system, building a component library, defining governance, or generating cross-platform tokens.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design-system-lead\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "c4f26e3ff56452c7a3b2ed724f0825b449d5ff27ecdf68b2894b87767ecc7dde",
+  "tags": [
+    "Design"
+  ]
+}

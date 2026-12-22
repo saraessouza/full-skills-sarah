@@ -1,0 +1,16 @@
+{
+  "name": "debug-failing-test",
+  "description": "Debug a failing test using an iterative logging approach, then clean up and document the learning.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.antigravity\\extensions\\ms-python.vscode-python-envs-1.20.1-universal\\.github\\skills\\debug-failing-test\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "9389aaadbebebf17abcc5cb6cbfe3df9320241778d62bcd57330756f70dad98c",
+  "tags": []
+}

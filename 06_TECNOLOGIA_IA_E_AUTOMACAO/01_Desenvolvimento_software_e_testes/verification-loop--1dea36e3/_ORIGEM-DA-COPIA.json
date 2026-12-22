@@ -1,0 +1,17 @@
+{
+  "name": "verification-loop",
+  "description": "Claude Code oturumları için kapsamlı doğrulama sistemi.",
+  "kind": "Skill",
+  "language": "tr",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/tr/skills/verification-loop/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: tr"
+  ],
+  "fingerprint": "1dea36e3fd6f08bc767af1a15443c2e49ba4404af7c23ba055285af407f6d0db",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "agile-product-owner",
+  "description": "Agile product ownership for backlog management and sprint execution. Use for writing user stories and acceptance criteria, planning sprints, estimating story points, breaking down epics, or prioritizing a backlog.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\agile-product-owner\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\agile-product-owner\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4c3563d87a20bdf21cd2a24c55d4c4da24903b862c234f56248135206854de72",
+  "tags": []
+}

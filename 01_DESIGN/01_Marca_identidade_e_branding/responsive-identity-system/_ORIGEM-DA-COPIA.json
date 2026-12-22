@@ -1,0 +1,22 @@
+{
+  "name": "responsive-identity-system",
+  "description": "Sistemas responsivos de identidade e logo. Use para definir lockups, símbolos, monogramas, app icons, avatares, favicons, tamanhos mínimos, áreas de proteção e regras de adaptação entre contextos.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\responsive-identity-system\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\responsive-identity-system\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-40b1368ba6534d68ac904e2e5cac38dc\\responsive-identity-system\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ccc39587e35d3d0027bc53e6c16774a712f7c6474c2ba96e7c223bf79a7e996e",
+  "tags": [
+    "Design"
+  ]
+}

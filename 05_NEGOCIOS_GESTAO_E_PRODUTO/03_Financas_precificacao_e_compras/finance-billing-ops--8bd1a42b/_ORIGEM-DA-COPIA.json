@@ -1,0 +1,17 @@
+{
+  "name": "finance-billing-ops",
+  "description": "面向ECC的以证据为先的收入、定价、退款、团队计费和计费模型真相工作流。当用户需要销售快照、定价比较、重复收费诊断或基于代码的计费现实而非通用支付建议时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/finance-billing-ops/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "8bd1a42b21079ed588cae143ae38e3b8955dc51f1f2cd1a71a3a57c39c9ae1f5",
+  "tags": []
+}

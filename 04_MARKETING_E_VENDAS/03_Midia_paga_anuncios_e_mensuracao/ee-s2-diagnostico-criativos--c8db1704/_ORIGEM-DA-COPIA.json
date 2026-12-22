@@ -1,0 +1,16 @@
+{
+  "name": "ee-s2-diagnostico-criativos",
+  "description": "Diagnostico de criativos com analise multimodal: matriz de avaliacao, padroes, analise de concorrentes e briefing de producao. Use quando o operador disser /ee-s2-diagnostico-criativos ou 'analisar criativos' ou 'avaliar anuncios' ou 'como estao os criativos'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s2-diagnostico-criativos\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "c8db1704ea798c729358f2ccedc6920c667c0efcbb542501711ac1b408474153",
+  "tags": []
+}

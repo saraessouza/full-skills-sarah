@@ -1,0 +1,22 @@
+{
+  "name": "ee-s2-diagnostico-cro",
+  "description": "Diagnostico de CRO (Conversion Rate Optimization): analise tecnica, auditoria de copy, hipoteses de teste e wireframe de melhorias para a landing page. Use quando o operador disser /ee-s2-diagnostico-cro ou 'analisar conversao' ou 'diagnostico da landing page' ou 'por que a LP nao converte' ou 'analise de CRO'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s2-diagnostico-cro\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s2-diagnostico-cro\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s2-diagnostico-cro\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "edf0c0042818a2ebad3a4af4baedf19406622bb98588054997d93473e8d81a75",
+  "tags": [
+    "Design"
+  ]
+}

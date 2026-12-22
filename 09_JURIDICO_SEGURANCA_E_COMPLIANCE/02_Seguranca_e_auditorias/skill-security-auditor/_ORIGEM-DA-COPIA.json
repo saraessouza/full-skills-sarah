@@ -1,0 +1,18 @@
+{
+  "name": "skill-security-auditor",
+  "description": "Security audit and vulnerability scanning for AI agent skills before install. Detects prompt injection, dangerous code, exfiltration, credential harvesting, and supply chain risks. Use when evaluating untrusted skills or gating installs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\skill-security-auditor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\skill-security-auditor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f371b4cabc47649bcbd92628cc7115daf2512e5f7f96783a342e61de5b98a18c",
+  "tags": []
+}

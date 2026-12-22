@@ -1,0 +1,4 @@
+interface:
+  display_name: "Otimizar Restrições e Throughput"
+  short_description: "Melhore o sistema pela Teoria das Restrições"
+  default_prompt: "Use $optimize-constraints-and-throughput para localizar a restrição e aumentar o throughput."

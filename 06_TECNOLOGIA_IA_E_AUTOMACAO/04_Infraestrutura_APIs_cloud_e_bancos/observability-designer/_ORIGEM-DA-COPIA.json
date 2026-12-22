@@ -1,0 +1,18 @@
+{
+  "name": "observability-designer",
+  "description": "Design observability strategies: SLI/SLO frameworks, alerting, and dashboards. Use when instrumenting a production service, tuning alert rules, designing Grafana dashboards, defining SLOs and error budgets, or reducing alert fatigue.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\observability-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\observability-designer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e7b931406162db883c5c3c0cca341e64def328863b23ddf597d8921db1b9e3eb",
+  "tags": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "liquid-glass-design",
+  "description": "日本語翻訳：このファイルは liquid-glass-design 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/liquid-glass-design/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "537171b703a93d30098722b38ec517d34beba56d4d666eec26560a1a5c82a991",
+  "tags": [
+    "Design"
+  ]
+}

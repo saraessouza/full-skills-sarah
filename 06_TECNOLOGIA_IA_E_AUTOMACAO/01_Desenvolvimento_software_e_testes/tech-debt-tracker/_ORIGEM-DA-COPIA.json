@@ -1,0 +1,18 @@
+{
+  "name": "tech-debt-tracker",
+  "description": "Scan codebases for technical debt with AST parsing, prioritize by impact, and generate trend dashboards. Use when tracking tech debt, prioritizing refactoring, calculating cost-of- delay, planning sprint debt, or reporting debt to execs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\tech-debt-tracker\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\tech-debt-tracker\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1e9edb9936fd8b4d11c69175a00633e6eb3baebe20225a101b0d2995413d943c",
+  "tags": []
+}

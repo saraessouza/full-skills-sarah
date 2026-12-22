@@ -1,0 +1,18 @@
+{
+  "name": "operations-manager",
+  "description": "Operations management across process optimization, efficiency, and continuous improvement. Use when designing workflows, building capacity plans, evaluating vendors, running Lean Six Sigma DMAIC projects, or optimizing cost-per-unit.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\operations-manager\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\operations-manager\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0b5edbb5c33278a319c2674202678b6c3ec3176784ac00004727d4736879b925",
+  "tags": []
+}

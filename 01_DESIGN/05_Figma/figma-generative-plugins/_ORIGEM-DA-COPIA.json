@@ -1,0 +1,18 @@
+{
+  "name": "figma-generative-plugins",
+  "description": "**MANDATORY prerequisite** — load this skill before calling `create_generative_plugin` or `update_generative_plugin`. Use when the user asks to create, author, change, fix, or extend a reusable generative Figma plugin.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\figma\\25.0.0\\skills\\figma-generative-plugins\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "5864b35a2ffe2b420467a45a6e16e1b1a121a191cbcb5090753a74ba5df35069",
+  "tags": [
+    "Design"
+  ]
+}

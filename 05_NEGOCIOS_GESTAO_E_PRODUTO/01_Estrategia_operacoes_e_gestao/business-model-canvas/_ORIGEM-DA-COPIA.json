@@ -1,0 +1,18 @@
+{
+  "name": "business-model-canvas",
+  "description": "Build, evaluate, and stress-test a Business Model Canvas (Osterwalder) across all 9 blocks. Use when designing or refreshing a business model, auditing a canvas for gaps, exploring monetization, or aligning on the model's assumptions.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\business-model-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\business-model-canvas\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5a79dd388366407f2c561f28627cf9800e7edabf5003d205c984813ed946e313",
+  "tags": []
+}

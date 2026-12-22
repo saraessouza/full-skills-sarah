@@ -1,0 +1,18 @@
+{
+  "name": "lead-intelligence",
+  "description": "AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring, mutual ranking, warm path discovery, source-derived voice modeling, and channel-specific outreach across email, LinkedIn, and X. Use when the user wants to find, qualify, and reach high-value contacts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/skills/lead-intelligence/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "f1a9d83be3d75c8ba267e907ec1168d31f9de48eda96351a2abd7d988ac98cd2",
+  "tags": [
+    "Social media"
+  ]
+}

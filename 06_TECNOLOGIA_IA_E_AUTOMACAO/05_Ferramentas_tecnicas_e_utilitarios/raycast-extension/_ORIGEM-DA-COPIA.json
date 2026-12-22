@@ -1,0 +1,21 @@
+{
+  "name": "raycast-extension",
+  "description": "Build Raycast extensions with React and TypeScript. Use when the user asks to create a Raycast extension, command, or tool.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\raycast-extension\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\raycast-extension\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\raycast-extension\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\raycast-extension\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b537c0f19677d39666229537eeb99c0b6c482537636044737f7c476d7f52120a",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "audiolivro",
+  "description": "Converte um livro PDF ou EPUB (em qualquer língua; traduz para pt-BR) em audiolivro .m4b narrado com voz neural grátis, capítulos e capa, salvo na pasta_saida do config.json (padrão ~/Audiolivros). Use quando o usuário pedir para transformar um livro/PDF/EPUB em audiolivro, perguntar como está a geração, ou digitar /audiolivro <caminho>.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Audiolivro-20261126T134406Z-1-001.zip::Audiolivro/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "a6b2e30a8dee34d2282442307b7a66e9590fabcfb53d8c17208c6afeb5329c57",
+  "tags": []
+}

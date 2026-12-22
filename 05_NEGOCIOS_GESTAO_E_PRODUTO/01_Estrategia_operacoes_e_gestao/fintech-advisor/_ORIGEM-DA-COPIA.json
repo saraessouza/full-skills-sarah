@@ -1,0 +1,18 @@
+{
+  "name": "fintech-advisor",
+  "description": "Strategic advisory for fintech founders on US/EU regulatory triggers, license-vs-partner, KYC/AML, and embedded finance. Use when scoping a fintech idea or regulatory exposure, or mentioning fintech, money transmitter, neobank, KYC, or PSD2.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\fintech-advisor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\fintech-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a6eaec4b72196b864457dd82e8791d506d74a03d2e42ce1cd42058e2e46bd20e",
+  "tags": []
+}

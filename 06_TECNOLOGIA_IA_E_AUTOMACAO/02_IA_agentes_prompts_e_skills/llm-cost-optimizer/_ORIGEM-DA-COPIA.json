@@ -1,0 +1,18 @@
+{
+  "name": "llm-cost-optimizer",
+  "description": "This skill should be used when the user asks to \"estimate LLM costs\", \"count tokens in prompts\", \"optimize prompt token usage\", \"compare model pricing\", or \"reduce LLM API costs\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\llm-cost-optimizer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\llm-cost-optimizer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8dea89ca7c783dc34a9c551410faeb46731ea30a92437cc9e2e1700d3e3af9d6",
+  "tags": []
+}

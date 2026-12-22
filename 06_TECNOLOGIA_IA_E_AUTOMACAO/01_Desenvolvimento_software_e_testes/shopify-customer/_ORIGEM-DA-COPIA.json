@@ -1,0 +1,16 @@
+{
+  "name": "shopify-customer",
+  "description": "The Customer Account API allows customers to access their own data including orders, payment methods, and addresses.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\shopify\\skills\\shopify-customer\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "8b1de5b25df685f53a0c23d4aa0c36259d01078fe63790b0cab90dad2ea64ff5",
+  "tags": []
+}

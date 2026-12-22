@@ -1,0 +1,19 @@
+{
+  "name": "frontend-design-direction",
+  "description": "フロントエンド設計の方向性、美的原則、および一貫した設計言語実装。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/frontend-design-direction/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "d286ea82473f6263e86b4c86400a21d12cbef8b4b6d1aad34004aef95de869a4",
+  "tags": [
+    "Design"
+  ]
+}

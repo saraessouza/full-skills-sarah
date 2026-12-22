@@ -1,0 +1,16 @@
+{
+  "name": "boltz-structure-and-binding",
+  "description": "Predict structures and binding for one defined complex with Boltz. Use when folding a protein, RNA, DNA, or ligand complex, docking one ligand, predicting an interface, or scoring binding. Not for screening libraries or design.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\boltz-api-cli\\skills\\boltz-structure-and-binding\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b696d8f63f181c40e4d59b95179fd06a066fc75278c8aa501fbefefe8651b239",
+  "tags": []
+}

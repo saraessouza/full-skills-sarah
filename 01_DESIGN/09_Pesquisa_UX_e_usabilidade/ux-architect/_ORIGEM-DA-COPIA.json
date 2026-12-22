@@ -1,0 +1,18 @@
+{
+  "name": "UX Architect",
+  "description": "Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\design\\design-ux-architect.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "7390e5407e7a8c1fd474091d2ecc8f115e8b24fb47283b8ed4d8f059de61c19e",
+  "tags": [
+    "Design"
+  ]
+}

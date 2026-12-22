@@ -1,0 +1,16 @@
+{
+  "name": "remotion-best-practices",
+  "description": "Router for all Remotion skills",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-best-practices\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "4b11b39b2492bf724dfc30641dd300450dcd9ffefec2f7ae0283bb5858d6a3da",
+  "tags": []
+}

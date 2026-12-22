@@ -1,0 +1,20 @@
+{
+  "name": "bb-11-naming",
+  "description": "BB 11 · Naming — cria nomes de marca, produto, serviço ou linha a partir da estratégia (posicionamento, mensagem central, história e personalidade), pelo processo do curso Business Branding: extração de palavras-chave com ênfase no diferencial, sinônimos, mapas mentais, 8 técnicas (inversão, grafia alternativa, duplo sentido, trocadilho, analogia, jargão, rima, fusão) e 6 critérios de um bom nome, mais checagens práticas para o Brasil (INPI, domínio, redes, pronúncia, conotações). Use quando pedirem nome para empresa, marca, produto, serviço, programa, método ou evento, rebatizar uma marca, avaliar nomes candidatos, ou 'brainstorm de nomes'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-11-naming\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-11-naming\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "da08ee60ee02aeea5af6ddfbda3899d0783e9c2c25a97a3b68f2100f898c36f2",
+  "tags": [
+    "Design"
+  ]
+}

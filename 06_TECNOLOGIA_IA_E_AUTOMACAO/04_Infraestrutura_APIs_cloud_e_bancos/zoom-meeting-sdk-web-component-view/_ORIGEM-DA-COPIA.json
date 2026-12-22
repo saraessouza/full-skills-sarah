@@ -1,0 +1,16 @@
+{
+  "name": "zoom-meeting-sdk-web-component-view",
+  "description": "Zoom Meeting SDK Web - Component View. Embeddable Zoom meeting components with Promise-based API\nfor flexible integration. Ideal for React/Vue/Angular apps and custom layouts. Uses ZoomMtgEmbedded\nwith async/await patterns and embeddable UI containers.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\meeting-sdk\\web\\component-view\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "7012d0706dec22ab443501debd2e46650ecb345863f4e59ef5054481dbbe72bb",
+  "tags": []
+}

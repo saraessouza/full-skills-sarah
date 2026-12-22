@@ -1,0 +1,18 @@
+{
+  "name": "Game Designer",
+  "description": "Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design across all engines and genres",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\game-development\\game-designer.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "848ff03990e86b84b75b6e7e2ad0cee039a2dc2efb895e426da075fa50214e94",
+  "tags": [
+    "Design"
+  ]
+}

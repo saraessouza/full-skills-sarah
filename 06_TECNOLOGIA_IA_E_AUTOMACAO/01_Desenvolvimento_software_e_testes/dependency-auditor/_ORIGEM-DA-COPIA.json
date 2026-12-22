@@ -1,0 +1,18 @@
+{
+  "name": "dependency-auditor",
+  "description": "Scan project dependencies for vulnerabilities, license issues, and upgrade opportunities across Python, Node.js, Go, and Rust. Use when auditing dependencies, checking licenses, planning upgrades, or assessing supply chain security.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\dependency-auditor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\dependency-auditor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "681c327903c8a5285edd2e489707dd006084d0287074dad19ce0708b782c3aab",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "verification-loop",
+  "description": "Sistema de verificación completo para sesiones de Claude Code.",
+  "kind": "Skill",
+  "language": "Espanhol",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/es/skills/verification-loop/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Espanhol"
+  ],
+  "fingerprint": "a6991da3b051a2044cacb8861086f27c1efeef910cf6c71455e558106b9b99e3",
+  "tags": []
+}

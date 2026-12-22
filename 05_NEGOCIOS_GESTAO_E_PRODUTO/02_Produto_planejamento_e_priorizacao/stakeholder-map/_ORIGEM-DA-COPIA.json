@@ -1,0 +1,18 @@
+{
+  "name": "stakeholder-map",
+  "description": "Map stakeholders by power × interest and design a communication plan that prevents surprise objections. Use when launching a major initiative, navigating an enterprise deal, planning a re-org, or pre-empting resistance to a roadmap change.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\stakeholder-map\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\stakeholder-map\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "20b8a3f4b3d559295154e75eb3da40213a82d549ceaf1b1e85d5e96259a197ef",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "content-hash-cache-pattern",
+  "description": "使用SHA-256内容哈希缓存昂贵的文件处理结果——路径无关、自动失效、服务层分离。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/content-hash-cache-pattern/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "c2d02f6339649cd3329cbf0a9845f0ca27d8453d25b2192a52c0bcb8fcfeece4",
+  "tags": []
+}

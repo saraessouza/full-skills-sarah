@@ -1,0 +1,18 @@
+{
+  "name": "quarterly-planning",
+  "description": "Run the full quarterly planning cycle -- pre-quarter homework, kickoff, weekly Wodtke rhythm, mid-quarter check-in, and close retro -- using Radical Focus, Cagan strategy, and the Reforge cycle around your OKRs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\quarterly-planning\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\quarterly-planning\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5d299c7fade21c74737d1ba74facd32cb8b9e4db373f43a36bb8e6b721f35481",
+  "tags": []
+}

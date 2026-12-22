@@ -1,0 +1,60 @@
+<!-- PAGE TYPE: Logo — redução mínima (tipo 8 do catálogo)
+     4 tamanhos decrescentes em linha. O tamanho mínimo recomendado
+     recebe a classe .highlight com moldura e label em cor de acento. -->
+<div class="page" data-page-type="logo-min-size" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="logo-min-body">
+      <div class="side-panel">
+        <div>
+          <div class="side-kicker">{{SUBSECTION_NUMBER}} — {{SUBSECTION_TITLE}}</div>
+          <h2 class="side-title">Redução mínima</h2>
+          <p class="side-description">{{MIN_SIZE_DESCRIPTION}}</p>
+        </div>
+
+        <div class="side-meta">
+          <div class="side-meta-row">
+            <span class="label">Impresso</span>
+            <span class="value">{{MIN_SIZE_PRINT}}</span>
+          </div>
+          <div class="side-meta-row">
+            <span class="label">Digital</span>
+            <span class="value">{{MIN_SIZE_DIGITAL}}</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="logo-min-canvas">
+        <div class="logo-min-item size-1">
+          {{LOGO_MAIN}}
+          <span class="label">100%</span>
+        </div>
+        <div class="logo-min-item size-2">
+          {{LOGO_MAIN}}
+          <span class="label">60%</span>
+        </div>
+        <div class="logo-min-item size-3 highlight">
+          {{LOGO_MAIN}}
+          <span class="label">Mínimo · {{MIN_SIZE_DIGITAL}}</span>
+        </div>
+        <div class="logo-min-item size-4">
+          {{LOGO_MAIN}}
+          <span class="label">Abaixo do mínimo</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

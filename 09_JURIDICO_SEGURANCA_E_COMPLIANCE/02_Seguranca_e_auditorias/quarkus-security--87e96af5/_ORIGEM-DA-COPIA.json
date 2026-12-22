@@ -1,0 +1,17 @@
+{
+  "name": "quarkus-security",
+  "description": "Quarkus Security best practices for authentication, authorization, JWT/OIDC, RBAC, input validation, CSRF, secrets management, and dependency security.",
+  "kind": "Skill",
+  "language": "tr",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/tr/skills/quarkus-security/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: tr"
+  ],
+  "fingerprint": "87e96af52f8addde8a36985ef8fe12ad6bb76f1f839e2e121f69ffa38b93b9ba",
+  "tags": []
+}

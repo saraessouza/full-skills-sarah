@@ -1,0 +1,18 @@
+{
+  "name": "database-designer",
+  "description": "Database design with schema analysis, index optimization, and migration generation for PostgreSQL, MySQL, MongoDB, and DynamoDB. Use when designing schemas, optimizing queries, planning migrations, or analyzing database performance.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\database-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\database-designer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "3fa76b4c171fb291e520244f3d93aa4f13c302be6b349bb5e684a7fef6daae2e",
+  "tags": []
+}

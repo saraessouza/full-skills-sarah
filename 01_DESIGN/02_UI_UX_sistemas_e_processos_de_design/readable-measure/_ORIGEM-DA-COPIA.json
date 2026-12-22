@@ -1,0 +1,30 @@
+{
+  "name": "readable-measure",
+  "description": "Set optimal line lengths for readability across typography scales and responsive layouts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\readable-measure\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::readable-measure/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\readable-measure\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\readable-measure\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::readable-measure/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\readable-measure\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::readable-measure/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\readable-measure\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::readable-measure/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fe2ea0bb54f804afdfa7b33d72a8b512c3825d73e1f5c7b32109bfceca88d86e",
+  "tags": [
+    "Design"
+  ]
+}

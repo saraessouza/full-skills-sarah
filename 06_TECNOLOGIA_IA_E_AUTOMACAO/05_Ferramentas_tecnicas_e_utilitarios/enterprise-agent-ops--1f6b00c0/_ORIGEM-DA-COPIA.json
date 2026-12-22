@@ -1,0 +1,17 @@
+{
+  "name": "enterprise-agent-ops",
+  "description": "通过可观测性、安全边界和生命周期管理来操作长期运行的代理工作负载。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/enterprise-agent-ops/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "1f6b00c0f87af7e5458c2d09fa45e6fc3292c08427e60ed15ff0e2f191271f5c",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "orquestrador-stepps",
+  "description": "Seleciona mecanismos de transmissão adequados a uma mensagem, pauta ou briefing. Use antes da ideação ou quando a abordagem criativa estiver indefinida.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/01-orquestrador-stepps/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "2dcae5526be467ada7fd3a3688ccfb21c445bbaa57aa77f1bc2ba7853c34a875",
+  "tags": [
+    "Social media"
+  ]
+}

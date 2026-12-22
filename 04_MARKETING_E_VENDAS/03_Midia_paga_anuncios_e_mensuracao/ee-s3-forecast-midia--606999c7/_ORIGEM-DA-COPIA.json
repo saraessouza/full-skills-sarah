@@ -1,0 +1,20 @@
+{
+  "name": "ee-s3-forecast-midia",
+  "description": "Cria o forecast e plano de mídia de 6 meses: modelagem financeira evolutiva, distribuição por plataforma/funil, campanhas detalhadas (TECR), cronograma e assumptions explícitas. Output exportado para Google Sheets. Use quando disser /ee-s3-forecast-midia ou 'planejamento de mídia' ou 'forecast' ou 'budget de anúncios'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s3-forecast-midia\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s3-forecast-midia\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s3-forecast-midia\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "606999c7140d7e984743030a1dd3c90b8483f8b19bec3a8ed20374c54e859ff5",
+  "tags": []
+}

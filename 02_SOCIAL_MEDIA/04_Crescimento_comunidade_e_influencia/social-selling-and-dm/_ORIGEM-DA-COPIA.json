@@ -1,0 +1,18 @@
+{
+  "name": "social-selling-and-dm",
+  "description": "Social selling and DM funnels — consent-first selling in the DMs, never spam. Use when someone wants to \"sell in the DMs,\" \"set up a comment-to-DM funnel,\" \"do DM outreach,\" \"turn comments/followers into leads or customers,\" or convert intent into private conversations. Works ONLY as a response to intent (comments, story replies, follows, keyword DMs) via the comment->DM->email funnel — never cold outreach. Uses the WARMS framework. Reads brand-profile + voice-builder + goals-and-kpis first. WoopSocial has NO DM/comment surface: the agent designs the funnel and drafts the trigger post, DM sequences, and manual outreach scripts; WoopSocial publishes the trigger posts; the actual comment->DM automation runs in an external official-Meta-API tool (ManyChat/LinkDM/etc.) or a human sends warm DMs; consent-first always, ban-behaviors avoided, metrics never fabricated. Distinct from link-in-bio-and-traffic, reply-and-comment-writer, and email-and-newsletter.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "04_Crescimento_comunidade_e_influencia",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\social-selling-and-dm\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "2ccda5e8e1683694904dd323714748a94832707e29e0e59916f1d846a1771a6e",
+  "tags": [
+    "Social media"
+  ]
+}

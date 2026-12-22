@@ -1,0 +1,18 @@
+{
+  "name": "workthrough",
+  "description": "Use this skill proactively and automatically after completing ANY development work. AI agent summarizes: what was done, what was changed/improved, and suggests future additions/improvements - all concisely in Korean.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\workthrough-v2\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\workthrough-v2\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8fd36b76353d864c387ea62589fd7e63273e5bc4b903266da90322e30f6bcac6",
+  "tags": []
+}

@@ -1,0 +1,21 @@
+{
+  "name": "card-news-generator-v2",
+  "description": "Create 600x600 Instagram-style card news series automatically with optional background images. User provides topic, colors, and optional images - Claude generates content and creates multiple cards with proper text wrapping.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "04_Criativos_sociais_e_carrosseis",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\card-news-generator-v2\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\card-news-generator-v2\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "410479c4a9753959a492279d434f35e93d8e0eaa6469851e822b8f6e1cc7abe8",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

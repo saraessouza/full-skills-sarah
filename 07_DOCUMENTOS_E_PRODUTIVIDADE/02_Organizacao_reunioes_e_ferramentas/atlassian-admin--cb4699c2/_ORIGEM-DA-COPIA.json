@@ -1,0 +1,18 @@
+{
+  "name": "atlassian-admin",
+  "description": "Administer the Atlassian suite (Jira/Confluence): user provisioning, groups, SSO/SAML, permissions, security policies, marketplace apps, backups, and org-wide governance. Use for admin config, access management, and system optimization.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills-backup-20261107\\atlassian-admin\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\atlassian-admin\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cb4699c2e6516b19afd126e74b075a9faababd6736f99fb7ef184443dd4ae206",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "research",
+  "description": "Conduct preliminary research on a topic and generate research outline. For academic research, benchmark research, technology selection, etc.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-codex-en\\research\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-codex-zh\\research\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "52ea04b40b0b016c92bb8cbd5a0ce38f871035a72f9b35721acf2f527d11eb28",
+  "tags": []
+}

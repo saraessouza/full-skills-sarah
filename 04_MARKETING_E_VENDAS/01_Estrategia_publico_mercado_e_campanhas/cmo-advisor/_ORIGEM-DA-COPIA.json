@@ -1,0 +1,18 @@
+{
+  "name": "cmo-advisor",
+  "description": "Marketing leadership advisor on brand strategy, demand generation, and marketing operations. Use when building a marketing strategy, planning demand-gen campaigns, designing lead scoring models, or aligning marketing with revenue.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\cmo-advisor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\cmo-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "bacffbf3f78b81f75eb575762465e70a3188f928b36fc0b4392ec1ef31aadb56",
+  "tags": []
+}

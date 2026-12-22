@@ -1,0 +1,18 @@
+{
+  "name": "Prompt Coach",
+  "description": "Analyze your Claude Code session logs to improve prompt quality, optimize tool usage, and become a better AI-native engineer.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\code-prompt-coach\\Skill.md",
+    "C:\\Users\\DELL\\.codex\\skills\\code-prompt-coach\\Skill.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fdaf4e8a22347607cd67069418f387581c4e1dc352cf0702c7375aab61159d2a",
+  "tags": []
+}

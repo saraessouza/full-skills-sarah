@@ -1,0 +1,17 @@
+{
+  "name": "product-lens",
+  "description": "使用此技能在构建前验证“为什么”，运行产品诊断，并在请求成为实施合同之前对产品方向进行压力测试。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/product-lens/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "9738460826766ca8643dca2167403dbea6de37d26185450e3c722ab344a194b6",
+  "tags": []
+}

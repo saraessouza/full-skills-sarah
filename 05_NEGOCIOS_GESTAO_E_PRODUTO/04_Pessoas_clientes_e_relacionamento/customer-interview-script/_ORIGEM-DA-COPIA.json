@@ -1,0 +1,18 @@
+{
+  "name": "customer-interview-script",
+  "description": "Run high-signal customer discovery interviews using a scripted question hierarchy, behavior-over-opinion probes, and rapport techniques drawn from Portigal, Torres, Fitzpatrick (Mom Test), and Lewis Lin.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\customer-interview-script\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\customer-interview-script\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "27a336f712e5f415b09a0a0b3b7afc847b4cf03e809b0fa61e4b6c13b2c13459",
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "brand-manifesto",
+  "description": "Write a brand manifesto — a bold, belief-driven declaration of what the brand stands for, fights against, and exists to change. Use when the user says \"brand manifesto\", \"manifesto\", \"what we believe\", \"brand declaration\", \"brand belief statement\", \"rally the team around the brand\", \"inspire the team\", \"internal brand document\", \"culture document\", \"why we exist statement\", \"brand credo\", \"brand creed\", or wants to write something that goes beyond a mission statement to express the brand's conviction and worldview.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-manifesto\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-manifesto\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c407e87868c14e0111e87f5d41e9d072be5e5c3262d39ca992063a0004baba2e",
+  "tags": [
+    "Design"
+  ]
+}

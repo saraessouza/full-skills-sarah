@@ -1,0 +1,20 @@
+{
+  "name": "landing-page-generator",
+  "description": "Generate high-converting landing pages with page structure, copy frameworks (PAS, AIDA, BAB), CTA strategy, SEO meta, and Core Web Vitals optimization. Use when creating landing pages, campaign pages, lead capture pages, or conversion pages.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\landing-page-generator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\landing-page-generator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6153cb5201368c6d42aff7ae1849ce8a7c51e512150daf1d7b0bf1b52258fe90",
+  "tags": [
+    "Design"
+  ]
+}

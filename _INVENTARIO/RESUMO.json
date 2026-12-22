@@ -1,0 +1,25 @@
+{
+  "pacotes_distintos": 3994,
+  "nomes_distintos": 3102,
+  "tipos": {
+    "Skill": 3796,
+    "Agente / perfil em Markdown": 193,
+    "Modelo / exemplo de skill": 5
+  },
+  "categorias": {
+    "01_DESIGN": 433,
+    "02_SOCIAL_MEDIA": 183,
+    "03_VIDEO_AUDIO_E_MOTION": 112,
+    "04_MARKETING_E_VENDAS": 252,
+    "05_NEGOCIOS_GESTAO_E_PRODUTO": 307,
+    "06_TECNOLOGIA_IA_E_AUTOMACAO": 2084,
+    "07_DOCUMENTOS_E_PRODUTIVIDADE": 196,
+    "08_DADOS_PESQUISA_E_CIENCIA": 216,
+    "09_JURIDICO_SEGURANCA_E_COMPLIANCE": 204,
+    "10_OUTRAS_E_EXEMPLOS": 7
+  },
+  "arquivos_copiados_e_verificados": 16422,
+  "bytes": 266690490,
+  "ocorrencias_nas_origens": 8586,
+  "origens_repetidas_reunidas": 4592
+}

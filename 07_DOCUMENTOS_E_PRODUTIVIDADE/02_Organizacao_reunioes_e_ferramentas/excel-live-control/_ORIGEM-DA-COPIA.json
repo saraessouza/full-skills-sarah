@@ -1,0 +1,16 @@
+{
+  "name": "excel-live-control",
+  "description": "Control an open or active Microsoft Excel workbook through the ChatGPT add-in or connected session. Use when the user tags the Microsoft Excel app in Codex or follows up on an established live Excel task. Do not use for standalone spreadsheet files or Google Sheets.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1207.11428\\skills\\excel-live-control\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "bbb55eaf4d38758a85191a03f0f067fe84c70eb54d585f8321b5f41c60eb01f2",
+  "tags": []
+}

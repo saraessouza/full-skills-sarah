@@ -1,0 +1,18 @@
+{
+  "name": "opportunity-solution-tree",
+  "description": "Opportunity Solution Tree (Teresa Torres) mapping outcomes → opportunities → solutions → assumption tests. Use when prioritizing discovery work, mapping solutions to a problem, or checking whether a roadmap moves outcomes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\opportunity-solution-tree\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\opportunity-solution-tree\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "de2c4d53604434c0420e5fa1e1d06cd20c39d2ad66ddbc6cbe3acfd8c1d6a390",
+  "tags": []
+}

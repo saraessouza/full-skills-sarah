@@ -1,0 +1,18 @@
+{
+  "name": "pricing-prd",
+  "description": "Tactical PM PRD for pricing experiments and pricing-page launches. Pairs with business-growth/pricing-strategy. Covers packaging, willingness-to-pay, grandfathering, A/B design, rollback, regional pricing, and UX.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\pricing-prd\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\pricing-prd\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1a291b131a9f4c5d260b6097ccdc5d4bf119be5998b8fc9e258ebb97a92699d3",
+  "tags": []
+}

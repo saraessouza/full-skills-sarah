@@ -1,0 +1,33 @@
+{
+  "name": "criativo-validacao-forms",
+  "description": "Injeta validação de leads (email, telefone, CPF, CNPJ) em landing pages com formulário. Use SEMPRE que o usuário criar, montar, revisar ou colar uma LP em HTML que contenha formulário de captura de lead, ou pedir para \"validar os campos\", \"validar email/telefone/CPF/CNPJ\", \"filtrar lead ruim\", \"bloquear gmail no form\", \"validação de form\", \"máscara de campo\". Também acione automaticamente ao detectar uma tag <form> ou inputs de email/telefone/documento numa LP recém-criada. Classifica B2B vs B2C pela copy e aplica a matriz certa (B2B bloqueia webmail + valida CNPJ; B2C aceita gmail + valida CPF). Suporta saída inline ou embed externo via iframe para GreatPages.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\criativo-validacao-forms\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::criativo-validacao-forms/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\criativo-validacao-forms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\criativo-validacao-forms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::criativo-validacao-forms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\criativo-validacao-forms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::criativo-validacao-forms/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.agents\\skills\\criativo-validacao-forms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.claude\\skills\\criativo-validacao-forms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.codex\\skills\\criativo-validacao-forms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\criativo-validacao-forms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::criativo-validacao-forms/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "01dde8ca34f2e115ce1fbeaa7243bae1c56426765aea2d1ae59bedb105decf6f",
+  "tags": [
+    "Design"
+  ]
+}

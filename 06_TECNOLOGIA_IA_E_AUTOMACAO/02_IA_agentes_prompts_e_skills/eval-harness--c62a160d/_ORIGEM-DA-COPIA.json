@@ -1,0 +1,17 @@
+{
+  "name": "eval-harness",
+  "description": "克劳德代码会话的正式评估框架，实施评估驱动开发（EDD）原则",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/eval-harness/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "c62a160d11d333217ab5c5a1f7d118b95ec7813bd4e3feaa2a5c358de6c1985a",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "boltz-check-status",
+  "description": "Boltz job status and result recovery. Use when listing jobs, checking progress, resuming downloads, recovering results, or downloading an existing job ID. Not for starting new jobs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\boltz-api-cli\\skills\\boltz-check-status\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "cd49e98ff6a1fabe637021e1c9f1492c6132108aabbed873b2885a39aee27efa",
+  "tags": []
+}

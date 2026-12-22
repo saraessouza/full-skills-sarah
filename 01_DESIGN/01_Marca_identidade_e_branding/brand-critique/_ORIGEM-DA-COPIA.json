@@ -1,0 +1,22 @@
+{
+  "name": "brand-critique",
+  "description": "Questionar, desafiar e revisar sistematicamente qualquer estratégia, nome, tagline, conceito, identidade visual, decisão de neurobranding ou brand book para encontrar premissas frágeis, alternativas superiores, riscos ocultos e contradições antes da aprovação. Usar sempre após uma criação ou decisão de marca, especialmente quando o usuário disser para criticar, revisar, testar, validar, melhorar ou chegar à melhor conclusão.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-critique\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-critique\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-7310d489d2144419bd5957e7df03c7e5\\brand-critique\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "714a0036e87a2a8cd4ce94ecdb3c89c125d7f3a35d90ea0ca8a377b21453d809",
+  "tags": [
+    "Design"
+  ]
+}

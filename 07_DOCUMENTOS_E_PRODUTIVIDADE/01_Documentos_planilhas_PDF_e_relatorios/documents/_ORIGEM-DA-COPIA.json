@@ -1,0 +1,16 @@
+{
+  "name": "documents",
+  "description": "Read, create, edit, redline, and comment on Word (.docx) documents. Render and inspect each page before delivering a created or edited document.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1207.11428\\skills\\documents\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "3f42a2f57d34114ae5a6b683b0fd1721d5087b01ea606c5d5764facad818014d",
+  "tags": []
+}

@@ -1,0 +1,22 @@
+{
+  "name": "brand-purpose-canvas",
+  "description": "Desenvolvimento da declaração de propósito de uma marca. Use para preencher, revisar ou testar o canvas de propósito, especialmente antes de definir visão, missão, valores e posicionamento.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-purpose-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-purpose-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-purpose-canvas\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0b67a0337c390ff3859aa44875139ebe979c0f3042cb2dd8dc1e721f5b33495e",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "exa-search",
+  "description": "通过Exa MCP进行神经搜索，适用于网络、代码和公司研究。当用户需要网络搜索、代码示例、公司情报、人员查找，或使用Exa神经搜索引擎进行AI驱动的深度研究时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/exa-search/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "3963ca9790e2f31219d8a1635553053e2284a7a036fb750f60aa060917d7b744",
+  "tags": []
+}

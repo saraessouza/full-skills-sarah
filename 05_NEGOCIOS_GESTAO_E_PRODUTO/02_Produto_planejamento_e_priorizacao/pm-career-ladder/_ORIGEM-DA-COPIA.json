@@ -1,0 +1,18 @@
+{
+  "name": "pm-career-ladder",
+  "description": "PM career ladder rubrics from APM through VP/CPO across product sense, execution, leadership, strategy, and communication. Includes gap analysis, growth planning, and promotion packet templates.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\pm-career-ladder\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\pm-career-ladder\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fe75462810c2f36dcabd5ff81890ad83fa54f8b8b155a138a78af8ec58a7d89d",
+  "tags": []
+}

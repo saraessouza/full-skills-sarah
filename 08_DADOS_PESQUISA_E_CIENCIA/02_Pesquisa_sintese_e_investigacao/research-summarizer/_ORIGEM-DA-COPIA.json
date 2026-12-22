@@ -1,0 +1,18 @@
+{
+  "name": "research-summarizer",
+  "description": "Synthesize raw user research (interviews, surveys, tickets) into themed findings and decision-ready briefs. Use when synthesizing user interviews, building a findings brief, or communicating research to stakeholders.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\research-summarizer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\research-summarizer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "72620cd3179f236d23618c8c70b004c8e4d73702be8e9b3adc9ac5c520ff8fe9",
+  "tags": []
+}

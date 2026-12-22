@@ -1,0 +1,18 @@
+{
+  "name": "context-engine",
+  "description": "Context management engine for AI coding agents. Use when building agent memory systems, optimizing context windows, allocating token budgets, designing RAG pipelines for code, or managing persistent multi-session agent state.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\context-engine\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\context-engine\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "442369ed6132e47e2b842dbbacad4f2aee6c0b8fca8a8ed6dca31bcf2597ed04",
+  "tags": []
+}

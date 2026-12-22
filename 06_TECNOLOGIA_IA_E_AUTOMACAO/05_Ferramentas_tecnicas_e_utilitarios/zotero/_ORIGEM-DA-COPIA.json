@@ -1,0 +1,17 @@
+{
+  "name": "Zotero",
+  "description": "Use Zotero Desktop from Codex to enable/probe the local API, search a local Zotero library, list items/collections/tags, export BibTeX, insert citation keys into LaTeX or Markdown drafts, read indexed full text when requested, and import BibTeX/RIS records into Zotero through the connector server. Use when the user mentions Zotero, citations, references.bib, BibTeX export, local Zotero API, localhost:23119, or adding citations from a Zotero library.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins-backup-1WQlTl\\repo\\plugins\\zotero\\skills\\zotero\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zotero\\skills\\zotero\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "191e81a06f541053c068dd7d4be4c1fc49fad83a9b4a5e868bf92bb11d54aba6",
+  "tags": []
+}

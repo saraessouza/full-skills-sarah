@@ -1,0 +1,18 @@
+{
+  "name": "thread-writer",
+  "description": "Use to write a thread — a connected sequence of posts on X/Twitter or Threads that tells one story or makes one argument across multiple posts. Run when the user says \"write a thread,\" \"turn this into a thread,\" \"X thread,\" \"Twitter thread,\" \"thread about X,\" or has a multi-beat idea that won't fit one post. Reads brand-profile and voice first, uses hook-writer for the opening post (which must hook AND promise the payoff), builds one cohesive idea where every post earns the next, and lands a close with one CTA. Knows when a single post beats a thread. Naming trap: \"write a thread\" means this multi-post chain; \"post on/to Threads\" means a single post on Meta's Threads app — use threads-post for that. For a single caption use caption-writer; for just the opening hook use hook-writer.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\thread-writer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "5dbd6c317ee310851e83e43b15b0ca34359618f5a1c406c58d02c3569abc05de",
+  "tags": [
+    "Social media"
+  ]
+}

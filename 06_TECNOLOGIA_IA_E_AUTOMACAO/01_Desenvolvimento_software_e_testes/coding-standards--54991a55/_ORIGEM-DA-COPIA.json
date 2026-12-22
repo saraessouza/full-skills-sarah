@@ -1,0 +1,17 @@
+{
+  "name": "coding-standards",
+  "description": "适用于TypeScript、JavaScript、React和Node.js开发的通用编码标准、最佳实践和模式。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/coding-standards/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "54991a5508a7753a42053b2e84b36ef1d4cfe604ea7feb31bfe2a779d819b23a",
+  "tags": []
+}

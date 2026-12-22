@@ -1,0 +1,16 @@
+{
+  "name": "phaser-2d-game",
+  "description": "Implement 2D browser games with Phaser. Use when the user wants a Phaser, TypeScript, and Vite stack for scenes, gameplay systems, cameras, sprite animation, and DOM-overlay HUD patterns.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\game-studio\\skills\\phaser-2d-game\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b1ccaf0bd2d26a24cf05a0d25b4e3123dd1f2ee65f90da1e73b83ed5f7fe995d",
+  "tags": []
+}

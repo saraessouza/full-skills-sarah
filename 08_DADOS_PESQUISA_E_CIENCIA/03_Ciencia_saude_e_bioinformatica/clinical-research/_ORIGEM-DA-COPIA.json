@@ -1,0 +1,18 @@
+{
+  "name": "clinical-research",
+  "description": "Clinical study operations — protocol structure, endpoint selection, eligibility design, sample-size and power planning, site feasibility, and documentation readiness. Use when planning, auditing, or costing a study.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\clinical-research\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\clinical-research\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "49f2cfb71ba7099bdfc46ede54b8f4d56c8ccd12d970c60c35b5912737698dd6",
+  "tags": []
+}

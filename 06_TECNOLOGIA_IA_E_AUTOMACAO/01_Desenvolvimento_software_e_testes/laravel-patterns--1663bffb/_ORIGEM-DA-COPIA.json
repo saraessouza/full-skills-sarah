@@ -1,0 +1,17 @@
+{
+  "name": "laravel-patterns",
+  "description": "Laravel言語固有のパターン、Eloquent ORM、ミドルウェア、およびサービスコンテナ。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/laravel-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "1663bffb8524833bfa542c22daf18a36a7ffcb6c908f93de927831e111c0dc3f",
+  "tags": []
+}

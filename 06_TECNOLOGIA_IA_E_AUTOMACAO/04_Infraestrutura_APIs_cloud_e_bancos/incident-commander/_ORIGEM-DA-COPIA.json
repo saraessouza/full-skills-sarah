@@ -1,0 +1,18 @@
+{
+  "name": "incident-commander",
+  "description": "Production incident response. Use when handling incidents, classifying severity, reconstructing timelines, writing postmortems, generating comms templates, or building response playbooks with severity scoring and RCA frameworks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\incident-commander\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\incident-commander\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5a09efc1c4153f424b7718de2a4ae58a1f9d857f0454967900e36aa6d6b8a74d",
+  "tags": []
+}

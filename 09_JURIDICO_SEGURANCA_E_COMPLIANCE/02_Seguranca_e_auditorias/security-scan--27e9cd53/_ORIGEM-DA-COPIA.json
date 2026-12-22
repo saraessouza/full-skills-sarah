@@ -1,0 +1,17 @@
+{
+  "name": "security-scan",
+  "description": "使用AgentShield扫描您的Claude代码配置（.claude/目录），以发现安全漏洞、配置错误和注入风险。检查CLAUDE.md、settings.json、MCP服务器、钩子和代理定义。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/security-scan/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "27e9cd535ce2711d5c7bc5bfa36a7cfc1db7e4f75574fc28b2e1e2a82a3c103c",
+  "tags": []
+}

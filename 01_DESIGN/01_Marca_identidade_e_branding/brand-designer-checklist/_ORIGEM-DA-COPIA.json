@@ -1,0 +1,22 @@
+{
+  "name": "brand-designer-checklist",
+  "description": "Avaliação e contratação de designer de marca com base no Designer Checklist. Use para preparar briefing, entrevistar profissionais, avaliar portfólio, processos e style guide.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-designer-checklist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-designer-checklist\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-designer-checklist\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "69bc2734c2290dde8681bafc438df12787144c131d41f97aafa13bd55ff4518b",
+  "tags": [
+    "Design"
+  ]
+}

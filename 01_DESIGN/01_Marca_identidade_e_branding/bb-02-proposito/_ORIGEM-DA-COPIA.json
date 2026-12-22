@@ -1,0 +1,20 @@
+{
+  "name": "bb-02-proposito",
+  "description": "BB 02 · Propósito — define por que a marca existe além do lucro, pelo método Business Branding (Golden Circle o quê/como/por quê, contribuição + impacto, teste de autenticidade e plano de ação do propósito), destilado da matéria-prima real da marca para não virar frase de parede. Use quando alguém pedir propósito, razão de ser, 'por quê' da marca, causa, manifesto de propósito, ou quiser revisar um propósito que soa vazio ('transformar vidas', 'fazer a diferença'). Também use quando o usuário estiver montando a base estratégica (essência, plataforma de marca, DNA) de uma empresa, marca pessoal ou produto.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-02-proposito\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-02-proposito\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "dece8b2a0363c36e7b4f1d5c625d172f95e9a960b098ad70963baba7e75fe6c0",
+  "tags": [
+    "Design"
+  ]
+}

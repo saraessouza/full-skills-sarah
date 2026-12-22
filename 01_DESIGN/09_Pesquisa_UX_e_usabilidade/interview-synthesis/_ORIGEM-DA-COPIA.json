@@ -1,0 +1,20 @@
+{
+  "name": "interview-synthesis",
+  "description": "Customer interview synthesis: raw transcripts to themed insights, an opportunity solution tree, and follow-up questions (Teresa Torres continuous discovery). Use for post-interview synthesis, opportunity mapping, and evidence gap analysis.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\interview-synthesis\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\interview-synthesis\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1db56481c1e7cb737f1634c883c09d955204b29537192f93dd37c9d9f285df4b",
+  "tags": [
+    "Design"
+  ]
+}

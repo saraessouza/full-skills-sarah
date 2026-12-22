@@ -1,0 +1,22 @@
+{
+  "name": "ig-reel",
+  "description": "Write an Instagram Reel from a raw idea - hook options off 26 formulas, the spoken script, the on-screen text, and a timed beat sheet - in the user's own voice and scored before they shoot it. Use whenever the user wants a Reel, a short-form video script, a hook, a voiceover, \"make a reel about X\", \"what should I say in this video\", or is about to record and does not have the first line yet.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "03_Reels_TikTok_e_YouTube",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ig-reel\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-agent.zip::instagram-agent/skills/ig-reel/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-agent\\skills\\ig-reel\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local",
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "b4d0f3e52b89173a359bf2c9f4f715cf510507af59c562ca18fded78dd234fc1",
+  "tags": [
+    "Social media"
+  ]
+}

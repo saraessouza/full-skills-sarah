@@ -1,0 +1,16 @@
+{
+  "name": "local-security-diff-scan",
+  "description": "Continue a Daybreak desktop local scan when the host assigns this skill to a native diff scan thread.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\defense-factory\\0.1.15\\skills\\local-security-diff-scan\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "3ff4a9a610fbc7f2967a437361ce25b4df09e90559b06f3ae886e4217b81b15d",
+  "tags": []
+}

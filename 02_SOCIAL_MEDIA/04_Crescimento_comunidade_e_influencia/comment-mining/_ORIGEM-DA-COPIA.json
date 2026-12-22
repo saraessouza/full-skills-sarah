@@ -1,0 +1,30 @@
+{
+  "name": "comment-mining",
+  "description": "Use when the user wants to mine comments and replies for audience reactions, customer language, questions, objections, complaints, product ideas, buying intent, sentiment, or voice-of-customer insights from public social posts and videos.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "04_Crescimento_comunidade_e_influencia",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\comment-mining\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::comment-mining/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\comment-mining\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\comment-mining\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::comment-mining/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\comment-mining\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::comment-mining/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\comment-mining\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::comment-mining/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "940b2081b9a0ed4919835dcff5b172a10e595400452ec7b93480a34fe899e225",
+  "tags": [
+    "Social media"
+  ]
+}

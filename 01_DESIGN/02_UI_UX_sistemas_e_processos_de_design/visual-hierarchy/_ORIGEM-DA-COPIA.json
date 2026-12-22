@@ -1,0 +1,33 @@
+{
+  "name": "visual-hierarchy",
+  "description": "Establish clear visual hierarchy through size, weight, color, spacing, and positioning.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::visual-hierarchy/SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\visual-hierarchy\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\visual-hierarchy\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::visual-hierarchy/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\ui-design\\skills\\visual-hierarchy\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\visual-hierarchy\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::visual-hierarchy/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\ui-design\\skills\\visual-hierarchy\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\visual-hierarchy\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\ui-design\\skills\\visual-hierarchy\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::visual-hierarchy/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\visual-hierarchy\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "70d615181a35a79a234f63a9310435acd80e7d04d8b0d755ff941d90bb26c5df",
+  "tags": [
+    "Design"
+  ]
+}

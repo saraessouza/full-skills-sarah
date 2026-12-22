@@ -1,0 +1,17 @@
+{
+  "name": "exa-search",
+  "description": "Exa MCPによるウェブ、コード、企業調査のためのニューラル検索。ユーザーがウェブ検索、コード例、企業情報、人物検索、またはExaのニューラル検索エンジンを使ったAI駆動の詳細調査を必要とする場合に使用します。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/exa-search/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "4ceddfdf0cb21831975e56e38be73906a7b4ea8bbc3725f6c12b4fd67c8af31b",
+  "tags": []
+}

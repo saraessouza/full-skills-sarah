@@ -1,0 +1,22 @@
+{
+  "name": "editor-video",
+  "description": "Edita vídeos falados gravados no celular ou na câmera (anúncio, Reels, TikTok, VSL, aula, promo) conversando com a pessoa, com qualidade de agência. Corta pausas, respiros e erros medindo a onda do áudio, escolhe a melhor tomada, e monta a edição sob medida no HyperFrames (legenda, enquadramento pelo rosto, moldura, tela verde, texto atrás da pessoa, animações que entram na palavra certa, lettering, prova na tela, efeitos sonoros e trilha), mostrando tudo no estúdio com linha do tempo antes de renderizar. Também mede e aplica o estilo de um vídeo de referência, faz versões e lote de ganchos. Use quando pedirem para editar vídeo, cortar silêncio, tirar erros ou respiros, juntar tomadas, legendar, fazer criativo, reels, tiktok ou VSL, pôr motion, animações, lettering, gancho, tela verde ou trilha, deixar \"dinâmico\", \"igual esse reel\", \"no estilo dessa referência\", ou quando falarem em Chip Editor ou EDIT IA PRO.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\editor-video\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\editor-video\\SKILL.md",
+    "C:\\Users\\DELL\\EDIT-IA-PRO\\editor-video\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b630eb28bf2db12e4bd3f253e9060ed73f55cdd6c1b396d623f7b1fd2392a3d2",
+  "tags": [
+    "Social media"
+  ]
+}

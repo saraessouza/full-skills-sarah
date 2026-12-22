@@ -1,0 +1,16 @@
+{
+  "name": "zoom-rtms",
+  "description": "Use when using RTMS.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rtms\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "29374e472fa767dd48ef3547ad4fd320a9d8629f56b5c043b51e626c6f0534b7",
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "linear-local-first-architecture",
+  "description": "Use when building a web app that must feel instant, when users complain about spinners or perceived slowness despite acceptable latency, or when designing a local-first sync architecture with optimistic updates.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\linear-local-first-architecture\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\linear-local-first-architecture\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\linear-local-first-architecture\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a1af8ddbdebd45ed209246181dd1682f4276dcbbc705fecf2610e159e2b98020",
+  "tags": []
+}

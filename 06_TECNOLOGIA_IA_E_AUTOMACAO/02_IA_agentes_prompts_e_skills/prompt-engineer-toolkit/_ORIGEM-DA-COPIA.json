@@ -1,0 +1,18 @@
+{
+  "name": "prompt-engineer-toolkit",
+  "description": "Prompt engineering frameworks for building, testing, versioning, and evaluating prompts: chain-of-thought, few-shot, regression testing, and rubrics. Use when designing production prompts, running A/B tests, or building prompt libraries.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\prompt-engineer-toolkit\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\prompt-engineer-toolkit\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "07c3bc4c850cbf3167591e1f0e5cc58774db4c5fd54fdc736d8fa4e546e71261",
+  "tags": []
+}

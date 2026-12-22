@@ -1,0 +1,18 @@
+{
+  "name": "theme-factory",
+  "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\theme-factory\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2b1ef11a4243493ef81a868ffb5901ed7cf1692eb6fccf954259213399096e09",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "signing-entitlements",
+  "description": "Inspect macOS signing, entitlements, and Gatekeeper issues. Use when diagnosing code signing, sandbox, hardened runtime, or trust failures.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-macos-apps\\skills\\signing-entitlements\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "c5b67accf2dd4c4e672b448b2d3755776b48fa9c36a48c62fb14c28e2eeb12ef",
+  "tags": []
+}

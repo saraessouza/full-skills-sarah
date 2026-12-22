@@ -1,0 +1,5 @@
+﻿interface:
+  display_name: "Experimentos de Restrição"
+  short_description: "Crie e refute hipóteses focadas na restrição"
+  default_prompt: "Use $design-constraint-growth-experiments para identificar a restrição e criar experimentos priorizados."
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnosticar Vendas com SPICED"
+  short_description: "Conduza discovery e organize oportunidades"
+  default_prompt: "Use $diagnose-sales-with-spiced para preparar ou analisar uma conversa de discovery."

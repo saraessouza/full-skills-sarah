@@ -1,0 +1,16 @@
+{
+  "name": "zoom-video-sdk-ios",
+  "description": "Zoom Video SDK for iOS native apps. Use when building custom iOS video sessions with\nfull UI control, token-based session auth, and event-driven media/participant flows.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\video-sdk\\ios\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "11ef47187fad321d9d55d6fa3c7b74f94daa45a7bb8a47a894b6bb4eada64f0e",
+  "tags": []
+}

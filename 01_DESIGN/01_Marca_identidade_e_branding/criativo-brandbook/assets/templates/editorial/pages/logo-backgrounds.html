@@ -1,0 +1,40 @@
+<!-- PAGE TYPE: Logo — usos sobre fundos (tipo 10 do catálogo)
+     Grid 2x2 ou 3x2 (composer escolhe via .cols-2 ou .cols-3).
+     Cada célula mostra o logo sobre um contexto diferente. -->
+<div class="page" data-page-type="logo-backgrounds" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="logo-bg-body">
+      <div class="side-panel">
+        <div>
+          <div class="side-kicker">{{SUBSECTION_NUMBER}} — {{SUBSECTION_TITLE}}</div>
+          <h2 class="side-title">Usos sobre fundos</h2>
+          <p class="side-description">{{BACKGROUNDS_DESCRIPTION}}</p>
+        </div>
+      </div>
+
+      <div class="logo-bg-grid {{BACKGROUNDS_GRID_CLASS}}">
+        {{BACKGROUND_CELLS}}
+        <!-- Cada célula segue o formato:
+        <div class="logo-bg-cell [light|muted|dark|brand|accent|photo]">
+          {{LOGO_SVG}}
+          <span class="cell-label [on-dark]">Rótulo do contexto</span>
+        </div>
+        -->
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+{
+  "name": "ee-s3-gmb-otimizacao",
+  "description": "Otimiza perfil do Google Meu Negocio com descricao SEO, categorias, servicos, posts e Q&As. Use quando o operador mencionar 'Google Meu Negocio', 'GMB', 'Google Business', 'perfil Google', 'SEO local'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s3-gmb-otimizacao\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "d02a697d3f54deeeac7310971aa162cc72c7fda3699a9f40b90f27533a379555",
+  "tags": []
+}

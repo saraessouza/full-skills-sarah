@@ -1,0 +1,30 @@
+{
+  "name": "aesthetic-usability",
+  "description": "Apply the Aesthetic-Usability Effect — visually consistent, polished interfaces are perceived as more usable.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\aesthetic-usability\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::aesthetic-usability/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\aesthetic-usability\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\aesthetic-usability\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::aesthetic-usability/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\aesthetic-usability\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::aesthetic-usability/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\aesthetic-usability\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::aesthetic-usability/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cb3a88f4ae1b437f10efd4da8c4a39dc2cd9934ed970c8d46396cae8dda59d6d",
+  "tags": [
+    "Design"
+  ]
+}

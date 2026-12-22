@@ -1,0 +1,17 @@
+{
+  "name": "scientific-thinking-literature-review",
+  "description": "学術、生物医学、技術、科学的なトピックに対するシステマティックな文献レビューワークフロー。検索計画、ソースのスクリーニング、統合、引用確認、証拠ログを含む。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/scientific-thinking-literature-review/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "77e8daacc704e4d32cd51e4d0c88c6413ecdc383fede8e8ea8e94e1c52eb6230",
+  "tags": []
+}

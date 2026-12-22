@@ -1,0 +1,17 @@
+{
+  "name": "strategic-compact",
+  "description": "임의의 자동 컴팩션 대신 논리적 간격에서 수동 컨텍스트 압축을 제안하여 작업 단계를 통해 컨텍스트를 보존합니다.",
+  "kind": "Skill",
+  "language": "Coreano",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ko-KR/skills/strategic-compact/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Coreano"
+  ],
+  "fingerprint": "8f86b352357d9913bf4f575ed02ea1d116e0c115751f853422e26b41a31c9c6f",
+  "tags": []
+}

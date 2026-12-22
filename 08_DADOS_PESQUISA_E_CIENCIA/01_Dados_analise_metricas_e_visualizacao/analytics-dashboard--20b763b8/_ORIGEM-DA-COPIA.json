@@ -1,0 +1,18 @@
+{
+  "name": "analytics-dashboard",
+  "description": "Turn a LinkedIn Analytics export into an interactive dark-themed React dashboard plus a written strategic analysis with 5 data-backed content recommendations. Reads every sheet in the export, builds charts for engagement trend, follower growth, post performance scatter, day-of-week heatmap, and audience breakdown. Use this skill whenever the user says \"analyse my linkedin\", \"linkedin analytics\", \"build my dashboard\", \"review my performance\", or uploads a LinkedIn Analytics export file. Requires the user's LinkedIn Analytics export (xlsx) as input.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\social-media-skills-main\\skills\\analytics-dashboard\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "20b763b83d07b5279f30a2a54bd92ebb122b70b88e1a836f2dd9419f1283d8c6",
+  "tags": [
+    "Social media"
+  ]
+}

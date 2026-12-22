@@ -1,0 +1,18 @@
+{
+  "name": "hr-business-partner",
+  "description": "HR business partnership across talent strategy, org development, and employee relations. Use when building workforce plans, designing performance reviews, resolving employee relations cases, or advising leadership on org change.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\hr-business-partner\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\hr-business-partner\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b465a6ec6c0b959747853b77f4dc13a0756ef68d100e1ebbd370011fde305d7e",
+  "tags": []
+}

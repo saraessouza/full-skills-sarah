@@ -1,0 +1,17 @@
+{
+  "name": "unified-notifications-ops",
+  "description": "将通知作为统一的 ECC 原生工作流进行操作，涵盖 GitHub、Linear、桌面提醒、钩子以及连接的通信界面。当真正的问题是告警路由、去重、升级或收件箱崩溃时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/unified-notifications-ops/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "fdcf294e78d1cc5770c68a14a373efbc8f5eaf220d7c081dba5aa5958cafdf45",
+  "tags": []
+}

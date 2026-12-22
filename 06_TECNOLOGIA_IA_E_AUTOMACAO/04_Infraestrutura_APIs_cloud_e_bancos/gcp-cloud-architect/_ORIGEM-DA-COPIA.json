@@ -1,0 +1,18 @@
+{
+  "name": "gcp-cloud-architect",
+  "description": "Design, review, and validate Google Cloud (GCP) architectures. Use when choosing GCP compute, storage, networking, or identity services, or applying the Google Cloud Architecture Framework (reliability, security, cost, performance).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\gcp-cloud-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\gcp-cloud-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "db11ef2e4c19255cda6c17942059f8e0a6165c639efdcd055f6a709da3466da4",
+  "tags": []
+}

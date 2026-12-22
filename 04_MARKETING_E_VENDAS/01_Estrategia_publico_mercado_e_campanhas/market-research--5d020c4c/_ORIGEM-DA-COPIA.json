@@ -1,0 +1,18 @@
+{
+  "name": "market-research",
+  "description": "Market sizing and market structure work — TAM/SAM/SOM built top-down and bottom-up then reconciled, segmentation, demand triangulation, and survey design. Use when sizing a market, writing a sizing memo, or fielding a survey.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\market-research\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\market-research\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5d020c4cfe18c29e24a7580fa3fcb1a188fa04626f1449f9baf31b591feec0c4",
+  "tags": []
+}

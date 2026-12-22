@@ -1,0 +1,18 @@
+{
+  "name": "business-intelligence",
+  "description": "Business intelligence across dashboard design, visualization, and reporting automation. Use when designing dashboards, building KPI frameworks, automating reports, creating data stories, or optimizing BI tool performance.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\business-intelligence\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\business-intelligence\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "80d1348763d7f8e9d590e65e89a2b0b1cdbe3676fde14aed57130ac76a4be29e",
+  "tags": []
+}

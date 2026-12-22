@@ -1,0 +1,16 @@
+{
+  "name": "chief-ai-officer-advisor",
+  "description": "AI leadership advisor on AI strategy, governance, risk, investment, and org design. Use when defining an AI strategy, building an AI governance program, scoring AI maturity, or drafting an AI risk register.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\chief-ai-officer-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "30da699c94da75070532d64562ba686bcde4937b5599686e1157db2fb8fcded6",
+  "tags": []
+}

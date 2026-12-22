@@ -1,0 +1,18 @@
+{
+  "name": "social-seo",
+  "description": "Use to make social content discoverable through SEARCH across social platforms — the social-SEO / keyword-discovery skill. Run when the user says \"social SEO,\" \"get found in search,\" \"TikTok SEO,\" \"YouTube SEO,\" \"keywords for social,\" \"searchable captions,\" or wants search across platforms rather than just the feed. For single-platform depth, route \"Instagram SEO\" to instagram-seo and Pinterest asks to pinterest-seo; this skill owns the cross-platform framework. Reads brand-profile and audience first. All platforms are search engines; keywords, not hashtags, are the lever. Covers per-platform indexed surfaces, keyword research via autocomplete + native analytics (never fabricates volumes), the triple-mention technique, topical clusters, and the profile as a search asset. Routes hashtags to hashtag-strategy; hands the AI-search/LLM-citation (GEO) layer to ai-search-optimization. Measures via native search insights, not WoopSocial analytics.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\social-seo\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "70ec6b4c6574f0c4b0b3acd853e9da1b0ed29208426e4f1971bf011d7fa6d0e9",
+  "tags": [
+    "Social media"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "manage-schedules",
+  "description": "Review a ChatGPT Space page and its schedules, recommend useful recurring work, and create, update, or remove scheduled automations.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\pages\\0.1.26\\skills\\manage-schedules\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "9324e4c63ede565f468db78ccd230215de14d0d61c5b40f5da6310ccb080335b",
+  "tags": []
+}

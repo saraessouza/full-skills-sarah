@@ -1,0 +1,22 @@
+{
+  "name": "brand-book-orchestrator",
+  "description": "Orquestra o desenvolvimento completo de uma marca a partir de canvases, worksheets e templates estratégicos. Use para planejar a sequência, consolidar decisões e montar o brand book final.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-book-orchestrator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-book-orchestrator\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-book-orchestrator\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "824c337d7a69265b5975d492b4ca9d36f5a2d9682d9598cc5bbceb1c564353ba",
+  "tags": [
+    "Design"
+  ]
+}

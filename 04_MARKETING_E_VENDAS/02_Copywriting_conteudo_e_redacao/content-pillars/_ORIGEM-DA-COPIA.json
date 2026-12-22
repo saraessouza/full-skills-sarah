@@ -1,0 +1,16 @@
+{
+  "name": "content-pillars",
+  "description": "Use to define a brand's content pillars — the 3–5 recurring themes it posts about — the strategic backbone between the brand profile and the content calendar. Run when the user says \"content pillars,\" \"content buckets,\" \"what should I post about,\" \"content themes,\" \"content strategy,\" \"pillars,\" or before planning a batch or calendar. Reads brand-profile first and derives pillars from positioning, point of view, audience, and proof — real ownable themes, never generic \"educational / behind-the-scenes / promotional\" buckets (those are intents and formats, not pillars). Produces a content-pillars.md that batch-content-plan and the content skills read. Works for any business: B2B, ecommerce, local, personal brand, nonprofit.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\content-pillars\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "a4e6bd7ae3c77d21bcac6ccb2d91bf88afa1fcf4377ca1ad270c6c2f8ba6db69",
+  "tags": []
+}

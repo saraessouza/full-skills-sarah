@@ -1,0 +1,22 @@
+{
+  "name": "css-border-gradient",
+  "description": "Apply subtle gradient-border treatments for premium web surfaces. Use when cards, pricing panels, nav bars, modals, buttons, or hero surfaces need a refined edge highlight without a loud glow.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\css-border-gradient\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\css-border-gradient\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\css-border-gradient\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "925c03f0bd62146d8ea11a59c0035410f722e071e58d0ca8fdf1c687bb966062",
+  "tags": [
+    "Design"
+  ]
+}

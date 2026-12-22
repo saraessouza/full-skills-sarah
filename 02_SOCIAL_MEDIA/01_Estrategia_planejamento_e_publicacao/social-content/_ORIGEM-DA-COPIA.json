@@ -1,0 +1,20 @@
+{
+  "name": "social-content",
+  "description": "Create social media content across LinkedIn, Twitter/X, Instagram, TikTok, and Facebook with platform formats, hook formulas, and content pillars. Use when creating social posts, planning calendars, or writing LinkedIn posts and threads.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\social-content\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\social-content\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2274db95a6dec3b5e492c381d21b012694003d8a85862c7ec98c660a8d61eb26",
+  "tags": [
+    "Social media"
+  ]
+}

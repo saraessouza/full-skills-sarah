@@ -1,0 +1,18 @@
+{
+  "name": "customer-success-manager",
+  "description": "Monitors customer health, predicts churn risk, and identifies expansion opportunities using weighted scoring models for SaaS customer success",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\customer-success-manager\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\customer-success-manager\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "44c2ae363c01057941ea5b065faa56dc0a7865436c96272f65e0b21497dba808",
+  "tags": []
+}

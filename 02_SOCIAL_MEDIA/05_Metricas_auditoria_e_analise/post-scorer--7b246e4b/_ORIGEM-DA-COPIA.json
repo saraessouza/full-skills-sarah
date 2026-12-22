@@ -1,0 +1,33 @@
+{
+  "name": "post-scorer",
+  "description": "Score a LinkedIn post using real performance data. Pulls the user's own post history via Apify (or uses cached data) to identify what actually performs, then scores the draft against those patterns. Use this skill whenever the user says \"score my post\", \"review my post\", \"rate this post\", \"give me feedback\", \"how good is this post\", or pastes a LinkedIn post and asks for critique. Scores against real data, not generic advice. Designed for live scoring at events and everyday post review.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "05_Metricas_auditoria_e_analise",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\post-scorer\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\social-media-skills-main (1).zip::social-media-skills-main/skills/post-scorer/SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::post-scorer/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\post-scorer\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\post-scorer\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\social-media-skills-main (1).zip::social-media-skills-main/skills/post-scorer/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::post-scorer/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\post-scorer\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\social-media-skills-main (1).zip::social-media-skills-main/skills/post-scorer/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::post-scorer/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\post-scorer\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::post-scorer/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7b246e4b2fb64e31db6ec10e1453ffafaca2ca79931b607c32a6e6b57c6832ba",
+  "tags": [
+    "Social media"
+  ]
+}

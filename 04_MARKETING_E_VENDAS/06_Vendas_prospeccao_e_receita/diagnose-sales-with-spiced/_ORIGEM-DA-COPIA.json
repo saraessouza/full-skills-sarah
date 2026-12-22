@@ -1,0 +1,25 @@
+{
+  "name": "diagnose-sales-with-spiced",
+  "description": "Preparar, conduzir ou analisar discovery, qualificação e handoff de oportunidades usando SPICED: Situation, Pain, Impact, Critical Event e Decision. Usar em vendas consultivas, revisão de calls, notas de CRM, forecast, passagem SDR-AE-CS ou quando a equipe conhece sintomas mas não o impacto e o processo de decisão.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\diagnose-sales-with-spiced\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\diagnose-sales-with-spiced\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\diagnose-sales-with-spiced\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\diagnose-sales-with-spiced\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\diagnose-sales-with-spiced.zip::diagnose-sales-with-spiced/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\diagnose-sales-with-spiced\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "d9122709b2550fc67b7dafb9bfec551ab96d4631ea3e7be2139b2a655040dddf",
+  "tags": []
+}

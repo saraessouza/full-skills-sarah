@@ -1,0 +1,17 @@
+{
+  "name": "research-deep",
+  "description": "Read research outline, launch independent agent for each item for deep research. Disable task output.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-codex-en\\research-deep\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-codex-zh\\research-deep\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "463f726662b2ecf54f27cd4596822f6af61c08aa66f754046a371749013c5581",
+  "tags": []
+}

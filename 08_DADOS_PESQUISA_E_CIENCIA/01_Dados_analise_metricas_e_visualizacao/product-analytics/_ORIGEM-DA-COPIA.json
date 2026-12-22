@@ -1,0 +1,18 @@
+{
+  "name": "product-analytics",
+  "description": "Product analytics for instrumenting products, defining metrics, and building retention funnels. Use when designing a metric tree, instrumenting a feature, auditing instrumentation, defining a North Star, or building an analytics roadmap.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\product-analytics\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\product-analytics\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cf564e09a22762c17fbf6ff1306775d28a3dfedb98161a26987a1bee73a2f654",
+  "tags": []
+}

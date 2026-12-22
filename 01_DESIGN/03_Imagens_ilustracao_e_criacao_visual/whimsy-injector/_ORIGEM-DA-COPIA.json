@@ -1,0 +1,18 @@
+{
+  "name": "Whimsy Injector",
+  "description": "Expert creative specialist focused on adding personality, delight, and playful elements to brand experiences. Creates memorable, joyful interactions that differentiate brands through unexpected moments of whimsy",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\design\\design-whimsy-injector.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "4d45a8ff86ffd5d80bf6771213a17810a4f44c3e264386955a3bc013af14f4c0",
+  "tags": [
+    "Design"
+  ]
+}

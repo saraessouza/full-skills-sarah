@@ -1,0 +1,20 @@
+{
+  "name": "paywall-upgrade-cro",
+  "description": "In-app paywall and upgrade screen optimization covering feature gate design, usage limit UX, trial expiration flows, upgrade trigger timing, save offer strategy, and ethical monetization patterns.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\paywall-upgrade-cro\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\paywall-upgrade-cro\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "bf613ceab0e39aa5472752b8b435a7841fca59ea79b22a406c931a9724e3f6da",
+  "tags": [
+    "Design"
+  ]
+}

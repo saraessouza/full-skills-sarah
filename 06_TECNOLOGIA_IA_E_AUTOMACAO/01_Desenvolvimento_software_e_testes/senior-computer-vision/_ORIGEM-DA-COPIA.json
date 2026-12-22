@@ -1,0 +1,18 @@
+{
+  "name": "senior-computer-vision",
+  "description": "Computer vision engineering for object detection, segmentation, and visual AI, covering CNN and Vision Transformer architectures and ONNX/TensorRT deployment. Use when building detection pipelines, training models, or optimizing inference.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-computer-vision\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-computer-vision\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0c0b268a1fa699a63919feb7c00414321c44929c2931fef9e28bb70cbbd8b566",
+  "tags": []
+}

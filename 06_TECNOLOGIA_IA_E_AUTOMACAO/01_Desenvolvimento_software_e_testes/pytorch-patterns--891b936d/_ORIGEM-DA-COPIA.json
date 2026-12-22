@@ -1,0 +1,17 @@
+{
+  "name": "pytorch-patterns",
+  "description": "日本語翻訳：このファイルは pytorch-patterns 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/pytorch-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "891b936d6b60186a4a83162ce10d6967b66a88e57a93aa526b467677673399c9",
+  "tags": []
+}

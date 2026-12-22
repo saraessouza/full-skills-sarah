@@ -1,0 +1,18 @@
+{
+  "name": "product-vision",
+  "description": "Write the Product Vision document -- the durable 5-10 year narrative above the north-star metric -- using Pichler's Vision Board, Moore's elevator pitch, Raskin's strategic narrative, Cagan's 10-year framing, and Amazon Working Backwards.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\product-vision\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\product-vision\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b39951c6fa57dd640ed7901702913b229945fbcb5f89c25d1fad7c09d4037cc2",
+  "tags": []
+}

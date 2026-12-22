@@ -1,0 +1,20 @@
+{
+  "name": "bb-00-metodo",
+  "description": "BB 00 · Método Business Branding — porta de entrada e orquestrador das skills BB: diagnostica em que ponto a marca está (nova, existente, rebranding, marca pessoal, produto, B2B), monta o roteiro pelas etapas (essência → posicionamento → personalidade → expressão verbal → expressão visual → presença → brand book), cria a pasta e a ficha da marca e indica qual skill BB usar a seguir. Use sempre que alguém quiser construir, criar, estruturar, reposicionar ou fazer o branding completo de uma marca, pedir 'plataforma de marca', 'estratégia de marca', 'branding do zero', 'por onde começo minha marca', ou trouxer um cliente novo de branding — mesmo que não cite o método.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-00-metodo\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-00-metodo\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "231519a3ebf992bcbbb2e72cfbda6509456ad394ac57091927cef7f3ab66b4fd",
+  "tags": [
+    "Design"
+  ]
+}

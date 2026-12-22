@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "ready": true,
+ "checked": "2026-11-28",
+ "os": "windows",
+ "wsl": false,
+ "arch": "x64",
+ "python_arch": "x64",
+ "skill_dir": "C:/Users/DELL/.claude/skills/video-edit",
+ "python": "C:/Users/DELL/.claude/skills/video-edit/.venv/Scripts/python.exe",
+ "hf": [
+  "C:/Users/DELL/.claude/skills/video-edit/.venv/Scripts/python.exe",
+  "C:/Users/DELL/.claude/skills/video-edit/scripts/hf.py"
+ ],
+ "ffmpeg": "C:/Users/DELL/AppData/Local/Microsoft/WinGet/Links/ffmpeg.EXE",
+ "ffprobe": "C:/Users/DELL/AppData/Local/Microsoft/WinGet/Links/ffprobe.EXE",
+ "node": "C:/Program Files/nodejs/node.EXE",
+ "node_version": "v24.14.1",
+ "npx": [
+  "C:/Program Files/nodejs/node.EXE",
+  "C:/Program Files/nodejs/node_modules/npm/bin/npx-cli.js"
+ ],
+ "hyperframes": "hyperframes@0.8.34",
+ "cutout": "CPU",
+ "sfx": true
+}

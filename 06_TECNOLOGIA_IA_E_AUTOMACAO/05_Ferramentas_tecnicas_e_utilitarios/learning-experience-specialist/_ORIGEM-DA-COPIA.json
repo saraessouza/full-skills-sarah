@@ -1,0 +1,16 @@
+{
+  "name": "Learning Experience Specialist",
+  "description": "L&D specialist agent for building digital learning experiences, remote learning, learning analytics, inclusive facilitation, and practical enablement programs.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\people-performance\\people-performance-ld-specialist.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "d5c5df21f41b552291f2dc55a7af4e812aacc55667070006052d278d3d689d23",
+  "tags": []
+}

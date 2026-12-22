@@ -1,0 +1,18 @@
+{
+  "name": "infrastructure-compliance-auditor",
+  "description": "Cross-framework infrastructure security audit across cloud, network, and CI/CD. Use for infrastructure and cloud security audits, security posture assessment, and validating technical controls for SOC 2, ISO 27001, and NIST CSF.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "03_Qualidade_regulacao_e_compliance",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\infrastructure-compliance-auditor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\infrastructure-compliance-auditor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1f3c71506e8f4caa3e499ad94e225f900668be69b8657522f4c48ced1846510d",
+  "tags": []
+}

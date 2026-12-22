@@ -1,0 +1,22 @@
+{
+  "name": "ig-reply",
+  "description": "Handle the comments under the user's own reels and posts - draft replies to the ones worth answering, sorted by which ones are. Use when the user pastes their comments, says \"reply to these\", \"handle my comments\", \"someone said X on my reel\", or is dealing with a critic, a hater or a lead in the comments.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ig-reply\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-agent.zip::instagram-agent/skills/ig-reply/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-agent\\skills\\ig-reply\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local",
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "e7d2cb5d70dc4e56656db50c1dd21e1d24cf5a1ee64fdcee64a6ebeb5904f957",
+  "tags": [
+    "Social media"
+  ]
+}

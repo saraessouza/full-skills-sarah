@@ -1,0 +1,17 @@
+{
+  "name": "dashboard-builder",
+  "description": "Grafana、SigNoz、および同様のプラットフォーム用の実際のオペレータ質問に答える監視ダッシュボードを構築します。メトリクスを虚栄ボードではなく機能するダッシュボードに変える場合に使用します。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/dashboard-builder/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "343a5bd30f8fed650c61e61352f7b5ec1217cb2aacdda740d3cdbc5755e7a737",
+  "tags": []
+}

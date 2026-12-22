@@ -1,0 +1,23 @@
+{
+  "name": "design",
+  "description": "Design system and token management. Use for managing design tokens, colors, typography, and maintaining design consistency.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\design\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\design\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\design\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8a986136743c54e1e7a90a1937a1ecb0ffdf94a8e5dac40ccf7534dbb19bb425",
+  "tags": [
+    "Design"
+  ]
+}

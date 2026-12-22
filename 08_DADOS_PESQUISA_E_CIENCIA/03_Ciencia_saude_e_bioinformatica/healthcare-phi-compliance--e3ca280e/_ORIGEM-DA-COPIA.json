@@ -1,0 +1,17 @@
+{
+  "name": "healthcare-phi-compliance",
+  "description": "医疗应用中受保护健康信息（PHI）和个人身份信息（PII）的合规模式。涵盖数据分类、访问控制、审计追踪、加密及常见泄露途径。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/healthcare-phi-compliance/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "e3ca280ef9beb00225d75643b561a7a8530f8ca6f5579e93e3bb2f3885a9b56c",
+  "tags": []
+}

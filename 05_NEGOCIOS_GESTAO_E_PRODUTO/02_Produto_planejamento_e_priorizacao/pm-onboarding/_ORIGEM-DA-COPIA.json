@@ -1,0 +1,18 @@
+{
+  "name": "pm-onboarding",
+  "description": "30-60-90 day plan for a new PM joining a company or team, grounded in Michael Watkins' First 90 Days framework and the STARS situational diagnosis. Includes week-by-week plan, stakeholder map, 1:1 question bank, and first-PRD template.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\pm-onboarding\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\pm-onboarding\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fab260ac2c8a6f6a5b6d8d4a55ba0a2c4849903308359e8ba2a3a604e94a41f0",
+  "tags": []
+}

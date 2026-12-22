@@ -1,0 +1,18 @@
+{
+  "name": "visualize",
+  "description": "Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes', or 'help me understand'; compare or inspect; create simulations, maps, charts, graphs, and mockups. Use standard tools for static scientific figures.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\bundled-marketplaces\\openai-bundled\\plugins\\visualize\\skills\\visualize\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-bundled\\visualize\\1.0.130\\skills\\visualize\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida",
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "517924b9840a3ca182580bea992ee33d846fe243531e904e21a51593f15b3ae3",
+  "tags": []
+}

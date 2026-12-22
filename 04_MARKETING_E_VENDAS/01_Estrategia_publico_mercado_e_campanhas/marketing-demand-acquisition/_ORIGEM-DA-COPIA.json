@@ -1,0 +1,18 @@
+{
+  "name": "marketing-demand-acquisition",
+  "description": "Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs for Series A+ startups",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\marketing-demand-acquisition\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\marketing-demand-acquisition\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "be4b2d4242340d9e20c56d6623dd2d3ca7e069afdf184baef6fd9758a24ec12b",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "local-security-scan",
+  "description": "Continue a Daybreak desktop local scan when the host assigns this skill to a native standard scan thread.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\defense-factory\\0.1.15\\skills\\local-security-scan\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "50ddf09a69bc6ffbf7d1994bffa68253cf60a94eb4538dcd31af0068d21f550d",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "data-and-original-research",
+  "description": "The original-research / data-study content type — turn proprietary data, a survey, a public-dataset analysis, or an experiment into the most linkable and AI-citable asset you can publish. Use when someone wants to build authority with original data, run a \"state of X\" survey or industry study, turn proprietary/customer data into a publishable stat, or get cited by journalists and AI search (GEO). Uses the PROVE framework. Reads brand-profile + audience-research first. The agent designs the study (question, method, analysis plan) and frames the findings (headline stat, report, social cuts); the human/tool gathers the real data; WoopSocial publishes the finished cuts. Feeds ai-search-optimization + social-seo, the format writers, and infographic-and-data-viz. NEVER fabricates data, stats, or methodology; discloses method + limits. Distinct from educational-content-and-how-to (existing knowledge), analytics-and-reporting (internal performance), competitor-analysis, and trend-jacking.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\data-and-original-research\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "951ecb8dc9ed9eb21cf542d897b6ab22629014f656e97316836d0b2e802caa6e",
+  "tags": [
+    "Social media"
+  ]
+}

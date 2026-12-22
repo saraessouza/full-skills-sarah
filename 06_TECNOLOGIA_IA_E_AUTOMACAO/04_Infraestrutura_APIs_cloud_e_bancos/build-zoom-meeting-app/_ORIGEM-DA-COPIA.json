@@ -1,0 +1,16 @@
+{
+  "name": "build-zoom-meeting-app",
+  "description": "Use when embedding meetings.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\build-zoom-meeting-app\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "517c83208fe8bd5dee1ab9418cbc0115f75ea09e99f477eca6cab082bb256566",
+  "tags": []
+}

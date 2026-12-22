@@ -1,0 +1,17 @@
+{
+  "name": "motion-advanced",
+  "description": "日本語翻訳：このファイルは motion-advanced 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/motion-advanced/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "3e66e21ed41a7c796d0468370485d3eade0f2326471e38820067c7636d5dd134",
+  "tags": []
+}

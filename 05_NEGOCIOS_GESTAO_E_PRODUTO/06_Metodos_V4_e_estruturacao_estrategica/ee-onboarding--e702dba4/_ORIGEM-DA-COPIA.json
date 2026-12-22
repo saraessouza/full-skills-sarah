@@ -1,0 +1,16 @@
+{
+  "name": "ee-onboarding",
+  "description": "Setup inicial da workspace de estruturação IA. Configura diretórios e ensina o operador a usar o sistema. Use quando o operador disser /ee-onboarding ou 'configurar workspace' ou 'primeiro uso'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-onboarding\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "e702dba4c5a03aa0a70a4132cc161e61752766d3cf3fea7a0361cd981003cba0",
+  "tags": []
+}

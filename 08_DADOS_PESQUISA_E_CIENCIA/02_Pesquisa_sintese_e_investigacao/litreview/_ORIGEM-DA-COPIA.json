@@ -1,0 +1,18 @@
+{
+  "name": "litreview",
+  "description": "Literature review for academic and R&D research: search strategy, source assessment, synthesis, and citation management. Use when conducting a systematic literature review, building a bibliography, or preparing a research-grounded report.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\litreview\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\litreview\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "719dc46eb8ed57e2cdbf2742b03d038b1825a59edf761f325bf654ae3183b2ad",
+  "tags": []
+}

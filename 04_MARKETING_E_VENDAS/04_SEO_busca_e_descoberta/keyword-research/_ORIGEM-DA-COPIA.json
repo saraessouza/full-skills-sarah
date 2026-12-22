@@ -1,0 +1,17 @@
+{
+  "name": "keyword-research",
+  "description": "Discover keyword opportunities, evaluate metrics and SERPs, and save/tag promising terms.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/keyword-research/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/plugins/openseo/skills/keyword-research/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "904eab49a1c89e990aa266fc7056bbd32f4232a8643cb2c8ec4dccd16b2d5a8f",
+  "tags": []
+}

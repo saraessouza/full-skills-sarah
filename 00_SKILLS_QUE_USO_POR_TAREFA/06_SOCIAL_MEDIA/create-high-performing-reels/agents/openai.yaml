@@ -1,0 +1,4 @@
+interface:
+  display_name: "Criar Reels de Alta Performance"
+  short_description: "Planeje Reels nativos, claros e mensuráveis"
+  default_prompt: "Use $create-high-performing-reels para criar um roteiro de Reel adequado à plataforma."

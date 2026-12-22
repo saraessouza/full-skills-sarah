@@ -1,0 +1,18 @@
+{
+  "name": "xlsx-toolkit",
+  "description": "Audit Microsoft Excel (.xlsx) workbooks for formula density, external references, named ranges, hidden sheets, and data validation. Use when reviewing a financial model, sharing a workbook externally, or checking for data leakage.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\xlsx-toolkit\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\xlsx-toolkit\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ef5d273671d70d770873d3389576492697ca72ea837f1f3c3463ed7af08a4df5",
+  "tags": []
+}

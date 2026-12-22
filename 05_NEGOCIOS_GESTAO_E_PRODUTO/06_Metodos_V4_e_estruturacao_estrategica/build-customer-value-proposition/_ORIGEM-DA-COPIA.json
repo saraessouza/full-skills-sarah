@@ -1,0 +1,25 @@
+{
+  "name": "build-customer-value-proposition",
+  "description": "Construir, testar ou revisar uma proposta de valor centrada no cliente, conectando necessidades, desejos, benefícios, custos percebidos e willingness to pay. Usar para ofertas novas ou pouco diferenciadas, mensagens que não convertem, reposicionamento, desenho de pacotes ou validação de valor antes de definir preço.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\build-customer-value-proposition\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\build-customer-value-proposition\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\build-customer-value-proposition\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\build-customer-value-proposition\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\build-customer-value-proposition.zip::build-customer-value-proposition/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\build-customer-value-proposition\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6803c0d6b36e281f972201912ab6fc13bf33ffaf3d15e5e841d225254a50c023",
+  "tags": []
+}

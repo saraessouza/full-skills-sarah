@@ -1,0 +1,24 @@
+{
+  "name": "ig-carousel-planner",
+  "description": "Plan an Instagram carousel slide by slide, up to 10 slides, with a hook slide that opens a loop, value slides that front-load the payoff, and a payoff slide that earns the save and follow. Picks a 2026 carousel formula (listicle, before/after, myth-buster, framework) by goal (saves, shares, follows), drafts each slide's text plus the caption, then publishes the images you supply via Publora. Use to structure a multi-slide carousel. Not for single-image captions (use ig-caption-writer).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\ig-carousel-planner\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-10-23\\ski\\work\\arena-skill-main\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/skills/ig-carousel-planner/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-10-23\\ski\\work\\arena-skill-main\\instagram-skills-main.zip::instagram-skills-main/skills/ig-carousel-planner/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\instagram-skills-main\\.codex-marketplace\\instagram-skills\\skills\\ig-carousel-planner\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\instagram-skills-main\\skills\\ig-carousel-planner\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "d3488d07968e8c031465eaddb9d0b1f1d46371967ab80b797624b5d183994ab4",
+  "tags": [
+    "Social media"
+  ]
+}

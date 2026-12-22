@@ -1,0 +1,25 @@
+{
+  "name": "improve-profitability",
+  "description": "Diagnosticar e priorizar alavancas de lucro em receita, preço, mix, vendas, custos, capacidade e capital empregado. Usar quando margem cai, custos crescem, a empresa precisa melhorar resultado rapidamente ou deseja construir um programa de lucratividade sem destruir valor ao cliente.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\improve-profitability\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\improve-profitability\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\improve-profitability\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\improve-profitability\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\improve-profitability.zip::improve-profitability/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\improve-profitability\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7110f473669625515e400aec2b7283a0b108a2c14d2ca0594df9c93da201cf6e",
+  "tags": []
+}

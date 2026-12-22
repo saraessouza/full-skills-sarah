@@ -1,0 +1,18 @@
+{
+  "name": "agile-coach",
+  "description": "Expert agile coaching: framework selection, maturity assessment, retrospective facilitation, transformation roadmaps. Use when selecting an agile framework, coaching teams, facilitating retrospectives, or designing a transformation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\agile-coach\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\agile-coach\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b0f97a1b40f4ca68b638736020f2eaeb658adca9cc57386cd1179f610a799ba9",
+  "tags": []
+}

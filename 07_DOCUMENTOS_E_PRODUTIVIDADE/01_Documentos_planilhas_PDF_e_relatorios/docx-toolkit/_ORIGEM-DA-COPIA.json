@@ -1,0 +1,18 @@
+{
+  "name": "docx-toolkit",
+  "description": "Audit Microsoft Word (.docx) documents for heading hierarchy, comments, tracked changes, broken cross-references, and style consistency. Use when reviewing a contract draft, preparing a document for handoff, or enforcing a style guide.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\docx-toolkit\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\docx-toolkit\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "eec2b8b69ad1c7d993bbdcd161e4e3a1dbc21a30e4050b9263335dfc18395cd0",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "handoff",
+  "description": "This skill should be used when the user asks to \"write a handoff\", \"hand this off\", \"package this work for someone else\", \"summarize where we are so another person/agent can continue\", or \"create a context doc before I switch off this task\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\handoff\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\handoff\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fb3e036c9d99210dbaee1249941e0d5707c6a9fe217cf1827744db97ccd51b6f",
+  "tags": []
+}

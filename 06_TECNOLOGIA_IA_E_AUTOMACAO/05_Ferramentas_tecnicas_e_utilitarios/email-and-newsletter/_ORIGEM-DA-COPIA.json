@@ -1,0 +1,18 @@
+{
+  "name": "email-and-newsletter",
+  "description": "Email and newsletter strategy for creators and brands — the owned-audience layer that social feeds. Use when someone wants to \"start/grow a newsletter,\" \"build an email list,\" \"turn followers into subscribers,\" \"should I use Substack/beehiiv/LinkedIn,\" \"repurpose my newsletter into social (or vice versa),\" or build the audience layer social can't take away. Runs email (habit) + a web archive (discovery) off the same work and loops content social<->email. Uses the INBOX framework. Reads brand-profile + voice-builder + content-pillars first. WoopSocial does NOT send email — the agent strategizes and drafts, the ESP is external and human-run, WoopSocial publishes only the social side; metrics come from the ESP + GA4, never fabricated; consent + unsubscribe required. Distinct from link-in-bio-and-traffic (capture), cross-platform-repurposing (same-moment), and lead-magnets-and-funnels (the magnet).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\email-and-newsletter\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "5e72075cda6a137db813ac0432450d5a5442a49a7de68e61144707e86a7ed01f",
+  "tags": [
+    "Social media"
+  ]
+}

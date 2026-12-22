@@ -1,0 +1,17 @@
+{
+  "name": "frontend-patterns",
+  "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.",
+  "kind": "Skill",
+  "language": "Chinês tradicional",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-TW/skills/frontend-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês tradicional"
+  ],
+  "fingerprint": "6dbc46ccd8c989c347efb53fecdc8f57543aa8b34f75d32ffe3c674e0120ccb8",
+  "tags": []
+}

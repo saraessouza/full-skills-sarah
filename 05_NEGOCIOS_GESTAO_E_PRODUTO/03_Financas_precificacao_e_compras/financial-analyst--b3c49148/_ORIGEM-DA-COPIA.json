@@ -1,0 +1,18 @@
+{
+  "name": "financial-analyst",
+  "description": "Performs financial ratio analysis, DCF valuation, budget variance analysis, and rolling forecast construction for strategic decision-making",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\financial-analyst\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\financial-analyst\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b3c491480a15328ad837df19ec48a6fb3a1c9c36a4b0f67395b305917db3092e",
+  "tags": []
+}

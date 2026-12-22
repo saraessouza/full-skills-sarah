@@ -1,0 +1,18 @@
+{
+  "name": "internal-narrative",
+  "description": "Build and maintain one coherent company story across employees, investors, customers, candidates, and partners. Use when preparing all-hands meetings, investor updates, board presentations, recruiting narratives, or crisis communications.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\internal-narrative\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\internal-narrative\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e177257cd18a354f9f76b88e53b21f2dafe5e94afa2702a83241ac7f858f18b3",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ngs-bulk-rnaseq-differential-expression",
+  "description": "Run or plan bulk RNA-seq differential-expression analysis from count matrices with replicate, design formula, contrast, batch, normalization, QC plot, and result-table checks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\ngs-analysis\\skills\\ngs-bulk-rnaseq-differential-expression\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "bd4cc77d7fb0920a375cead238547f9ca8a286c13bf7661d9b89a95a4f2cafc4",
+  "tags": []
+}

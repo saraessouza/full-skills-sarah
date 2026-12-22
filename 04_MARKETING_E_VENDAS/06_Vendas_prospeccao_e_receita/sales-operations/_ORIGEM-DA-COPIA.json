@@ -1,0 +1,18 @@
+{
+  "name": "sales-operations",
+  "description": "Sales operations across CRM, analytics, territory planning, and compensation. Use when building pipeline reports, designing territories, setting quotas, creating comp plans, or auditing CRM data quality.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\sales-operations\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\sales-operations\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "46a40f77009fe35d78353af0e301de7ae8de20862368986f25e32d3442869cd5",
+  "tags": []
+}

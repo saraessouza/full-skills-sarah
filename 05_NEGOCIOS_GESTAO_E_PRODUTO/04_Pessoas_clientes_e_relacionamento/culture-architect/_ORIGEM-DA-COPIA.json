@@ -1,0 +1,18 @@
+{
+  "name": "culture-architect",
+  "description": "Build, measure, and evolve company culture as operational behavior, not wall posters. Use when building company values, assessing culture health, designing rituals, creating culture codes, or handling culture clashes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\culture-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\culture-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cc7aa353fd9a2938a9a1342ab57f83cd6abff83e147eb13214d29f9c9f3d60da",
+  "tags": []
+}

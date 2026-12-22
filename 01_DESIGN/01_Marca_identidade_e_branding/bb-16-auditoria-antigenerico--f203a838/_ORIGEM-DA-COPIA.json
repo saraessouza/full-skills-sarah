@@ -1,0 +1,18 @@
+{
+  "name": "bb-16-auditoria-antigenerico",
+  "description": "BB 16 · Auditoria Anti-Genérico — audita textos, declarações e materiais de marca já existentes (site, propósito, missão, valores, posicionamento, tagline, bio, apresentação, brand book, posts, identidade visual) contra os 8 testes anti-genérico, a régua de autenticidade e os critérios do método Business Branding; diagnostica a causa raiz do genérico, reescreve com mecanismo e prova, e diz que informação falta para ficar específico. Use quando pedirem para revisar, avaliar, criticar ou 'dar uma nota' em material de marca, quando algo 'soar genérico', 'soar como IA', 'igual a todo mundo', ou antes de publicar qualquer declaração de marca.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\bb-16-auditoria-antigenerico\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f203a83821d531ceb2e76ade44bec04b89b9a55a1291104ba01f37a72a6ab66a",
+  "tags": [
+    "Design"
+  ]
+}

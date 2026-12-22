@@ -1,0 +1,18 @@
+{
+  "name": "gtm-strategy",
+  "description": "Integrated go-to-market strategy spanning ICP, motion, channels, messaging, success metrics, and launch plan. Use when launching a new product, entering a new segment, or auditing why an existing GTM isn't working.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\gtm-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\gtm-strategy\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f3ba076b0ecd91dad98c2e26a528a94f4d27b2b72c22337d4f2c690b31b29c50",
+  "tags": []
+}

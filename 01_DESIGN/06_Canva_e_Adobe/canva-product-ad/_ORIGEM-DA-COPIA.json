@@ -1,0 +1,19 @@
+{
+  "name": "canva-product-ad",
+  "description": "Create an editable ecommerce product ad in Canva from the user's own product image. Takes product details from a message, a CSV or spreadsheet, a product page URL, or a connected store such as Shopify; uploads the product photo; generates the ad with create-design using the photo as a reference; confirms the product shown in the ad is the same product as the source photo; checks the price and offer against the source; repairs defects; and returns the edit link. Use when the user asks to \"make an ad for this product\", \"create a product ad\", \"turn this product photo into an ad\", \"make ads for these products from my catalogue\", \"promo for our new sneaker / bottle / sofa\", \"sale ad\", \"launch ad\", or wants a shoppable-looking social or marketplace creative built around a product shot, even if they do not name Canva. Handles up to five products per run. Creates a new design; never changes existing ones. Not for filling a tagged brand template (canva-autofill), a printable flyer (canva-create-flyer), other sizes of a finished ad (canva-resize-for-social-media), or a general Instagram post with no product (canva-instagram-post).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "06_Canva_e_Adobe",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\canva\\17.0.4\\skills\\canva-product-ad\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "81771c355b28bd3c8126801cda2e9066c03655cfa451c06f884eb75fb0f7a45a",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "ai-feature-prd",
+  "description": "AI/ML feature PRD scaffolding for the modern AI product manager. Use to extend a standard PRD with AI-specific sections covering model selection, evals, guardrails, failure modes, human-in-the-loop, AI metrics, and cost monitoring.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ai-feature-prd\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ai-feature-prd\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9c4af5101198713497bd8f0cee9ee38760c323f6a1db568b06cfadf440832193",
+  "tags": []
+}

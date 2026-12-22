@@ -1,0 +1,17 @@
+{
+  "name": "postgres-patterns",
+  "description": "PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices.",
+  "kind": "Skill",
+  "language": "Chinês tradicional",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-TW/skills/postgres-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês tradicional"
+  ],
+  "fingerprint": "c387ac3e5c4b4b2f71f5372f1a1d80ca1c91e3bd26e068bf982ffc4e23b5a99d",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "content-audit",
+  "description": "Audit an existing social media account and its content — the retrospective reality-check of what's working and what isn't. Use when someone wants to \"audit my content/account,\" \"what's working and what isn't,\" \"clean up my profile/feed,\" \"I post a lot but it's not working,\" or to triage an existing account before replanning. Produces a keep/kill/refresh triage, maps pillar coverage, catches voice drift, and fixes profile fundamentals — then a quick-wins-vs-long-term roadmap. Uses the AUDIT framework. Reads brand-profile + content-pillars + social-strategy (the plan) and analytics-and-reporting (the data) first. It reads native analytics (WoopSocial has none), scores on signal not vanity, recommends rather than auto-deletes, and never fabricates. Feeds content-recycling, content-pillars, profile-optimization, voice-builder, and social-strategy. Distinct from analytics-and-reporting (ongoing measurement) and competitor-analysis (rivals).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\content-audit\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "8bcbf06ccd645cbd21081c9650e0ebc3a0f4e88e07210d1df465a12f3e72fb56",
+  "tags": [
+    "Social media"
+  ]
+}

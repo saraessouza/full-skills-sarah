@@ -1,0 +1,18 @@
+{
+  "name": "doc-drift-detector",
+  "description": "Detect documentation drift against code changes, score staleness, validate API docs via AST parsing, and audit link integrity. Use when docs fall out of sync with code, preparing releases, running CI doc gates, or auditing doc accuracy.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\doc-drift-detector\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\doc-drift-detector\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0c48740c3a41830878018eaca94ab8b748ea2afe69f51d7225b7fb109da183b5",
+  "tags": []
+}

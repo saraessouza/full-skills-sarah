@@ -1,0 +1,5 @@
+edge-tts>=7.0
+EbookLib>=0.18
+beautifulsoup4>=4.12
+num2words>=0.5.13
+pymupdf>=1.24

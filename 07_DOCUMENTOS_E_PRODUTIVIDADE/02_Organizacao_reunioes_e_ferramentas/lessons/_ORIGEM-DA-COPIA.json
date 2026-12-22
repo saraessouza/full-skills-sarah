@@ -1,0 +1,21 @@
+{
+  "name": "lessons",
+  "description": "Capture and review lessons learned from coding sessions. Use to record insights, read past lessons, and improve over time.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\lessons\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\lessons\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\lessons\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\lessons\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4c4cc1df71986709c86fe52fca9f3c94e8f1140bcf8bb4828906913ba6df8518",
+  "tags": []
+}

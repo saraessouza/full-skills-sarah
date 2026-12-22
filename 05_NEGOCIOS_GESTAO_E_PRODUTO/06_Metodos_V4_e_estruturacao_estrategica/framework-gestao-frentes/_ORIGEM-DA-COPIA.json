@@ -1,0 +1,16 @@
+{
+  "name": "framework-gestao-frentes",
+  "description": "Conduz, por sete etapas confirmadas, a criação de uma nova frente de negócio ou projeto e gera seu planejamento e sua planilha no Finish.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\framework-gestao-frentes\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "251110930128a1a77f8d29b2c07447a69c9e9a8296175b76f47dbe351cd5c3f7",
+  "tags": []
+}

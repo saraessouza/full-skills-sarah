@@ -1,0 +1,4 @@
+interface:
+  display_name: "Definir Estratégia de Pricing"
+  short_description: "Modele preço, margem, markup e elasticidade"
+  default_prompt: "Use $set-pricing-strategy para analisar alternativas de preço e seus impactos financeiros."

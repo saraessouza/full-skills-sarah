@@ -1,0 +1,18 @@
+{
+  "name": "prioritization-frameworks",
+  "description": "Comprehensive prioritization framework expert covering 9 methods with scoring tools and decision guidance for product managers.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\prioritization-frameworks\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\prioritization-frameworks\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "65337eef645b26d87e6c8ecc633c1f6293644d1bdbc30a3f90b414d1bf590aaa",
+  "tags": []
+}

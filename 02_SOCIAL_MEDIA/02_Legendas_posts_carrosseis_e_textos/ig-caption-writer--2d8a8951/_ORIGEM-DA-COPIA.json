@@ -1,0 +1,19 @@
+{
+  "name": "ig-caption-writer",
+  "description": "Draft an Instagram caption with the hook in the first 125 characters, a skimmable body, and one clear CTA, using a 2026 hook formula chosen by goal (saves, shares, comments, follows). Runs the humanizer pass and, on approval, publishes with the image or video you supply via the Publora media flow. Use to caption a single image or a Reel. Not for slide-by-slide carousels (use ig-carousel-planner) or auditing a draft (use ig-humanizer --mode audit).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/skills/ig-caption-writer/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/skills/ig-caption-writer/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "2d8a895110d517230e1ef896d3d129d66c3ffa6d911457e9e7bf4631d748fefe",
+  "tags": [
+    "Social media"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "expo-deployment",
+  "description": "Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\expo\\skills\\expo-deployment\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "9619778b1f33cc932efc2498b4c3e4590dadddacbc3a8a834cf9d87ea8cf51e3",
+  "tags": []
+}

@@ -1,0 +1,22 @@
+{
+  "name": "brand-tagline",
+  "description": "Criar e selecionar taglines memoráveis, claras, distintivas e coerentes com o posicionamento, a personalidade e as provas de uma marca. Usar para slogans, assinaturas, frases de campanha perenes e linhas de posicionamento.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-tagline\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-tagline\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-17329fe317ea465d893d831741d3bf94\\brand-tagline\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b0aa4415034046ea5e46b5a5c4f10b2682dfed13159c20fa93afda785a07c92e",
+  "tags": [
+    "Design"
+  ]
+}

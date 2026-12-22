@@ -1,0 +1,16 @@
+{
+  "name": "android-emulator-qa",
+  "description": "Use when validating Android feature flows in an emulator with adb-driven launch, input, UI-tree inspection, screenshots, and logcat capture.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\test-android-apps\\skills\\android-emulator-qa\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "e866ef7cfcadbabcf79326212f9b864c7fc7927fa1f0b12141adb30c1d0f35fb",
+  "tags": []
+}

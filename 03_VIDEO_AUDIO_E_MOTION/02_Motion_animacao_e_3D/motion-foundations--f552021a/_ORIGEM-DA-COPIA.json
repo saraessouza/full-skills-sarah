@@ -1,0 +1,17 @@
+{
+  "name": "motion-foundations",
+  "description": "日本語翻訳：このファイルは motion-foundations 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/motion-foundations/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "f552021afc07d294138c0f6dd18d067da82e4ef82d779a1fe60a4c67da41848f",
+  "tags": []
+}

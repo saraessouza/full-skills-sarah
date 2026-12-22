@@ -1,0 +1,31 @@
+<div class="page" data-page-type="graphics-grid" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="apps-body">
+      <div class="side-panel">
+        <div>
+          <div class="side-kicker">{{SUBSECTION_NUMBER}} — {{SUBSECTION_TITLE}}</div>
+          <h2 class="side-title">{{GRAPHICS_TITLE}}</h2>
+          <p class="side-description">{{GRAPHICS_DESCRIPTION}}</p>
+        </div>
+      </div>
+
+      <div class="graphics-grid">
+        {{GRAPHICS_CELLS}}
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,17 @@
+{
+  "name": "zoom-virtual-agent-web",
+  "description": "Zoom Virtual Agent SDK for web embeds. Use for campaign or entry ID chat launch, event-driven controls, user context updates, and CSP-safe deployment.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins-backup-1WQlTl\\repo\\plugins\\zoom\\skills\\virtual-agent\\web\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\virtual-agent\\web\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b917e5b09b75423e81b1a7e8c19b7599f2579d8f49843789d13ba5698ff2603a",
+  "tags": []
+}

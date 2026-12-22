@@ -1,0 +1,16 @@
+{
+  "name": "ee-s1-diagnostico-maturidade",
+  "description": "Analisa a maturidade digital do cliente com base em dados V4MOS ou briefing. Gera score por pilar, resumo executivo e prioridades. Use quando o operador disser 'maturidade', 'diagnóstico digital', 'score', ou ao iniciar semana 1.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s1-diagnostico-maturidade\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "56839b15d45916fd744436895f88a55b4cd4f86c162fda5a0a341b4fb04faf0b",
+  "tags": []
+}

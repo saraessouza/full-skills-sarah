@@ -1,0 +1,18 @@
+{
+  "name": "channel-economics",
+  "description": "Channel economics: design and analyze the financial structure of go-to-market channels. Use when picking a channel mix, modeling partner margin or TCO, designing partner tiers and rebates, or analyzing channel conflict.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\channel-economics\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\channel-economics\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4bff3527738af370917462faa7fdcc4b265d604c3cd2805362e604a8f991aa8e",
+  "tags": []
+}

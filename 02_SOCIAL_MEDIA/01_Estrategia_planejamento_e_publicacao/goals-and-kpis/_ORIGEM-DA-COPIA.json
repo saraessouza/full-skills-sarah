@@ -1,0 +1,18 @@
+{
+  "name": "goals-and-kpis",
+  "description": "Set social media goals and KPIs — measurable targets and north-star metrics that aren't vanity numbers. Use when someone wants to \"set social media goals,\" \"define our KPIs,\" \"what should we be aiming for,\" \"what's our north-star metric,\" \"OKRs for social,\" or to turn vague ambitions (\"grow our following,\" \"go viral\") into measurable targets. Builds a cascade: business goal -> SMART objective -> North Star KPI (one per channel by its win condition) -> supporting metrics, with benchmark-set targets and action thresholds. Uses the NORTH framework. Reads brand-profile + social-strategy first. It SETS the targets; analytics-and-reporting MEASURES against them. Targets come from real benchmarks (never fabricated baselines), KPIs must be controllable and non-vanity, and guardrails prevent gaming. Distinct from analytics-and-reporting (measures) and social-strategy (the whole plan).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\goals-and-kpis\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "e5c6bf1a87ace7e3b01de24d53ec4623c6bf382a24ed68ac6724f466f982b2ba",
+  "tags": [
+    "Social media"
+  ]
+}

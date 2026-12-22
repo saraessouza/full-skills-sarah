@@ -1,0 +1,16 @@
+{
+  "name": "narrator",
+  "description": "Activate when the user explicitly names the narrator skill or requests\nproduction-ready narration in either case: (1) numbered takes fitted to fixed\nvideo windows, or (2) one continuous long-form story read in a locked voice\nthat must be measured and retried for timbre or internal pauses. Collect\nmissing text, voice_id, or voice_type after activation; their absence is not a\nreason to skip this workflow. Own pacing, speech-duration gates, retries, and\nready audio delivery; never time-stretch. Do not use for ordinary TTS, \"read\nthis aloud\", an unconstrained voiceover, voice browsing, music, SFX, singing,\ndubbing existing speech, or voice cloning.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\higgsfield\\skills\\narrator\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "05899dbe010794a864e6a931be1c3c3150432eb65c09a9bfbcc5500a3bd60f27",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "aso",
+  "description": "Optimize an app's store listing for maximum visibility and downloads — keyword strategy, title and subtitle optimization, screenshots, preview videos, rating and review management, and A/B testing on the App Store (iOS) and Google Play (Android). Use when the user says \"ASO\", \"app store optimization\", \"optimize my app listing\", \"improve app store ranking\", \"app store keywords\", \"app store screenshots\", \"app store rating\", \"Google Play optimization\", \"app visibility\", \"increase app downloads\", \"app store SEO\", \"app store conversion\", \"my app isn't getting downloads\", or wants to improve how their app appears and converts in the App Store or Google Play.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\aso\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\aso\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "859f9daa3e136af4178ae46163485e4d97866c9d3d75c6bd1edf95225d327fe7",
+  "tags": []
+}

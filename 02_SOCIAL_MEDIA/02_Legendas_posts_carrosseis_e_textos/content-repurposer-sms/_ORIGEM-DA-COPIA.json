@@ -1,0 +1,35 @@
+{
+  "name": "content-repurposer-sms",
+  "description": "When the user wants to turn one piece of content into multiple formats or adapt content across text-first and visual-first platforms (LinkedIn, Twitter/X, Threads, Bluesky, Facebook, Instagram, TikTok, Pinterest, YouTube). Also use when the user mentions 'repurpose,' 'turn this into,' 'adapt this for,' 'cross-post,' 'reformat,' 'blog to social,' 'newsletter to posts,' 'video to posts,' 'YouTube to clips,' 'Reels from a podcast,' or 'get more from this content.' For writing original posts, see post-writer-sms. For threads, see thread-writer-sms. For carousels, see carousel-writer-sms. For visual-first captions, see caption-writer-sms.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\content-repurposer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-repurposer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::content-repurposer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\content-repurposer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\content-repurposer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-repurposer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::content-repurposer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\content-repurposer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-repurposer-sms/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::content-repurposer-sms/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-07-31\\plugin-creator-c-users-dell-codex-4\\work\\skill-install-stage\\social-media-skills-main\\skills\\content-repurposer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\content-repurposer-sms\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\social-media-skills-main.zip::social-media-skills-main/skills/content-repurposer-sms/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::content-repurposer-sms/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5020e4570a5651510276c09be60dacc5aeef03e2a2a4289de978a762ded55a2d",
+  "tags": [
+    "Social media"
+  ]
+}

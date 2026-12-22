@@ -1,0 +1,19 @@
+{
+  "name": "make-interfaces-feel-better",
+  "description": "日本語翻訳：このファイルは make-interfaces-feel-better 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/make-interfaces-feel-better/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "2c73c9b00d852f91fb599de0081c78e72d5c2ab05a370a38f8493af4d8ab6d2a",
+  "tags": [
+    "Design"
+  ]
+}

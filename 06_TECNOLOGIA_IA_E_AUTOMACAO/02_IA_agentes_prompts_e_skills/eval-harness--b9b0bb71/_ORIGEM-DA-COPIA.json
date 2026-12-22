@@ -1,0 +1,17 @@
+{
+  "name": "eval-harness",
+  "description": "Framework formal de evaluación para sesiones de Claude Code que implementa principios de desarrollo orientado a evals (EDD)",
+  "kind": "Skill",
+  "language": "Espanhol",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/es/skills/eval-harness/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Espanhol"
+  ],
+  "fingerprint": "b9b0bb7186f25f96380767cf1883bbe72333ed8604c68cfdb5ae40a2c21677cd",
+  "tags": []
+}

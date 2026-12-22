@@ -1,0 +1,17 @@
+{
+  "name": "documentation-lookup",
+  "description": "通过 Context7 MCP 使用最新的库和框架文档，而非训练数据。当用户提出设置问题、API参考、代码示例或命名框架（例如 React、Next.js、Prisma）时激活。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/documentation-lookup/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "193d6a930941c5d31350929950c6fa7f416769699082ee11bdf1f3a50b6ca790",
+  "tags": []
+}

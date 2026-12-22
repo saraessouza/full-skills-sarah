@@ -1,0 +1,18 @@
+{
+  "name": "founder-coach",
+  "description": "Personal leadership development for founders and first-time CEOs. Use when a founder feels like the bottleneck, struggles to delegate, is burning out, or transitioning from IC to executive.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\founder-coach\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\founder-coach\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "06ae9f044f259de65617a34e3b85fc261530e9604d4bc34d4385a1c357da3fd2",
+  "tags": []
+}

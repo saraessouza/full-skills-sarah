@@ -1,0 +1,20 @@
+{
+  "name": "content-creator",
+  "description": "Create SEO-optimized marketing content with consistent brand voice, using a brand voice analyzer, SEO optimizer, and content frameworks. Use when writing blog posts, creating social content, or analyzing brand voice.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\content-creator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\content-creator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4148b870ab897d55e83b0323e13225d3324c83245cfbfdeb4a9509077d44d78f",
+  "tags": [
+    "Social media"
+  ]
+}

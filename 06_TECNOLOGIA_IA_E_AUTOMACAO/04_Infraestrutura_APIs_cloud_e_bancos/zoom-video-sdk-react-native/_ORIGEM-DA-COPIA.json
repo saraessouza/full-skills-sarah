@@ -1,0 +1,16 @@
+{
+  "name": "zoom-video-sdk-react-native",
+  "description": "Zoom Video SDK for React Native. Use when building custom mobile video session experiences\nwith @zoom/react-native-videosdk, event listeners, helper-based APIs, and backend JWT token flows.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\video-sdk\\react-native\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "f1b72718eda2e9f15b9e43214b130820c162d6191e05d6e991be4bcecc49241b",
+  "tags": []
+}

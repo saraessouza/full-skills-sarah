@@ -1,0 +1,16 @@
+{
+  "name": "reports-pdfs-and-slide-automation",
+  "description": "Lay out and export data-rich reports and documents. Use when the user needs report structure, figure packaging, PDFs, PowerPoint or Google Slides automation, or programmatic insertion of visualizations, UML-like diagrams, or architecture diagrams into documents.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "03_Automacoes_e_integracoes_de_servicos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-web-data-visualization\\skills\\reports-pdfs-and-slide-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "6ff246574d1c6fbd36c58afc806c2cd0e6ee74e4477f2c8c3b380ef1db126de2",
+  "tags": []
+}

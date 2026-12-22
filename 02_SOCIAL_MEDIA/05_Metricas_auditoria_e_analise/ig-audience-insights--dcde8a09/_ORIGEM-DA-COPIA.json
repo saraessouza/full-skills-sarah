@@ -1,0 +1,24 @@
+{
+  "name": "ig-audience-insights",
+  "description": "Read your Instagram niche and profile from real data via Apify, no login. Scan a hashtag for the posts traveling now (likes, comments, owner) to see the format and hook that works. Pull profile stats for any handle, yours or a competitor's: followers, posts, bio, category. Instagram hides who liked or commented on other accounts, so this is discovery plus profiles, not engagers. Triggers on \"what works in my niche\", \"scan the hashtag\", \"competitor stats\". Not for writing captions (use ig-caption-writer).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "05_Metricas_auditoria_e_analise",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\ig-audience-insights\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-10-23\\ski\\work\\arena-skill-main\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/skills/ig-audience-insights/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-10-23\\ski\\work\\arena-skill-main\\instagram-skills-main.zip::instagram-skills-main/skills/ig-audience-insights/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\instagram-skills-main\\.codex-marketplace\\instagram-skills\\skills\\ig-audience-insights\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\instagram-skills-main\\skills\\ig-audience-insights\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "dcde8a095b808d50ad16d55881cc4a27cc2cf17350c751bc7984d7bcdc0343aa",
+  "tags": [
+    "Social media"
+  ]
+}

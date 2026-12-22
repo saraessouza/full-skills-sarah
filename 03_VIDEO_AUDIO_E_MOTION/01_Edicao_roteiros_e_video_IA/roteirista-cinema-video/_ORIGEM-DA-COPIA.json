@@ -1,0 +1,31 @@
+{
+  "name": "roteirista-cinema-video",
+  "description": "Use esta skill sempre que o usuário quiser transformar descrições de cenas em prompts visuais detalhados para IAs generativas de vídeo (Sora, Veo, Runway, Kling, Pika, Luma). Acione sempre que o usuário mencionar \"prompt de vídeo\", \"cena\", \"roteiro\", \"storyboard\", \"Sora\", \"Veo\", \"Runway\", \"gerar vídeo com IA\", ou descrever uma cena cinematográfica que queira visualizar. Também acione quando o usuário quiser manter consistência visual entre múltiplas cenas de um mesmo projeto/curta/filme, ou quando pedir ajuda de um \"diretor\" ou \"roteirista\" para criar prompts. Mesmo que o usuário só descreva uma ação (\"um homem caminhando na chuva\"), assuma que ele quer o prompt cinematográfico completo e use esta skill.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\roteirista-cinema-video\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::roteirista-cinema-video/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\roteirista-cinema-video\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\roteirista-cinema-video\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::roteirista-cinema-video/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\roteirista-cinema-video\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::roteirista-cinema-video/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.agents\\skills\\roteirista-cinema-video\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.claude\\skills\\roteirista-cinema-video\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.codex\\skills\\roteirista-cinema-video\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\roteirista-cinema-video\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::roteirista-cinema-video/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "982332f63fe81cb3428db7b92936d1e42b6918fe643b1b3fd548b0123b67978a",
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "social-media-analyzer",
+  "description": "Social media campaign analysis and performance tracking that calculates engagement rates, ROI, and cross-platform benchmarks. Use for analyzing social performance, calculating engagement rate, or measuring campaign ROI.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "05_Metricas_auditoria_e_analise",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\social-media-analyzer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\social-media-analyzer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6a94b003f02324ec29e8f7dd2fca7dbe85ff22517872b59d3485048be2d4635b",
+  "tags": [
+    "Social media"
+  ]
+}

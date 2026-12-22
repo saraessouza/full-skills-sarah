@@ -1,0 +1,16 @@
+{
+  "name": "synch-hub",
+  "description": "Sincroniza a workspace local com uma pasta de release nova baixada do Google Drive. Faz rsync local→local copiando skills, agents, scripts e templates novos da pasta de release para a workspace ativa, preservando AUTOMATICAMENTE clientes em andamento, credenciais e settings locais. Use SEMPRE que o operador disser \"/synch-hub\", \"sincronizar\", \"atualizar sistema\", \"atualizar skills\", \"puxar versão nova\", \"trazer novidades\", \"baixei a versão nova\", ou perguntar como aplicar uma release nova baixada do Drive. O operador passa o caminho da pasta nova como argumento (ex: \"/synch-hub ~/Downloads/v4-estruturacao-ia-2026-05-15\"). Se não passar, peça.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\synch-hub\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "2d85513a67e95e292959d6b3be1879ab7d0f598bcdc9068073e583ac4c6bf1cf",
+  "tags": []
+}

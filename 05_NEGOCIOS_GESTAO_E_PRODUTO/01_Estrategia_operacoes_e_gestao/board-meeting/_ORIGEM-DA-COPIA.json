@@ -1,0 +1,18 @@
+{
+  "name": "board-meeting",
+  "description": "Multi-agent board meeting protocol running a structured 6-phase deliberation with isolated C-suite contributions to prevent groupthink. Use when making major strategic decisions or resolving cross-functional disagreements.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\board-meeting\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\board-meeting\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ee1271bfc99993025d93e43ea4ee12b2ac83bae698391cffedcac935cb71b995",
+  "tags": []
+}

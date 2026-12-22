@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dimensionar TAM SAM SOM"
+  short_description: "Estime e triangule o tamanho de um mercado"
+  default_prompt: "Use $size-market-tam-sam-som para estimar TAM, SAM e SOM com premissas explícitas."

@@ -1,0 +1,18 @@
+{
+  "name": "campaign-analytics",
+  "description": "Analyzes campaign performance with multi-touch attribution, funnel conversion, and ROI calculation for marketing optimization",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\campaign-analytics\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\campaign-analytics\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8110f0a88dd3fe1b5550d05d3f80e527c00647fc24a0d87fbfb7be84d9f38af4",
+  "tags": []
+}

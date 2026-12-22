@@ -1,0 +1,26 @@
+{
+  "name": "ig-humanizer",
+  "description": "Remove the AI tells readers react to in an Instagram caption or carousel slide: 2026 vocabulary by density, reveal bridges, staccato stacks, stacked triads, performed sincerity, emoji storms; caps em dashes. Includes --mode audit (first-125 hook, length, hashtags, emoji, CTA, media) and --mode profile. Not for beating AI detectors (no edit reliably does). Not for writing from scratch (use ig-caption-writer or ig-carousel-planner). Keywords: humanize, de-AI caption, audit before posting.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\ig-humanizer\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-10-23\\ski\\work\\arena-skill-main\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/skills/ig-humanizer/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-10-23\\ski\\work\\arena-skill-main\\instagram-skills-main.zip::instagram-skills-main/skills/ig-humanizer/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\instagram-skills-main\\.codex-marketplace\\instagram-skills\\skills\\ig-humanizer\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\instagram-skills-main\\skills\\ig-humanizer\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/skills/ig-humanizer/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\instagram-skills-main.zip::instagram-skills-main/skills/ig-humanizer/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "df06a0abc6c06b6ce1cd094642828658cde72b90510966cfab42f8f3ad19080f",
+  "tags": [
+    "Social media"
+  ]
+}

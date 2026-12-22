@@ -1,0 +1,18 @@
+{
+  "name": "product-manager-toolkit",
+  "description": "Product manager toolkit covering RICE prioritization, customer interview analysis, PRDs, and discovery frameworks. Use for feature prioritization, user research synthesis, requirement documentation, or product strategy.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\product-manager-toolkit\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\product-manager-toolkit\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "753cac4f25e18ffe2bab114ac6319fbbfd8bfee0f0f6a5259dd6d66641e234a3",
+  "tags": []
+}

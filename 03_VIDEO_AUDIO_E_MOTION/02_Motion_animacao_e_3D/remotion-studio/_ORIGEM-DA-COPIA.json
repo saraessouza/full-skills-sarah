@@ -1,0 +1,16 @@
+{
+  "name": "remotion-studio",
+  "description": "Preview a Remotion video",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-studio\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "2f11fa3de93e71506c630ae311f979ee77d96bdf614c4d6d6b4d126b8c95b84f",
+  "tags": []
+}

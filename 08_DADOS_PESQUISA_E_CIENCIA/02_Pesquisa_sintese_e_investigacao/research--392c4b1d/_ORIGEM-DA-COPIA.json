@@ -1,0 +1,16 @@
+{
+  "name": "research",
+  "description": "对目标话题进行初步调研，生成调研outline。用于学术调研、benchmark调研、技术选型等场景。",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-zh\\research\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "392c4b1d32cc30df23f793a42ea61d33e156c53b71b07eabea0435ee683e2d25",
+  "tags": []
+}

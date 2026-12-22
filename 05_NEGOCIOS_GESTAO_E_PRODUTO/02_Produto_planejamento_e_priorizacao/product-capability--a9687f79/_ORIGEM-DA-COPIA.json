@@ -1,0 +1,17 @@
+{
+  "name": "product-capability",
+  "description": "日本語翻訳：このファイルは product-capability 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/product-capability/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "a9687f79e20e97a5f4f13d10486ec4f3900cc09cb3430675681baeb9b399959a",
+  "tags": []
+}

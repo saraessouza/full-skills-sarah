@@ -1,0 +1,17 @@
+{
+  "name": "git-workflow",
+  "description": "Gitワークフロー、ブランチ戦略、コミットメッセージ規約、およびプルリクエストプロセス。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/git-workflow/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "e66828174c3d9197dbc5101dca074458eea54b16e4a40759d4ca4ed449590c91",
+  "tags": []
+}

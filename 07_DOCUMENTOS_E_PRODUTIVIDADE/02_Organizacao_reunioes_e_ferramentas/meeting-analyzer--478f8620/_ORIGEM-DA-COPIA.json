@@ -1,0 +1,18 @@
+{
+  "name": "meeting-analyzer",
+  "description": "Turn meeting notes into an accountable register — extract decisions, actions and open questions, flag ownerless items, track follow-through. Use when commitments get dropped or a recurring meeting decides nothing.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills-backup-20261107\\meeting-analyzer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\meeting-analyzer\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "478f8620fcab85a8366742d202b71a5e7eb0e9428a55e7b228c46a58b1c8172f",
+  "tags": []
+}

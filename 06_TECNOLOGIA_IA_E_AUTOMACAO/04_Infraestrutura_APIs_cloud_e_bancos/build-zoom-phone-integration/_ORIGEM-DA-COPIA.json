@@ -1,0 +1,16 @@
+{
+  "name": "build-zoom-phone-integration",
+  "description": "Use when building Phone.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\phone\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "16ecfd690123ebfdb28e2027f3b535a0eacc62b645996dd80d8c97969692ab2e",
+  "tags": []
+}

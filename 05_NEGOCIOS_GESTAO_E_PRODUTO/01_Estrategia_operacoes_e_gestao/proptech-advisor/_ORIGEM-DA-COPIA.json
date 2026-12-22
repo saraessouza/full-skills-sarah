@@ -1,0 +1,18 @@
+{
+  "name": "proptech-advisor",
+  "description": "Strategic advisory for proptech founders on real-estate segments, MLS/brokerage models, licensing, and business models. Use when scoping a proptech idea or when the user mentions proptech, MLS, brokerage, iBuyer, or RESPA.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\proptech-advisor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\proptech-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4397bbb1177b080a748e3fff2063567d524beb2f498c25257f54a0b4bb0792c8",
+  "tags": []
+}

@@ -1,0 +1,25 @@
+{
+  "name": "deliver-dr-x",
+  "description": "Planejar, conduzir e documentar um projeto Destrava Receita Raio-X (DR-X), do onboarding ao diagnóstico causal e cronograma de implementação. Usar para projetos formais de diagnóstico de receita que exijam kickoff, auditorias, árvores lógicas da TOC, definição de mercado, análise das travas e relatório executivo.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\deliver-dr-x\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\deliver-dr-x\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\deliver-dr-x\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\deliver-dr-x\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\deliver-dr-x.zip::deliver-dr-x/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\deliver-dr-x\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "48a931b7b26da2a4b6eb515a06343bc43fdf3cfd30606601b93786a623aa7b36",
+  "tags": []
+}

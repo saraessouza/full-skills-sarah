@@ -1,0 +1,16 @@
+{
+  "name": "beta",
+  "description": "Beta fixture skill. Use when plugin-eval tests need the second bundled skill.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\multi-skill-plugin\\skills\\beta\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "5c07fd58057a45b3349a8eb50165d21da32cdea3bca7308823a8152e2c53cbc2",
+  "tags": []
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Motion dinâmico — exemplo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+<body>
+<!-- falas.js é opcional: gerado por scripts/transcrever.py. Se não existir, os tempos manuais valem. -->
+<script src="falas.js" onerror="window.FALAS=window.FALAS||[]"></script>
+<script src="motion.js"></script>
+<script>
+  // Tela de exemplo (um "print" desenhado em SVG) para mostrar c.imagem
+  const PRINT = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">' +
+    '<rect width="900" height="560" fill="#15110f"/><rect width="900" height="56" fill="#241a15"/>' +
+    '<circle cx="30" cy="28" r="9" fill="#ff5f56"/><circle cx="58" cy="28" r="9" fill="#ffbd2e"/><circle cx="86" cy="28" r="9" fill="#27c93f"/>' +
+    '<rect x="50" y="100" width="420" height="30" rx="8" fill="#ff5a1f"/><rect x="50" y="150" width="760" height="18" rx="8" fill="#3a2b22"/>' +
+    '<rect x="50" y="184" width="680" height="18" rx="8" fill="#3a2b22"/><rect x="50" y="218" width="720" height="18" rx="8" fill="#3a2b22"/>' +
+    '<rect x="50" y="290" width="240" height="190" rx="16" fill="#241a15"/><rect x="330" y="290" width="240" height="190" rx="16" fill="#241a15"/>' +
+    '<rect x="610" y="290" width="240" height="190" rx="16" fill="#ff5a1f" opacity=".85"/></svg>');
+
+  const m = Motion.criar({ largura: 1080, altura: 1920, fps: 30, tema: 'brasa' });
+
+  // Cena 1 (0–3 s): gancho
+  m.cena(0, 3, {}, (c) => {
+    c.icone('camera', { t: 0.1, y: 0.28 });
+    c.texto('Pare de editar\nvídeo na mão', { t: 0.35, y: 0.52, tamanho: 128, destaque: 'mão', falas: window.FALAS });
+    c.pilula('motion em código', { t: 1.5, y: 0.74 });
+  });
+
+  // Cena 2 (3–6 s): câmera vem da direita
+  m.cena(3, 6, { transicao: 'direita' }, (c) => {
+    c.icone('raio', { t: 0.1, y: 0.3 });
+    c.texto('Uma ideia\npor tela', { t: 0.3, y: 0.55, tamanho: 140, destaque: 'ideia', marca: true });
+  });
+
+  // Cena 3 (6–9 s): câmera desce — número + print + botão
+  m.cena(6, 9, { transicao: 'baixo' }, (c) => {
+    c.numero(30, { t: 0.2, y: 0.22, sufixo: ' mil', tamanho: 230, rotulo: 'views em uma semana' });
+    c.imagem(PRINT, { t: 0.6, y: 0.55, largura: 0.82 });
+    c.botao('Quero esse motion', { t: 1.4, y: 0.82, clique: 2.2 });
+  });
+
+  // Cena 4 (9–12 s): câmera sobe — CTA com logo em glitch
+  m.cena(9, 12, { transicao: 'cima' }, (c) => {
+    c.texto('Entre na comunidade', { t: 0.2, y: 0.38, tamanho: 112, destaque: 'comunidade' });
+    c.logo('InsidersAI', { t: 0.9, y: 0.58, glitch: true });
+  });
+
+  m.tocar(); // prévia no navegador (no render, o render.mjs assume)
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "ee-s1-swot",
+  "description": "Gera Matriz SWOT completa e acionável cruzando dados do diagnóstico de maturidade, briefing e concorrência. Use quando o operador disser 'SWOT', 'forças e fraquezas', 'análise estratégica', ou após completar o diagnóstico de maturidade.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s1-swot\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "9f6ba04fc1041b8294e97e5d535c4c03911a6b921efae841d2a1d5d0ffed6457",
+  "tags": []
+}

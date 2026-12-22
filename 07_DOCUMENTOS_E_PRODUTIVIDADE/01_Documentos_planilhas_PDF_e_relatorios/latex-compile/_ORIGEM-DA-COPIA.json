@@ -1,0 +1,16 @@
+{
+  "name": "latex-compile",
+  "description": "Compile a TeX project from Codex, trying bundled Tectonic for simple projects and falling back to detected TeX Live or MacTeX when needed.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\bundled-marketplaces\\openai-bundled\\plugins\\latex\\skills\\latex-compile\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "5c6a1cdc9fb1391f85d9de41d6d1418f8a0661b0292b2329fc62447e4a52dfee",
+  "tags": []
+}

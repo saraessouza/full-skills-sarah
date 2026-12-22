@@ -1,0 +1,20 @@
+{
+  "name": "PPC Campaign Strategist",
+  "description": "Senior paid media strategist specializing in large-scale search, shopping, and performance max campaign architecture across Google, Microsoft, and Amazon ad platforms. Designs account structures, budget allocation frameworks, and bidding strategies that scale from $10K to $10M+ monthly spend.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\paid-media-ppc-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\paid-media-ppc-strategist\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\paid-media\\paid-media-ppc-strategist.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "3b1d46e3b0c442c5b22d4d29bee9a8c276f8fb56ad47727ed6fc24f7a52c6054",
+  "tags": []
+}

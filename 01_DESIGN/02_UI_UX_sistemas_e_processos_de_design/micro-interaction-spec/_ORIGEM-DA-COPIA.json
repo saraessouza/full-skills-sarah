@@ -1,0 +1,33 @@
+{
+  "name": "micro-interaction-spec",
+  "description": "Specify micro-interactions with trigger, rules, feedback, and loop/mode definitions.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\micro-interaction-spec\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::micro-interaction-spec/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\micro-interaction-spec\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\interaction-design\\skills\\micro-interaction-spec\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\micro-interaction-spec\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::micro-interaction-spec/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\interaction-design\\skills\\micro-interaction-spec\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\micro-interaction-spec\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::micro-interaction-spec/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\interaction-design\\skills\\micro-interaction-spec\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\micro-interaction-spec\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::micro-interaction-spec/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e823ad4e11f6ba44219930afa66cbd3fe62cd5df90a186752c46f14cdb9ce13c",
+  "tags": [
+    "Design"
+  ]
+}

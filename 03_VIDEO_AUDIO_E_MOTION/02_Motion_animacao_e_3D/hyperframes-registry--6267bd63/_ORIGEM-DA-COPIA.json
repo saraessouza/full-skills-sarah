@@ -1,0 +1,25 @@
+{
+  "name": "hyperframes-registry",
+  "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.agents\\skills\\hyperframes-registry\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\hyperframes-registry\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\hyperframes-registry\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\skills\\hyperframes-registry\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\skills\\hyperframes-registry\\SKILL.md"
+  ],
+  "states": [
+    "Pasta compartilhada .agents",
+    "Pasta de skills Gemini/Antigravity",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6267bd638e1fa4616b82c5969fbbf52a1cc97120f38604a011a51eef12afdc2b",
+  "tags": [
+    "Social media"
+  ]
+}

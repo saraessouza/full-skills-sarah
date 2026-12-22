@@ -1,0 +1,22 @@
+{
+  "name": "brand-story-framework",
+  "description": "Desenvolvimento do framework de storytelling de uma marca usando a jornada do público como herói e a marca como guia. Use para criar story blocks, narrativa e micro-histórias.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-story-framework\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-story-framework\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-story-framework\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b55979d658e058cd4bd2fe5e691fe432ab51219c722970560c6cef9d7a99a300",
+  "tags": [
+    "Design"
+  ]
+}

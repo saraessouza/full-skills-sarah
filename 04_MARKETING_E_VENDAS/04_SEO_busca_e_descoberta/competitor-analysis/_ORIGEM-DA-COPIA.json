@@ -1,0 +1,17 @@
+{
+  "name": "competitor-analysis",
+  "description": "Analyze one competitor's organic footprint, ranking keywords, content themes, backlinks, and gaps.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/competitor-analysis/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/plugins/openseo/skills/competitor-analysis/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "9ab0dd0cb81aff5cacb11f093e5797aad5931f8f43d396ed7750fb64195896ac",
+  "tags": []
+}

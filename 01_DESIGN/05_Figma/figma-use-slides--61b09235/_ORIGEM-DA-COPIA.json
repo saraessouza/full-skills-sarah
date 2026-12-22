@@ -1,0 +1,18 @@
+{
+  "name": "figma-use-slides",
+  "description": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing Design frames, adding and organizing slides, writing speaker notes, generating artwork, and fixing slide layouts. Load it alongside `figma-use` when calling `use_figma` in Slides.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\figma\\25.0.0\\skills\\figma-use-slides\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "61b09235d7e2f23caaedec4ffb3118892db118277312ae0d9a931a0b692277e5",
+  "tags": [
+    "Design"
+  ]
+}

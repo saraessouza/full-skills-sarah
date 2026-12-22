@@ -1,0 +1,18 @@
+{
+  "name": "site-architecture",
+  "description": "Information architecture, URL hierarchy, internal linking strategy, navigation design, and silo structure for websites. Covers architectural audits, new site planning, crawl equity optimization, and topic cluster mapping.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\site-architecture\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\site-architecture\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fc56a0a79fd1448f7a6dfdce128d05cb098e33a7fb14adc94d8f9c7f3c08ab77",
+  "tags": []
+}

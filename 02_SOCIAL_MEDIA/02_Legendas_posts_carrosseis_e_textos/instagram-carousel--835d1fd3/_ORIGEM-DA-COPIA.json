@@ -1,0 +1,18 @@
+{
+  "name": "instagram-carousel",
+  "description": "Creates high-quality Instagram carousels as swipeable HTML previews with export-ready slides (1080×1350px PNG). Handles the full workflow: brand setup, slide copy, visual design system (colors, fonts, components), HTML generation, and Playwright-based export. Use this skill whenever the user asks to create, design, or generate an Instagram carousel, carrossel, slides para Instagram, or any Instagram multi-image post — even if they don't explicitly say \"carousel\" or \"skill\". Also trigger for requests to \"create a post with multiple slides\", \"fazer carrossel\", or \"exportar slides para o Instagram\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\instagram-carrossel\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "835d1fd3c19c6f4c94b1fcaf650c56f6445e5f06120bf54efb0d99e4df6bf526",
+  "tags": [
+    "Social media"
+  ]
+}

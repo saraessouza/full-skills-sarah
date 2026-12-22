@@ -1,0 +1,19 @@
+{
+  "name": "brand-voice",
+  "description": "从真实的帖子、文章、发布说明、文档或网站文案中构建基于源材料的写作风格档案，然后在内容、外展和社交工作流中重复使用该档案。当用户希望保持声音一致性而不使用通用的AI写作套路时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/brand-voice/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "9779d47a664b89561048b57980e666bdedbc00022c322cd05037091d63dd5033",
+  "tags": [
+    "Design"
+  ]
+}

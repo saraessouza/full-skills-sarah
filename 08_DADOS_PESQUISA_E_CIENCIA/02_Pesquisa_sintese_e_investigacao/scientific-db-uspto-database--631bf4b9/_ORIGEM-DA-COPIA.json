@@ -1,0 +1,17 @@
+{
+  "name": "scientific-db-uspto-database",
+  "description": "公式記録の検索、PatentSearch クエリ、TSDR チェック、譲渡データ、および再現可能な IP 調査ログのための USPTO 特許・商標データワークフロー。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/scientific-db-uspto-database/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "631bf4b9e51e9c89eebe12efac5880c96687678aad78320d2968b9ff699eabba",
+  "tags": []
+}

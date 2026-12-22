@@ -1,0 +1,25 @@
+{
+  "name": "optimize-constraints-and-throughput",
+  "description": "Melhorar o desempenho global de operações, serviços, varejo ou sistemas de receita aplicando Teoria das Restrições, throughput accounting, Drum-Buffer-Rope e reposição orientada por consumo. Usar quando houver gargalos, atrasos, excesso de estoque, falta de disponibilidade, prioridades conflitantes ou eficiência local sem resultado global.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\optimize-constraints-and-throughput\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\optimize-constraints-and-throughput\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\optimize-constraints-and-throughput\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\optimize-constraints-and-throughput\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\optimize-constraints-and-throughput.zip::optimize-constraints-and-throughput/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\optimize-constraints-and-throughput\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "53c1d3616a7b75707846298338d601e1b983366954c64cfe719cc8984eac0980",
+  "tags": []
+}

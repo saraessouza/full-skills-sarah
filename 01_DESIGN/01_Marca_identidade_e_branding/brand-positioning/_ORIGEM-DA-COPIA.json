@@ -1,0 +1,20 @@
+{
+  "name": "brand-positioning",
+  "description": "Define and sharpen a brand's market positioning — where it sits relative to competitors, what it owns, and how it differentiates. Use when the user says \"brand positioning\", \"positioning statement\", \"where do we sit in the market\", \"how are we different\", \"differentiation strategy\", \"positioning map\", \"competitive positioning\", \"what space do we own\", \"brand territory\", \"we're too similar to competitors\", \"help me position this brand\", or wants to find a defensible place in a crowded category.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-positioning\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-positioning\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fd3fab2d606415fe306aa7685399bd217e07c656ecc4583cb9dce31af2ac8792",
+  "tags": [
+    "Design"
+  ]
+}

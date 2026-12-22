@@ -1,0 +1,18 @@
+{
+  "name": "emocao",
+  "description": "Identifica o núcleo emocional de uma mensagem e desenvolve abordagens que mobilizam sem manipulação.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/04-emocao/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "7b98dc9731b70f31de58cef923f5d48b76b450eddd65f8f71d7ae41ca4dc9fbc",
+  "tags": [
+    "Social media"
+  ]
+}

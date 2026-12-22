@@ -1,0 +1,17 @@
+{
+  "name": "quarkus-security",
+  "description": "Quarkus認証、認可、JWT/OIDC、RBAC、入力検証、CSRF、シークレット管理、依存関係セキュリティのセキュリティベストプラクティス。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/quarkus-security/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "5232b2d21f9bedda8138b8818d8888ff8b8a20419c4d1a5448a04a8eb4415433",
+  "tags": []
+}

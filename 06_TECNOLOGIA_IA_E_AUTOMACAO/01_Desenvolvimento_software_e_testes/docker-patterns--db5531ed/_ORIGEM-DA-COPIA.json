@@ -1,0 +1,17 @@
+{
+  "name": "docker-patterns",
+  "description": "用于本地开发的Docker和Docker Compose模式，包括容器安全、网络、卷策略和多服务编排。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/docker-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "db5531eda3f6ede06dc63f89321956a72b3ff7f273832adf015e24efa81d3088",
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "instagram-marketing",
+  "description": "Plan, draft, audit, and publish content for Instagram. Use when the user wants to write a caption with a first-125-char hook, plan a slide-by-slide carousel, reverse-engineer the hook from a viral Reel or carousel, size hashtags the 2026 way, remove AI tells from a caption, or plan a week of Reels and carousels. Instagram requires media on every post, so the skills write the caption and the user supplies the image or video; posts publish via the Publora API draft, upload, schedule flow.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-10-23\\ski\\work\\arena-skill-main\\instagram-skills-main.zip::instagram-skills-main/.codex-marketplace/instagram-skills/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\instagram-skills-main\\.codex-marketplace\\instagram-skills\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local"
+  ],
+  "fingerprint": "06c1e2a37f42f6bd7a69877b9281e3c0bc02bd0a5a3aee8d2e91190f6736dd18",
+  "tags": [
+    "Social media"
+  ]
+}

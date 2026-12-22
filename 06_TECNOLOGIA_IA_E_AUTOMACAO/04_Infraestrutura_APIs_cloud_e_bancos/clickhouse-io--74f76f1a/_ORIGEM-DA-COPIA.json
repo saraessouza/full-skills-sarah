@@ -1,0 +1,17 @@
+{
+  "name": "clickhouse-io",
+  "description": "ClickHouse数据库模式、查询优化、分析以及高性能分析工作负载的数据工程最佳实践。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/clickhouse-io/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "74f76f1a64f2d8219b1cf44df5c15322a7d768a260be6b01e5739f5857c7c539",
+  "tags": []
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aplicar Logical Thinking Process"
+  short_description: "Resolva problemas complexos com árvores lógicas"
+  default_prompt: "Use $solve-with-logical-thinking-process para estruturar causas, conflitos e implementação."

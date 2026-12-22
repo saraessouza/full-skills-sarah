@@ -1,0 +1,20 @@
+{
+  "name": "ee-s2-pesquisa-mercado",
+  "description": "Pesquisa de mercado completa: TAM/SAM/SOM, analise de concorrentes, tendencias, JTBD e diferenciais reais. Use quando o operador disser /ee-s2-pesquisa-mercado ou 'pesquisa de mercado' ou 'analise de concorrentes' ou 'sizing de mercado'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s2-pesquisa-mercado\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s2-pesquisa-mercado\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s2-pesquisa-mercado\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c74dfb47abf07fa43f4cfa594a6bb85dee74cbbd20e9fe2b40a64bc632af9650",
+  "tags": []
+}

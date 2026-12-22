@@ -1,0 +1,20 @@
+{
+  "name": "bb-12-tagline",
+  "description": "BB 12 · Tagline — cria a tagline da marca como destilação da mensagem central e do posicionamento, pelo processo do curso Business Branding (palavras-chave, mapa mental, frases curtas com palavras únicas, 5 tipos: imperativa, descritiva, superlativa, provocativa, específica; os 4 Cs: clara, cativante, concisa, esperta) e o teste do 'meme da marca' do neurobranding. Use quando pedirem tagline, assinatura de marca, slogan institucional, frase de efeito da marca, claim, frase para logo/bio/site, ou quiserem avaliar ou trocar a tagline atual. Diferencia tagline (permanente) de slogan de campanha.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-12-tagline\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-12-tagline\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fb1c8d773ce9d7f3e44e4a5db71c1bc5b64b540a40652c7eae517675da3e3270",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "foundation-models-on-device",
+  "description": "デバイス上基盤モデルの実装パターン、量子化、最適化、およびプライバシーを考慮した推論。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/foundation-models-on-device/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "6d169efa9e16ada6ed64dd015486fc62499c20f4fe827e86aabf98f906e6769e",
+  "tags": []
+}

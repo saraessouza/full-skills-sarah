@@ -1,0 +1,16 @@
+{
+  "name": "remotion-markup",
+  "description": "Content, animation and effects best practices",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-markup\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "cacb57038f99d338dcc9deec686a7d1f24af3dea9a8d9859f7b5c1593f6d4161",
+  "tags": []
+}

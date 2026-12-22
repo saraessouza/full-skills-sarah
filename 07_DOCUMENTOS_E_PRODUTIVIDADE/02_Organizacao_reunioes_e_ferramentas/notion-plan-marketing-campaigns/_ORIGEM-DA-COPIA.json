@@ -1,0 +1,16 @@
+{
+  "name": "notion-plan-marketing-campaigns",
+  "description": "Organize campaign briefs, content ideas, and production work in Notion. Use when planning a marketing campaign, building a content calendar, or tracking content production.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\notion\\3.0.9\\skills\\notion-plan-marketing-campaigns\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "b7cbac2f14f7b1a0934f309cbffa334917e21f258d4fbb3faf4bf4d5aae159ac",
+  "tags": []
+}

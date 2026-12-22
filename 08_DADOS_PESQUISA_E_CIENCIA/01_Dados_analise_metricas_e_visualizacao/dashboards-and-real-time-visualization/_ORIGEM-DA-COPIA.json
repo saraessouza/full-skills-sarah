@@ -1,0 +1,16 @@
+{
+  "name": "dashboards-and-real-time-visualization",
+  "description": "Design dashboards and live visualization systems. Use when the user needs monitoring views, streaming charts, coordinated interactions, downsampling, or performance-aware operational visualization.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-web-data-visualization\\skills\\dashboards-and-real-time-visualization\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "94fa81963ce21c0b73ad8f6029982e94118d0e600e097d496076d714131e35c1",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "llm-trading-agent-security",
+  "description": "具有钱包或交易权限的自主交易代理的安全模式。涵盖提示注入、支出限制、发送前模拟、断路器、MEV保护和密钥处理。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/llm-trading-agent-security/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "323909563be874aafeb20239b7a570a0fa52cd42dbd2a31c1e36900c48dcea03",
+  "tags": []
+}

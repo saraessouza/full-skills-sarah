@@ -1,0 +1,18 @@
+{
+  "name": "skill-router",
+  "description": "This skill should be used when the user has a vague or cross-domain request and asks \"which skill should I use\", \"is there a skill for this\", \"find the right skill\", or \"route this to the best skill\" — it matches an intent against the whole skills library and recommends the best-fit skill(s).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\skill-router\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\skill-router\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "3ba1db3c183d73526c17f200466cb26d0a7d24403a42e606a7ce53f6ecdbe5b3",
+  "tags": []
+}

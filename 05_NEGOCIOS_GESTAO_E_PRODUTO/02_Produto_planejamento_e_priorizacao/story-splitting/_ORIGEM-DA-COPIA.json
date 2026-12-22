@@ -1,0 +1,18 @@
+{
+  "name": "story-splitting",
+  "description": "Vertical-slicing playbook with 9 canonical Lawrence patterns for splitting epics into shippable user stories without losing user value. Use when a story is too big, exceeds cycle time, or fails INVEST-S.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\story-splitting\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\story-splitting\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9855012c9f3dc81a9d13d6fd71e3c8119616960611c6f8b7deba3c83d2faf028",
+  "tags": []
+}

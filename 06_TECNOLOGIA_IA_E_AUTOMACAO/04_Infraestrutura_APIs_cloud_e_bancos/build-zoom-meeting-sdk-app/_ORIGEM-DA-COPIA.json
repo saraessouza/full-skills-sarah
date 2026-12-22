@@ -1,0 +1,16 @@
+{
+  "name": "build-zoom-meeting-sdk-app",
+  "description": "Use when using Meeting SDK.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\meeting-sdk\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "2ed0fa5a5da9e7abe38b82f296e6542192e24a7995f1d78940ef9f22003526ee",
+  "tags": []
+}

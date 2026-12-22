@@ -1,0 +1,18 @@
+{
+  "name": "ee-s3-landing-page",
+  "description": "Cria a landing page de conversão: copy completa seção por seção, geração de código React+Tailwind, e deploy na Vercel. Mix auto + manual. Use quando disser /ee-s3-landing-page ou 'criar LP' ou 'landing page' ou 'página de conversão'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s3-landing-page\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "3d14c1fa037754055cd3a3f75bac307903fc34a76711bba2caf2a1ae46c33207",
+  "tags": [
+    "Design"
+  ]
+}

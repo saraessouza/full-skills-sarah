@@ -1,0 +1,16 @@
+{
+  "name": "shopify-dev",
+  "description": "Search Shopify developer documentation across all APIs. Use only when no API-specific skill applies.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\shopify\\skills\\shopify-dev\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "c62ee7ede902a217a84ae687f4ac6c2563abd628011766162ec0a60dd8b173b9",
+  "tags": []
+}

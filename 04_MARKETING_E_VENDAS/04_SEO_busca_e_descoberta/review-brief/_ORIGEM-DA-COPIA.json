@@ -1,0 +1,16 @@
+{
+  "name": "review-brief",
+  "description": "Produce a scannable review brief for a branch or PR so the maintainer can approve without reading the whole diff. Use when the user asks \"how do I review this\", \"summarize the changes\", \"what should I look at\", or wants to understand a PR in under two minutes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/review-brief/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "13cdf719b13c6773d97a6d09386a052c5f16ffac16feb0640a33255eae93f221",
+  "tags": []
+}

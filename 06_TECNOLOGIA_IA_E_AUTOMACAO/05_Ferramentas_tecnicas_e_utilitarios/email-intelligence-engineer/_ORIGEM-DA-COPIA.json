@@ -1,0 +1,16 @@
+{
+  "name": "Email Intelligence Engineer",
+  "description": "Expert in extracting structured, reasoning-ready data from raw email threads for AI agents and automation systems",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\engineering\\engineering-email-intelligence-engineer.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "89b230cd5f2fec7af1950137018748909101ae2efe678e7aae9c54592ea61e78",
+  "tags": []
+}

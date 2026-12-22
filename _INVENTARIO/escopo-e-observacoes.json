@@ -1,0 +1,53 @@
+{
+  "busca": {
+    "source_occurrences": 8586,
+    "disk_candidates": 6618,
+    "archives_with_skills": 42,
+    "archive_versions": 34,
+    "scan_errors": [
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Ambiente de Impressão'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Ambiente de Rede'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Configurações Locais'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Cookies'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Dados de Aplicativos'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Documents\\\\Meus Vídeos'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Documents\\\\Minhas Imagens'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Documents\\\\Minhas Músicas'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Menu Iniciar'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Meus Documentos'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Modelos'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\Recent'",
+      "[WinError 5] Acesso negado: 'C:\\\\Users\\\\DELL\\\\SendTo'"
+    ],
+    "profile": "C:\\Users\\DELL",
+    "excluded_directories": [
+      ".DS_Store",
+      ".android",
+      ".cache",
+      ".conda",
+      ".docker",
+      ".git",
+      ".mypy_cache",
+      ".pytest_cache",
+      ".venv",
+      ".vscode",
+      "AppData",
+      "Cache",
+      "Code Cache",
+      "GPUCache",
+      "__pycache__",
+      "history",
+      "logs",
+      "memories",
+      "node_modules",
+      "sessions",
+      "venv"
+    ]
+  },
+  "observacoes": [
+    {
+      "source": "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\visualize\\1.0.109\\skills\\visualize\\SKILL.md",
+      "reason": "A versão no cache mudou durante a organização. A cópia usa integralmente a versão local 1.0.89, disponível ao retomar, e sua origem está registrada."
+    }
+  ]
+}

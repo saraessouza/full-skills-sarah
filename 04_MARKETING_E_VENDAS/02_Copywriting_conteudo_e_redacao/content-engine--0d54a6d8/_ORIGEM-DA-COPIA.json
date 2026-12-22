@@ -1,0 +1,19 @@
+{
+  "name": "content-engine",
+  "description": "X、LinkedIn、TikTok、YouTube、ニュースレター、マルチプラットフォームキャンペーンのプラットフォームネイティブなコンテンツシステムを作成します。ソーシャル投稿、スレッド、スクリプト、コンテンツカレンダー、または1つのソースアセットを複数プラットフォームにきれいに適応したい場合に使用します。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/content-engine/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "0d54a6d8f17877e18408c8e916f1b7d869c7ac83db0f293e47f4e9afa9c707f7",
+  "tags": [
+    "Social media"
+  ]
+}

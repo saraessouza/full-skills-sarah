@@ -1,0 +1,21 @@
+{
+  "name": "mcp-spy",
+  "description": "Debug MCP server communication. Use for troubleshooting MCP integrations, viewing traffic, and analyzing latency.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\mcp-spy\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\mcp-spy\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\mcp-spy\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\mcp-spy\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9f14a8ddbb25274b94988cadd3a46b6d5dc5f0026767236835a32b2c3263f121",
+  "tags": []
+}

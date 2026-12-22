@@ -1,0 +1,18 @@
+{
+  "name": "captions-and-clipping",
+  "description": "The long-form-to-Shorts + sound-off captions mini-skill (Opus Clip / CapCut / Submagic). Use when someone wants to \"clip my podcast/webinar/long video into Shorts,\" \"make TikToks/Reels from a YouTube video,\" \"add captions/subtitles to a video,\" \"repurpose long-form into short-form,\" or \"auto-generate clips.\" Tools clip and caption; a human reviews; WoopSocial schedules/publishes. Below the ai-video router; sibling to veo-3, heygen, ai-voiceover. This is the general craft: route OpusClip-specific pipelines (credits, Virality Score, tiers) to opus-clip, hands-on short-form editing to capcut, and the long-form talk edit itself to descript. Export clean (no watermark); disclose AI-edited video.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "03_Audio_voz_musica_e_transcricao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\captions-and-clipping\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "09a730b2df909170baa53a27c78998233ea4d98d5181700a26a64d7b0c3a9580",
+  "tags": [
+    "Social media"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "springboot-security",
+  "description": "Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services.",
+  "kind": "Skill",
+  "language": "tr",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/tr/skills/springboot-security/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: tr"
+  ],
+  "fingerprint": "8ce3a16f36e7cda3531d3cee88887aaf584d99c135f6cf086200ae92e63ed00a",
+  "tags": []
+}

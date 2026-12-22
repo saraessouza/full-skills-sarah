@@ -1,0 +1,33 @@
+{
+  "name": "presentation-deck",
+  "description": "Structure compelling design presentations for stakeholders, reviews, and showcases.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "07_Apresentacoes_e_slides",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\presentation-deck\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::presentation-deck/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\presentation-deck\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\designer-toolkit\\skills\\presentation-deck\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\presentation-deck\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::presentation-deck/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\designer-toolkit\\skills\\presentation-deck\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\presentation-deck\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::presentation-deck/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\designer-skills-main (new)\\designer-skills-main\\designer-toolkit\\skills\\presentation-deck\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\presentation-deck\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::presentation-deck/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fca1f9bd195cd36ed834832977e029653d7a82edaa85a000d5b11c5e46e2b8cc",
+  "tags": [
+    "Design"
+  ]
+}

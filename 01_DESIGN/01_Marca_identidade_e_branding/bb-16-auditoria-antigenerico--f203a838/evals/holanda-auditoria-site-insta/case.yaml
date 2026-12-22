@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: holanda-auditoria-site-insta
+expected_outcome: |
+  An audit of the current site and Instagram copy of Holanda Pães that flags generic and SEO-template passages with the reason, rewrites them using real material from the kickoff, notes what information is still missing, and prioritises fixes.
+context:
+  scaffold_script: place-files.sh

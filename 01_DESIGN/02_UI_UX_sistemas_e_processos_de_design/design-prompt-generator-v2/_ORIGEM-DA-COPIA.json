@@ -1,0 +1,20 @@
+{
+  "name": "design-prompt-generator-v2",
+  "description": "Advanced 7-step hierarchical design prompt generator for AI web development tools (Lovable, Cursor, Bolt). Generates domain-aware, user-journey-based design prompts with emotional design considerations. Triggers on \"디자인 프롬프트\", \"웹 디자인\", \"Lovable 프롬프트\", \"랜딩페이지 만들어줘\", or any AI web builder prompt requests.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design-prompt-generator-v2\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\design-prompt-generator-v2\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "822bec8e62234d0bb23aa146c28ca50dc87e754fc975aa4778353af55805ddab",
+  "tags": [
+    "Design"
+  ]
+}

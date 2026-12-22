@@ -1,0 +1,20 @@
+{
+  "name": "bb-06-concorrencia-diferencial",
+  "description": "BB 06 · Concorrência e Diferencial — faz a auditoria de concorrentes (mensagem, posicionamento, personalidade, identidade, site/UX e avaliações), encontra as lacunas recorrentes do mercado, desenha mapas de posicionamento com eixos fora do óbvio e define 'a única coisa que fazemos diferente', pelo método Business Branding (17 estratégias de diferenciação, Avis 'We try harder', Dollar Shave Club x Gillette). Use quando pedirem análise de concorrência, benchmarking de marca, diferencial competitivo, proposta única, 'como me destacar', 'por que escolher a gente', ou quando a marca parecer igual às outras do setor.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-06-concorrencia-diferencial\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-06-concorrencia-diferencial\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "45f7662286ad928c6dede74cf2e7df6d2914e7ed5cd563e06f3b8475f56fd15d",
+  "tags": [
+    "Design"
+  ]
+}

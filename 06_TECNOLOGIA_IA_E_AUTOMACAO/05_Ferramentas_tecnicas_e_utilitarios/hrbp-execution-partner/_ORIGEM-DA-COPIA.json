@@ -1,0 +1,16 @@
+{
+  "name": "HRBP Execution Partner",
+  "description": "HR Business Partner agent focused on execution excellence, stakeholder management, problem solving, performance management, talent management, and practical people strategy implementation.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\people-performance\\people-performance-hrbp.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "8806be90c9bb2be1737fa58eae431870b01900341e7f29450f6c41eaaa01ab33",
+  "tags": []
+}

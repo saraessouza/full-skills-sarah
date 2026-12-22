@@ -1,0 +1,16 @@
+{
+  "name": "cross-platform-paths",
+  "description": "Critical patterns for cross-platform path handling in this VS Code extension. Windows vs POSIX path bugs are the #1 source of issues. Use this skill when reviewing or writing path-related code.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.antigravity\\extensions\\ms-python.vscode-python-envs-1.20.1-universal\\.github\\skills\\cross-platform-paths\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "fa8674373a6e1af69e7efdf5b479d22d33e73649c44d29cebdd6fd0e437688c4",
+  "tags": []
+}

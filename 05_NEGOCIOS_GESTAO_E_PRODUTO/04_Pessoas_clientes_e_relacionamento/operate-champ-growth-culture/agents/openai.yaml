@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operar Cultura CHAMP GROWTH"
+  short_description: "Traduza valores em comportamentos observáveis"
+  default_prompt: "Use $operate-champ-growth-culture para transformar princípios culturais em práticas de equipe."

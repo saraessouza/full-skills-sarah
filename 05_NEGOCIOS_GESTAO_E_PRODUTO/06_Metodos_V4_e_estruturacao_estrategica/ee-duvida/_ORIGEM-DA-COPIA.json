@@ -1,0 +1,21 @@
+{
+  "name": "ee-duvida",
+  "description": "Responde dúvidas do operador sobre como usar o sistema, o que cada skill faz, como funciona o fluxo, etc. Use quando o operador disser /ee-duvida, 'como funciona', 'o que é', 'pra que serve', 'help'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-duvida\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-duvida\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-duvida\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-duvida\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4b35bfd4a26e2fb62722b35fe7fe00f26163bf74b57b9fbedd681066fd95a49e",
+  "tags": []
+}

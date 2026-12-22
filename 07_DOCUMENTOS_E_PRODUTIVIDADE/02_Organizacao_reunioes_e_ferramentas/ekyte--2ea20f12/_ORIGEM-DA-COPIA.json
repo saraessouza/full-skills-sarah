@@ -1,0 +1,28 @@
+{
+  "name": "ekyte",
+  "description": "Especialista no MCP do Ekyte para gerenciar tarefas, usuarios, workspaces, fases e apontamentos de horas. Use quando o usuario quiser criar tarefa, atualizar fase, completar task, comentar tarefa, listar usuarios/workspaces ou registrar horas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ekyte\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::ekyte/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ekyte\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\ekyte\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::ekyte/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\ekyte\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::ekyte/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\ekyte\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::ekyte/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2ea20f125e123198fba0c2b54f2716aa1b764606a90ba8ff4790019cf015103f",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "nanoclaw-repl",
+  "description": "操作并扩展NanoClaw v2，这是ECC基于claude -p构建的零依赖会话感知REPL。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/nanoclaw-repl/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "93b861967d8507e2a53dd1370f085e8b819b66766c4877966d8dac2c33c7c706",
+  "tags": []
+}

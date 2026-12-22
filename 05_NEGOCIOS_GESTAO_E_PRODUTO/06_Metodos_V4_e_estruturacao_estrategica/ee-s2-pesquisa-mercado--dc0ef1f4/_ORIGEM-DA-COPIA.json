@@ -1,0 +1,16 @@
+{
+  "name": "ee-s2-pesquisa-mercado",
+  "description": "Pesquisa de mercado completa: TAM/SAM/SOM, analise de concorrentes, tendencias, JTBD e diferenciais reais. Use quando o operador disser /ee-s2-pesquisa-mercado ou 'pesquisa de mercado' ou 'analise de concorrentes' ou 'sizing de mercado'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s2-pesquisa-mercado\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "dc0ef1f49f5929d7d243e425f87afc03dce9abf7767d2ddd2f3acb894ed4fe73",
+  "tags": []
+}

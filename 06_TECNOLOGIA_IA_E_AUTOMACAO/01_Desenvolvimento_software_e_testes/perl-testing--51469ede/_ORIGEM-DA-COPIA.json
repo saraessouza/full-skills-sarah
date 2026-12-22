@@ -1,0 +1,17 @@
+{
+  "name": "perl-testing",
+  "description": "日本語翻訳：このファイルは perl-testing 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/perl-testing/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "51469eded30902a2c3de485b9d7d659d72e542ced0c0bd385a562231f0526f18",
+  "tags": []
+}

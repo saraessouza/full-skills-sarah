@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brandbook {{BRAND_NAME}}</title>
+
+<!-- Google Fonts (injetado condicionalmente pelo composer se aplicável) -->
+{{FONTS_LINK}}
+
+<!-- Custom @font-face (injetado se o cliente forneceu fontes locais) -->
+{{FONTS_CUSTOM}}
+
+<!-- Tokens de marca (cores e fontes do cliente) -->
+<link rel="stylesheet" href="assets/tokens.css">
+
+<!-- CSS base do template -->
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="viewer">
+  {{PAGES}}
+</div>
+</body>
+</html>

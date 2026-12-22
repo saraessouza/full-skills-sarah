@@ -1,0 +1,16 @@
+{
+  "name": "research-add-items",
+  "description": "向现有调研outline补充items（调研对象）。",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-zh\\research-add-items\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "cad8f7fa063b3711468622fe057dfd3be2ffea1a794136345bade7f088e26df6",
+  "tags": []
+}

@@ -1,0 +1,25 @@
+{
+  "name": "design-revenue-architecture",
+  "description": "Projetar ou revisar uma arquitetura de receita recorrente integrando monetização, dados, modelo matemático, operação, crescimento e go-to-market. Usar em negócios SaaS, assinatura, consumo ou receita recorrente que precisem escalar aquisição, retenção e expansão com economia unitária sustentável.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design-revenue-architecture\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\design-revenue-architecture\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\design-revenue-architecture\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\design-revenue-architecture\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\design-revenue-architecture.zip::design-revenue-architecture/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\design-revenue-architecture\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8e571053841d875d8ea143f4eb778f86bbdf63182f23d288ddc48e50cfc223cb",
+  "tags": []
+}

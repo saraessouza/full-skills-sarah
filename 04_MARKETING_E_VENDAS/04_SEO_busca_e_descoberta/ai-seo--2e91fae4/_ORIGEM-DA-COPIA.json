@@ -1,0 +1,18 @@
+{
+  "name": "ai-seo",
+  "description": "Optimize content to rank in AI search engines (AI Overviews, Perplexity, ChatGPT) via generative engine optimization (GEO), citability audits, and schema markup. Use when optimizing for AI search, generative search, or LLM visibility.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ai-seo\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ai-seo\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2e91fae41a7aefc7927066e45e65f988996d5aa59f6029b5306dd8c45ff62dc6",
+  "tags": []
+}

@@ -1,0 +1,21 @@
+{
+  "name": "agent-mail",
+  "description": "Inter-agent communication for multi-agent workflows. Use when multiple agents need to coordinate, share information, or reserve resources.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\agent-mail\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\agent-mail\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\agent-mail\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\agent-mail\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e4295649596eb0b6505d020e26ff4df3db3670201a396bd819d0992b8301bcf8",
+  "tags": []
+}

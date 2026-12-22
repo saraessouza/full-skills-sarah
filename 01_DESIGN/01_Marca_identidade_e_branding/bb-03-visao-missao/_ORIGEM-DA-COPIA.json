@@ -1,0 +1,20 @@
+{
+  "name": "bb-03-visao-missao",
+  "description": "BB 03 · Visão e Missão — cria a visão (o futuro ousado, específico e inspirador que a marca persegue) e a missão (o compromisso que ela cumpre todo dia para chegar lá), pelo método Business Branding: linha do tempo agora/5/10/15 anos, aspiração + ideal, compromissos no presente e testes contra frases de parede. Use quando pedirem visão, missão, 'aonde a empresa quer chegar', declaração de missão, plataforma institucional, 'quem somos' para site, ou para revisar missão/visão que parecem genéricas ('ser referência', 'oferecer soluções de qualidade').",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-03-visao-missao\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-03-visao-missao\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7ccc1d2204f03220a31f729d9526121cc4fd6853c613204cb6b9767e46e35060",
+  "tags": [
+    "Design"
+  ]
+}

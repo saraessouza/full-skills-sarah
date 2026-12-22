@@ -1,0 +1,18 @@
+{
+  "name": "bb-01-escavacao-essencia",
+  "description": "BB 01 · Escavação da Essência — extrai a matéria-prima verdadeira de uma marca (histórias, crenças, recusas, rituais, palavras reais de clientes, provas e tensões) por entrevista guiada e/ou mineração de materiais (site, briefing, transcrições de reunião, avaliações, documentos) e monta o dossiê que alimenta todas as outras skills BB. Use sempre que alguém quiser descobrir a essência, o DNA, a alma ou a verdade de uma marca, fazer uma entrevista/imersão/workshop de branding com o dono, analisar materiais de um cliente para começar um projeto de marca, ou quando as declarações de marca estiverem soando genéricas e for preciso voltar à fonte — mesmo que a pessoa não use a palavra 'essência'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-01-escavacao-essencia\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "266fc1504c2258605a5ff8071446a4792064977958a9488b80bf6bf3b867cc18",
+  "tags": [
+    "Design"
+  ]
+}

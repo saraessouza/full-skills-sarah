@@ -1,0 +1,6 @@
+interface:
+  display_name: "Plano de 90 dias e linha editorial"
+  short_description: "Plano de 90 dias e linha editorial"
+  default_prompt: "Use $sm-planejamento para continuar o trabalho deste cliente a partir do Drive e do estado aprovado."
+policy:
+  allow_implicit_invocation: true

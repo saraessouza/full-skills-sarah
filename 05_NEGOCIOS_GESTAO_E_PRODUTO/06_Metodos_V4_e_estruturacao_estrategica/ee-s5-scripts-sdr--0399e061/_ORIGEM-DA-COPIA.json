@@ -1,0 +1,20 @@
+{
+  "name": "ee-s5-scripts-sdr",
+  "description": "Cria scripts completos do SDR IA para WhatsApp: boas-vindas, qualificacao com scoring, fluxo por score, tratamento de objecoes e follow-up. Use quando o operador disser 'scripts sdr', 'script do agente', 'mensagens do sdr', 'fluxo de qualificacao', ou na cauda da Semana 3 (POP 3.7).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s5-scripts-sdr\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s5-scripts-sdr\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s5-scripts-sdr\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0399e061fe8a936033aaec2b95bf0609511b5b5793cfcdd502371c195b1a7c4d",
+  "tags": []
+}

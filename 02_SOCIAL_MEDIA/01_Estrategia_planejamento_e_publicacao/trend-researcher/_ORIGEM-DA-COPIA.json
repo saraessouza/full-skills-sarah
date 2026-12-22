@@ -1,0 +1,18 @@
+{
+  "name": "Trend Researcher",
+  "description": "Expert market intelligence analyst specializing in identifying emerging trends, competitive analysis, and opportunity assessment. Focused on providing actionable insights that drive product strategy and innovation decisions.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\product\\product-trend-researcher.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "88795b9e8e5eddd81ded794f0f373b08fed24c206324a9212ec7aca4fa7684d1",
+  "tags": [
+    "Social media"
+  ]
+}

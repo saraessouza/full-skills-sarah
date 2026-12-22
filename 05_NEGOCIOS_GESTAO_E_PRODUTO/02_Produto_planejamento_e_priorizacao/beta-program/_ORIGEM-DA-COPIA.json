@@ -1,0 +1,18 @@
+{
+  "name": "beta-program",
+  "description": "Closed beta program playbook covering recruitment, success criteria, communication cadence, and beta-to-GA exit gates.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\beta-program\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\beta-program\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8f8766ef86dd8363bbc9554d2f8a78d1a7d94a73bdcc0acd8dda8cf18c89e192",
+  "tags": []
+}

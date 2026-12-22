@@ -1,0 +1,18 @@
+{
+  "name": "subtitles",
+  "description": "Burn timed subtitles onto a finished video or configure Whisper-timed caption\nburning during faceless-video assembly. Takes video/audio generation jobs or a\nlocal finished video, optionally with authored narration text, and returns a\ncaptioned video or the exact backend subtitle configuration.\nTimings always come from Whisper on the video's own audio — never estimated.\nTHREE looks: `paper` (torn cream paper label, handwritten ink), `bold` (UGC\nALL-CAPS, white with black stroke, platform safe zones), `clean` (slim white\nCAPS, no plate, tiny at the bottom — no Pillow needed).\nUse when: adding/burning subtitles or captions to an existing video, restyling\ncaptions, or when a production workflow needs its finished cut subtitled.\nNOT for: generating the video, translating speech, or live/soft subtitle tracks\n(this burns them into the picture).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "03_Audio_voz_musica_e_transcricao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\higgsfield\\skills\\subtitles\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "fbb9a4a07ae4ef07527af410e77ef3354d4c27c4095e81b3e8efa46040c87e06",
+  "tags": [
+    "Social media"
+  ]
+}

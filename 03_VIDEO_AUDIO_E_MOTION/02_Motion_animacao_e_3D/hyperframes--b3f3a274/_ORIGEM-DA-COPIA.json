@@ -1,0 +1,25 @@
+{
+  "name": "hyperframes",
+  "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.agents\\skills\\hyperframes\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\hyperframes\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\hyperframes\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\skills\\hyperframes\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\skills\\hyperframes\\SKILL.md"
+  ],
+  "states": [
+    "Pasta compartilhada .agents",
+    "Pasta de skills Gemini/Antigravity",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b3f3a2749a75f727b9d7f56483f84578d6dda0b9aecd8a302f31f69ff776568a",
+  "tags": [
+    "Social media"
+  ]
+}

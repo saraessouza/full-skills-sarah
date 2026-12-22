@@ -1,0 +1,17 @@
+{
+  "name": "healthcare-emr-patterns",
+  "description": "医疗应用中EMR/EHR的开发模式。临床安全、就诊工作流程、处方生成、临床决策支持集成以及以可访问性为先的医疗数据录入用户界面。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/healthcare-emr-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "c5f45052282c748254be911162836c6cf165ba9a877864ce36b958edad1cd1a3",
+  "tags": []
+}

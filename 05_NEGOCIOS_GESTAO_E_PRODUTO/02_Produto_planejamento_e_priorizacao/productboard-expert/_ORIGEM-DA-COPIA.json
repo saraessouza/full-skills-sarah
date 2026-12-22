@@ -1,0 +1,18 @@
+{
+  "name": "productboard-expert",
+  "description": "Productboard expert for workspace setup, Insight-to-Feature triage, Driver scoring, Releases, Roadmap views, and REST API automation. Use for Productboard administration, prioritization workflows, and programmatic API operations.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\productboard-expert\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\productboard-expert\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f4d15ffa6c9a8e837b5139819143f96becc0ff4d7a10686ffbd038ba48f24167",
+  "tags": []
+}

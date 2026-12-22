@@ -1,0 +1,18 @@
+{
+  "name": "ai-voiceover",
+  "description": "The AI narration / voiceover mini-skill (ElevenLabs-led). Use when someone wants an \"AI voiceover,\" \"narration,\" \"text-to-speech for a video,\" \"voice for my Reel/Short/explainer,\" \"clone my voice,\" or to \"dub a video into other languages.\" Picks the voice and model, writes for the ear, and directs the delivery; ElevenLabs generates the audio, the human mixes/reviews, WoopSocial schedules/publishes. Sits below the ai-video router, sibling to veo-3 and heygen. Consented voices only; disclose AI voice in ads/political.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "03_Audio_voz_musica_e_transcricao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ai-voiceover\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "e0e894234b4f45c1cda02a8c5b189a56a2eb579d496bac610a4d909523eabc89",
+  "tags": [
+    "Social media"
+  ]
+}

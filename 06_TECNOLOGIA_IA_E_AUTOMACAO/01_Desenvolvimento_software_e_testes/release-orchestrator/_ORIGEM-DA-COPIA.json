@@ -1,0 +1,18 @@
+{
+  "name": "release-orchestrator",
+  "description": "Orchestrate end-to-end release pipelines. Use when running pre-release validation, generating changelogs, bumping semantic versions, scoring deployment readiness, or gating releases with secret scanning and GO/NO-GO checks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\release-orchestrator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\release-orchestrator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f736a40cf2246a85cf4bc1f6e61f862932b07684c7103dc273b157373efd807c",
+  "tags": []
+}

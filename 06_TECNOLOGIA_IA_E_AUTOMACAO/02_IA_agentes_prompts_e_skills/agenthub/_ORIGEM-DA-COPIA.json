@@ -1,0 +1,18 @@
+{
+  "name": "agenthub",
+  "description": "Multi-agent DAG orchestration for workflows where AI agents collaborate via dependency graphs, covering agent spawning, output merging, and quality evaluation. Use when a task needs multiple specialized agents or to parallelize AI work.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\agenthub\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\agenthub\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "45f0c9043710664554d1ca358fa6a24d66209da7f97d1ccde64d9065f0a2e7ba",
+  "tags": []
+}

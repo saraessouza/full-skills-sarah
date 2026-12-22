@@ -1,0 +1,17 @@
+{
+  "name": "ralphinho-rfc-pipeline",
+  "description": "RFC駆動の複数エージェントDAG実行パターン、品質ゲート、マージキュー、ワークユニットオーケストレーション。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/ralphinho-rfc-pipeline/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "855619fa51aaed5b95c0256305f0a1c6d291ad39ca757bd2cb3692d047be56cd",
+  "tags": []
+}

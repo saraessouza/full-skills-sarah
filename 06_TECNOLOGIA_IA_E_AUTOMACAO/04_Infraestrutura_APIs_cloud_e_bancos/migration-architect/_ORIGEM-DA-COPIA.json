@@ -1,0 +1,18 @@
+{
+  "name": "migration-architect",
+  "description": "Plans zero-downtime migrations with compatibility validation, rollback strategies, and phased execution plans. Use when migrating databases, APIs, infrastructure, or services between platforms or versions.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\migration-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\migration-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2907ed60655309ecfb8b22f18093783228302b4d2671150dc19834c1d3ee145e",
+  "tags": []
+}

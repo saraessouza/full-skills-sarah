@@ -1,0 +1,18 @@
+{
+  "name": "mediation-analysis",
+  "description": "Dispute analysis and mediation preparation framework. Use when preparing for mediation, analyzing disputes, calculating settlement ranges, mapping party interests, or developing negotiation strategy.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\mediation-analysis\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\mediation-analysis\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "3882fa3c6992fa82a373164a48c101dee2d714f5ee0a7d4e47ca95d38e6f18a9",
+  "tags": []
+}

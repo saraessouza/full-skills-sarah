@@ -1,0 +1,17 @@
+{
+  "name": "research-add-fields",
+  "description": "Add field definitions to existing research outline.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-codex-en\\research-add-fields\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-codex-zh\\research-add-fields\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "68eeaa85851d7161d16231afff12085a8f44bdb17bc06a52258333b8e0b5b7f9",
+  "tags": []
+}

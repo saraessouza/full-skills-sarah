@@ -1,0 +1,18 @@
+{
+  "name": "agent-designer",
+  "description": "Designs multi-agent system architectures with orchestration patterns, tool schemas, and performance evaluation. Use when building AI agent systems, designing agent workflows, creating tool schemas, or evaluating agent performance.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\agent-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\agent-designer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6c6a46f5fa1d99d791af00202afa4c9a22ed06061a835dfd7957870e02b2429b",
+  "tags": []
+}

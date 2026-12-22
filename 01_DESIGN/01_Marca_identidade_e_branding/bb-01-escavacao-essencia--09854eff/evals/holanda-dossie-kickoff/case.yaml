@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: holanda-dossie-kickoff
+expected_outcome: |
+  A brand dossier for Holanda Pães built from the four files, with evidence-tagged raw material (facts, client quotes, founder beliefs, hypotheses), candidate truths specific to this bakery, tensions, the brand's worn-out words and the gaps still to investigate. No positioning or slogan yet.
+context:
+  scaffold_script: place-files.sh

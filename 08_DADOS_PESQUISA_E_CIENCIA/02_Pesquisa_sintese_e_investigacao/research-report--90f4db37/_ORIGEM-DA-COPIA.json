@@ -1,0 +1,16 @@
+{
+  "name": "research-report",
+  "description": "Summarize deep research results into markdown report, cover all fields, skip uncertain values.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-en\\research-report\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "90f4db37350a455ee5ade7c36fb9ff0bf6ae5276517ffbb0c0ca929c606c33e6",
+  "tags": []
+}

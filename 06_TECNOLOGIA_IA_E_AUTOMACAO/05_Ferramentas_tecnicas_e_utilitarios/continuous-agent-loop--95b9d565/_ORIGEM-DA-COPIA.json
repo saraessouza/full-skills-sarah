@@ -1,0 +1,17 @@
+{
+  "name": "continuous-agent-loop",
+  "description": "品質ゲート、評価、リカバリーコントロールを備えた継続的な自律エージェントループのパターン。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/continuous-agent-loop/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "95b9d5653c15fe956e7f06f713d27b32a1b2f737f69d5d59d8dcd73f0acb9d76",
+  "tags": []
+}

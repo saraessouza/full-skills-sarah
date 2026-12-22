@@ -1,0 +1,18 @@
+{
+  "name": "dossier",
+  "description": "Structured intelligence dossiers on companies, people, markets, or domains, with source triangulation and fact/inference discipline. Use when preparing a deal-prep dossier, executive briefing, or due-diligence overview.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\dossier\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\dossier\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f7aac6c9e26d5e83956c9269a423f31a5c8aade3a36ea98caf7ca77d2fc5afc1",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "a11y-audit",
+  "description": "This skill should be used when the user asks to \"check accessibility\", \"audit WCAG compliance\", \"scan HTML for a11y issues\", \"check color contrast\", or \"find accessibility violations in web pages\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\a11y-audit\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "c4e909021037e48e40f85684a6742499fdcf94457980b46a02f4ce767ec00a98",
+  "tags": [
+    "Design"
+  ]
+}

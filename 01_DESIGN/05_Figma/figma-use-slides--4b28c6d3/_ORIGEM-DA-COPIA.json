@@ -1,0 +1,20 @@
+{
+  "name": "figma-use-slides",
+  "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has foundational context for using the use_figma tool.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\figma-use-slides\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\figma-use-slides\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4b28c6d302da3ac090d98fc5f7f2954b19b64da0ca7dfd9c6de86c6d0cf740d8",
+  "tags": [
+    "Design"
+  ]
+}

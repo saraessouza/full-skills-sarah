@@ -1,0 +1,16 @@
+{
+  "name": "zoom-cobrowse-sdk",
+  "description": "Use when using Cobrowse.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\cobrowse-sdk\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "198b94d083eb9dad9132c13710c79a74fd96305daa24e2f00598d6b5ba2d4c8c",
+  "tags": []
+}

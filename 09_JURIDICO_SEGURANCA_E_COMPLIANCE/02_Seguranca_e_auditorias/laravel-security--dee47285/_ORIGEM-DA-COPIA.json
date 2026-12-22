@@ -1,0 +1,17 @@
+{
+  "name": "laravel-security",
+  "description": "Buenas prácticas de seguridad en Laravel para autenticación/autorización, validación, CSRF, asignación masiva, subida de archivos, secretos, limitación de velocidad y despliegue seguro.",
+  "kind": "Skill",
+  "language": "Espanhol",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/es/skills/laravel-security/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Espanhol"
+  ],
+  "fingerprint": "dee47285aa461d0529e9f163f1347adbb7c18bd663453c8c0bb35b6eb7c174be",
+  "tags": []
+}

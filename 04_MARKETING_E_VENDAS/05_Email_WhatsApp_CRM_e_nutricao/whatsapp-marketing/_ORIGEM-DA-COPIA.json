@@ -1,0 +1,18 @@
+{
+  "name": "whatsapp-marketing",
+  "description": "Build a WhatsApp marketing strategy — WhatsApp Business setup, broadcast campaigns, automated flows, customer service, drip sequences, and conversational marketing. Use when the user says \"WhatsApp marketing\", \"WhatsApp Business\", \"WhatsApp campaigns\", \"WhatsApp broadcasts\", \"WhatsApp automation\", \"WhatsApp drip\", \"market on WhatsApp\", \"WhatsApp for business\", \"WhatsApp chatbot\", \"WhatsApp customer service\", \"WhatsApp API\", \"messaging marketing India\", or wants to use WhatsApp as a marketing and customer communication channel. Especially relevant for brands in India, the Middle East, Southeast Asia, Brazil, and Africa.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "05_Email_WhatsApp_CRM_e_nutricao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\whatsapp-marketing\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\whatsapp-marketing\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "163a5ef4afdbb7b49523aecef4380f76b80a0201895724f4540cff6980fbfaea",
+  "tags": []
+}

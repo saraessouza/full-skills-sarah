@@ -1,0 +1,17 @@
+{
+  "name": "agent-harness-construction",
+  "description": "设计和优化AI代理的动作空间、工具定义和观察格式，以提高完成率。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/agent-harness-construction/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "5f35d7d8a79b2cf24468ed96af3e4c622bf76744cc801f9d06665db303767145",
+  "tags": []
+}

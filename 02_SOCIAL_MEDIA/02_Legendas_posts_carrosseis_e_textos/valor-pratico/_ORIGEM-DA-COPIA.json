@@ -1,0 +1,18 @@
+{
+  "name": "valor-pratico",
+  "description": "Transforma conhecimento da marca em conteúdo útil, específico, acionável e fácil de encaminhar.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/06-valor-pratico/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "2f6c5e1065441fb4f19767d3d71db341252d76349a310785f78e04ed6c713607",
+  "tags": [
+    "Social media"
+  ]
+}

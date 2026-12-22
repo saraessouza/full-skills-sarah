@@ -1,0 +1,18 @@
+{
+  "name": "caption-writer",
+  "description": "Use to write platform-native social media captions (post copy) in the brand's voice — the words that accompany a post on Instagram, LinkedIn, TikTok, Facebook, X/Twitter, Threads, Pinterest, YouTube, or Bluesky. Run when the user says \"write a caption,\" \"caption this,\" \"post copy,\" \"write the copy for this photo/video/Reel,\" \"IG caption,\" \"what should I write for this post,\" or needs the words to go with a visual. Reads brand-profile and voice first so captions sound like the brand, not generic AI. For long-form LinkedIn thought-leadership posts use linkedin-post-writer; for X/Threads multi-post threads use thread-writer; for video scripts use the video skills. This skill writes the caption itself.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\caption-writer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "80f86ed072a72c813b0e9d7052b616b057eaad9d0ebc0087e56f70247985a21a",
+  "tags": [
+    "Social media"
+  ]
+}

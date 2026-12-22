@@ -1,0 +1,22 @@
+{
+  "name": "brand-name-worksheet",
+  "description": "Desenvolvimento e avaliação de nomes de marca com base no Brand Name Worksheet. Use para extrair palavras-chave e criar soluções de nome relevantes, memoráveis e registráveis.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-name-worksheet\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-name-worksheet\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-name-worksheet\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c32d78ddedb3ac8d429a9552c44df777a332127a5775df487c1aa8c56cac6155",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "grammar-of-graphics-and-declarative-visualization",
+  "description": "Build data visualizations with declarative grammars. Use when the user needs Vega-Lite, Vega, Observable Plot, or grammar-of-graphics reasoning, especially for tabular charts that do not require bespoke rendering.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\build-web-data-visualization\\skills\\grammar-of-graphics-and-declarative-visualization\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "06d5a1e634a4b721b963b79c41f106d5fb88f5505cdbd82b83b1fd3f0cef9b54",
+  "tags": []
+}

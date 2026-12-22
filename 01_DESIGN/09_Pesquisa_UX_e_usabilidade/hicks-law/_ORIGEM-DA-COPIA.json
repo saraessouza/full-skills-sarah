@@ -1,0 +1,30 @@
+{
+  "name": "hicks-law",
+  "description": "Apply Hick's Law to reduce decision time by limiting the number of simultaneous choices presented to users.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\hicks-law\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::hicks-law/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\hicks-law\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\hicks-law\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::hicks-law/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\hicks-law\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::hicks-law/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\hicks-law\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::hicks-law/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1066409ccd07439c9d33d1b0e144096f596921a82e94a3ccd80f4cfd49619486",
+  "tags": [
+    "Design"
+  ]
+}

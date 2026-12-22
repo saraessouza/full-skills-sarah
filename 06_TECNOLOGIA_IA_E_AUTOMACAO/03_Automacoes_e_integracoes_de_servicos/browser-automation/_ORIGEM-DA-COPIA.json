@@ -1,0 +1,18 @@
+{
+  "name": "browser-automation",
+  "description": "This skill should be used when the user asks to \"build web automation scripts\", \"check browser automation for detection\", \"generate web scraping code\", \"create form filling automation\", or \"build anti-detection browser scripts\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "03_Automacoes_e_integracoes_de_servicos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\browser-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\browser-automation\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8c709ed76df7ae307c023284f707b89f233c2dd51751e9656e8f5f046b394ebc",
+  "tags": []
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gerenciar Projetos por Corrente Crítica"
+  short_description: "Planeje projetos, buffers, recursos e portfólio"
+  default_prompt: "Use $manage-projects-with-critical-chain para planejar e controlar este projeto com CCPM."

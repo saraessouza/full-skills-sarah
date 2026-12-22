@@ -1,0 +1,21 @@
+{
+  "name": "tmux",
+  "description": "Manage tmux sessions for background processes. Use to run long-running commands, manage multiple terminals, and capture output from background processes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\tmux\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\tmux\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\tmux\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\tmux\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1972d1994ee9ae4d4d5948c107f54d4ae9b8c421bdd091f05aed5805ec64dd44",
+  "tags": []
+}

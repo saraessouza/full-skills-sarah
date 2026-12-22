@@ -1,0 +1,18 @@
+{
+  "name": "google-docs",
+  "description": "Prompt- and template-complete Google Docs creation and editing with explicit-instruction-authoritative structural preservation, including semantic roles, relationships, comparison dimensions, and instructed extensions; full-topology native-copy routing; source-grounded per-tab adaptation for past/example references; style-preserving hyperlink and table edits; canonical smart-chip-first authoring for dates and relevant supported people or Google resources; a file-backed advisory trusted read before existing-document writes; automatic protected-control awareness; direct connector APIs by default; DOCX-first import only when no supplied Google Doc template/reference constrains the output; and checked-in code mode only for exact native dropdown mutation. Use when Codex must create, edit, fill, adapt, redesign, or verify Google Docs without overriding explicit user/template instructions, adding unrequested document scope, or carrying stale reference facts into a new deliverable.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\google-drive\\skills\\google-docs\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated\\google-drive\\0722921d\\skills\\google-docs\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida",
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "fb549478cc9d12d657e0d17e736d5cee8f001623cd7263b50c1548828d9c9f3f",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "remotion-video-creation",
+  "description": "Remotion のベストプラクティス - React で動画を作成する。3D、アニメーション、音声、字幕、チャート、トランジションなどをカバーするドメイン固有の29のルール。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/remotion-video-creation/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "01e641e32706b1a295ded68bce06ac620044bdaea5a05bb6569f476ebd173373",
+  "tags": []
+}

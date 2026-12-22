@@ -1,0 +1,18 @@
+{
+  "name": "url-to-code",
+  "description": "Clone a live URL as a runnable frontend-only local app.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\product-design\\0.1.56\\skills\\url-to-code\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "1f6a76139bddba6e80b5d93867d4a24e34ab15ba1964a365623b8c480b5b1fa5",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "google-workspace-ops",
+  "description": "将 Google 云端硬盘、文档、表格和幻灯片作为一个工作流界面来操作，用于处理计划、追踪器、演示文稿和共享文档。当用户需要查找、总结、编辑、迁移或清理 Google Workspace 资产，而无需使用原始工具调用时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/google-workspace-ops/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "aa6683b2c1d458ef81abad31419e6986a38d9577d458e2c79eea0517d45809d4",
+  "tags": []
+}

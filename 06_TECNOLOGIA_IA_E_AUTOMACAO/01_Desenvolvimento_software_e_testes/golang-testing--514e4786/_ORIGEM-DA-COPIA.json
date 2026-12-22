@@ -1,0 +1,17 @@
+{
+  "name": "golang-testing",
+  "description": "テスト駆動開発とGoコードの高品質を保証するための包括的なテスト戦略。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/golang-testing/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "514e47866d5ad58deb6e6b30a019471f3b4a0dcef73247ae9c4e0274f5bf7f59",
+  "tags": []
+}

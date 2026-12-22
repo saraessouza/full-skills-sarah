@@ -1,0 +1,20 @@
+{
+  "name": "signup-flow-cro",
+  "description": "Signup and registration flow optimization covering SSO strategy, progressive profiling, field reduction, multi-step flow design, authentication UX, post-submit experience, and mobile registration patterns.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\signup-flow-cro\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\signup-flow-cro\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5aa142ec5a1f7c3b0e86df4c0b752d83073e51225846b9704537473b9fc26590",
+  "tags": [
+    "Design"
+  ]
+}

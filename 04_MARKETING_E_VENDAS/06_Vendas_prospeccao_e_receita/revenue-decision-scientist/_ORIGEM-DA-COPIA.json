@@ -1,0 +1,16 @@
+{
+  "name": "Revenue Decision Scientist",
+  "description": "Critical statistical decision scientist for revenue systems, combining statistics, probability, causal reasoning, forecasting, experimentation, machine learning, and executive decision support.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\specialized\\specialized-revenue-decision-scientist.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "927b2f02f2afb694f3eaf357acd268beea107ad0540da656e50d802287d34baf",
+  "tags": []
+}

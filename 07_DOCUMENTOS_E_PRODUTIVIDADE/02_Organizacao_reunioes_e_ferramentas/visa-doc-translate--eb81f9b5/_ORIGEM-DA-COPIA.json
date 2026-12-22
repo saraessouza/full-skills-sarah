@@ -1,0 +1,17 @@
+{
+  "name": "visa-doc-translate",
+  "description": "ビザ申請書類（画像）を英語に翻訳し、原文と翻訳を含むバイリンガルPDFを作成する",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/visa-doc-translate/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "eb81f9b582e4d6c6216903ce9a4f858f720184d2f571df501f31699e9f689f09",
+  "tags": []
+}

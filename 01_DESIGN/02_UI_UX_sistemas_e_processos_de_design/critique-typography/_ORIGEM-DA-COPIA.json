@@ -1,0 +1,30 @@
+{
+  "name": "critique-typography",
+  "description": "Critique a screen's typography — scale usage, readability, consistency, and token compliance.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\critique-typography\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::critique-typography/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\critique-typography\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\critique-typography\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::critique-typography/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\critique-typography\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::critique-typography/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\critique-typography\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::critique-typography/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "141be5ffe58ee7cdf421aa88e65adb39137ed0466e01f442331cd867914bd7d1",
+  "tags": [
+    "Design"
+  ]
+}

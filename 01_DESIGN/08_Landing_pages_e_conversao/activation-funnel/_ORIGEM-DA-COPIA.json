@@ -1,0 +1,20 @@
+{
+  "name": "activation-funnel",
+  "description": "Design and analyze activation funnels (AARRR / AAARRR Pirate Metrics) with conversion + drop-off math, bottleneck detection, and Mermaid funnel diagrams. Includes a stdlib Python tool that emits all 6 shared PM output formats.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\activation-funnel\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\activation-funnel\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "77423cb361ebfa5f046e2a953bf247e71654842088b202f820e41a7e830ac3a1",
+  "tags": [
+    "Design"
+  ]
+}

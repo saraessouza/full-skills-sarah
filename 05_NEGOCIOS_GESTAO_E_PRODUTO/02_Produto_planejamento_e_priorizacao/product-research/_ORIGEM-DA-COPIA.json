@@ -1,0 +1,18 @@
+{
+  "name": "product-research",
+  "description": "Continuous product discovery research operations — picking the method that fits the question, recruiting and screening participants, building interview guides, and scoring evidence into insights. Use when planning or running discovery.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\product-research\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\product-research\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "71930b3f8860a7f8f1d5da4b85a70407caf85d1c49494295175d895041833860",
+  "tags": []
+}

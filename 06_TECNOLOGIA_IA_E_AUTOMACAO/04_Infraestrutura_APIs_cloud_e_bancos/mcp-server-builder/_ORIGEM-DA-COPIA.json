@@ -1,0 +1,18 @@
+{
+  "name": "mcp-server-builder",
+  "description": "Build MCP (Model Context Protocol) servers with tool definitions, resource providers, prompt templates, and transports. Use when exposing APIs to AI agents, building tool servers, converting OpenAPI to MCP, or creating MCP integrations.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\mcp-server-builder\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\mcp-server-builder\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "dfed369034bbd1bb5f737e60768333d0b334789336f0dbdba51b98b8aec9c8ca",
+  "tags": []
+}

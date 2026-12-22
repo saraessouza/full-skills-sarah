@@ -1,0 +1,18 @@
+{
+  "name": "coo-advisor",
+  "description": "Operations leadership advisor on business operations, process optimization, and scaling infrastructure. Use when designing operational processes, planning headcount capacity, optimizing vendors, or scaling operations.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\coo-advisor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\coo-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "764ab0fb00de45a4bfc3f688c973b3093b1bfffe1eaa718ecaa2b7649a0ff9fa",
+  "tags": []
+}

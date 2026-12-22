@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planejar Estratégia de Social Media"
+  short_description: "Conecte conteúdo, comunidade, mídia e métricas"
+  default_prompt: "Use $plan-social-media-strategy para criar uma estratégia de redes sociais orientada a negócio."

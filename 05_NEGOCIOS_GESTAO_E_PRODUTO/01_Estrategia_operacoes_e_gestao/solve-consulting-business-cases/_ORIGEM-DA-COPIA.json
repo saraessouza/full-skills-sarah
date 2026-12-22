@@ -1,0 +1,25 @@
+{
+  "name": "solve-consulting-business-cases",
+  "description": "Resolver problemas e cases de negócio com estrutura orientada por hipóteses, Issue Trees MECE, análise quantitativa e síntese executiva. Usar em cases de lucratividade, crescimento, entrada em mercado, investimento, M&A, operações, portfólio ou preparação para case interviews.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\solve-consulting-business-cases\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\solve-consulting-business-cases\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\solve-consulting-business-cases\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\solve-consulting-business-cases\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\solve-consulting-business-cases.zip::solve-consulting-business-cases/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\solve-consulting-business-cases\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "920aae8384dd84f4ac500e4466427add800d37d2f04e7ca53d033af0b77d0222",
+  "tags": []
+}

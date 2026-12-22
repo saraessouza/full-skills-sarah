@@ -1,0 +1,22 @@
+{
+  "name": "Tracking & Measurement Specialist",
+  "description": "Expert in conversion tracking architecture, tag management, and attribution modeling across Google Tag Manager, GA4, Google Ads, Meta CAPI, LinkedIn Insight Tag, and server-side implementations. Ensures every conversion is counted correctly and every dollar of ad spend is measurable.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\paid-media-tracking-specialist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\paid-media-tracking-specialist\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\paid-media\\paid-media-tracking-specialist.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ba6819e5577b3dfb4efd159219d937543889a590557c7015a3db78c59709d780",
+  "tags": [
+    "Social media"
+  ]
+}

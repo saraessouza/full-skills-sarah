@@ -1,0 +1,18 @@
+{
+  "name": "iso42001-ai-management",
+  "description": "ISO 42001 AI Management System (AIMS) compliance. Use for ISO 42001 readiness assessments, AI governance planning, AI impact assessments, Annex A control validation, responsible AI implementation, and AIMS certification preparation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "03_Qualidade_regulacao_e_compliance",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\iso42001-ai-management\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\iso42001-ai-management\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b687bbe423babead6b020d518b2cd5e8eb139c0af28f6540b230b81f00be0b52",
+  "tags": []
+}

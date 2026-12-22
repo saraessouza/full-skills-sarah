@@ -1,0 +1,16 @@
+{
+  "name": "probe-sdk",
+  "description": "Use when using Probe SDK.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\probe-sdk\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b9bdd6bc1bca6d2392e4bbf7bba358a9115fb081c22b361e104453427fe0b98b",
+  "tags": []
+}

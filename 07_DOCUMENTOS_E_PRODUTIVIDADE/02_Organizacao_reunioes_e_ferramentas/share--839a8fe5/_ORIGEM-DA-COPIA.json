@@ -1,0 +1,16 @@
+{
+  "name": "share",
+  "description": "Share a runnable prototype using the user's preferred deployment tool.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\product-design\\0.1.56\\skills\\share\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "839a8fe53f9d410f398cd61771ef300c4a965c9901845df7c1fa5a704e09d44f",
+  "tags": []
+}

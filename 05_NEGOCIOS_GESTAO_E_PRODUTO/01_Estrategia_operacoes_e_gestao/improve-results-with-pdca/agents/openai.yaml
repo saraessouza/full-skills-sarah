@@ -1,0 +1,4 @@
+interface:
+  display_name: "Melhorar Resultados com PDCA"
+  short_description: "Resolva desvios com análise e padronização"
+  default_prompt: "Use $improve-results-with-pdca para tratar este desvio e criar um plano de melhoria."

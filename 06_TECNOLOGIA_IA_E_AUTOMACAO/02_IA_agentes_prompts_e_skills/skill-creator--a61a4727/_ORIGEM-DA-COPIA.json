@@ -1,0 +1,16 @@
+{
+  "name": "skill-creator",
+  "description": "Create or update a Codex skill with appropriately scoped instructions and any needed supporting resources.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\.system\\skill-creator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a61a4727270890ae809b147a440d80b17f13cd14275b10d8e0ab9cbef38abbb4",
+  "tags": []
+}

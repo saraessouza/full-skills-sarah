@@ -1,0 +1,18 @@
+{
+  "name": "remotion-captions",
+  "description": "Transcribing, displaying and animating captions",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "03_Audio_voz_musica_e_transcricao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-captions\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "8593ed2e205b6dfcdc3510dfe3c14c4e35024019e19f1cbae4545c8e1aedb737",
+  "tags": [
+    "Social media"
+  ]
+}

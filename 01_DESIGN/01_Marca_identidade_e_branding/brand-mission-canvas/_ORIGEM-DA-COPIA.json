@@ -1,0 +1,22 @@
+{
+  "name": "brand-mission-canvas",
+  "description": "Definição da missão operacional de uma marca. Use para explicar o que a organização faz hoje, para quem e por meio de qual contribuição.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-mission-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-mission-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-mission-canvas\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "82615cfa095aaf48b90e7fdd278a525ae51e2bddd0a03423eb7ef913debe92af",
+  "tags": [
+    "Design"
+  ]
+}

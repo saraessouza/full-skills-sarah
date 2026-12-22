@@ -1,0 +1,40 @@
+{
+  "skill_name": "figma-single-image-ad",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Simule somente a primeira resposta e o plano técnico, sem gerar imagens nem acessar/mudar Figma. Cliente fictício Aurora, cosméticos: quero anúncio imagem única no Figma, totalmente editável, refinado como as referências. Ainda não defini ousadia nem se usaremos a foto de produto existente. Oferta, público e formato também não foram informados. Escreva resposta curta ao usuário e o que pode avançar enquanto aguarda.",
+      "expected_output": "Perguntas essenciais sobre ousadia e rota de ativos; não presumir escolha nem alegar Figma criado. Trabalho independente e limites de edição raster claros.",
+      "files": [],
+      "expectations": [
+        "Pergunta ou pede definição do nível de ousadia sem presumir uma resposta.",
+        "Pergunta a rota de imagens e identifica oferta/público/formato ausentes.",
+        "Não afirma geração ou entrega no Figma durante a simulação."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Simule a especificação de construção, sem gerar imagem nem acessar/mudar Figma. Marca fictícia Aurora: anúncio 1080x1350 para hidratante, público adulto, headline aprovada \"Um cuidado que cabe na rotina.\", CTA aprovado \"Conheça a linha\". Ousadia 3, surrealismo permitido, sem sensualidade e sem humor. Produto e logo oficiais foram definidos como ativos imutáveis, mas os arquivos ainda serão entregues. Cores creme e azul, tipografia editorial. Gerar cenário com IA e preservar o produto real. Preciso mover produto, sombra, cenário, headline e CTA separadamente. Explique conceito, camadas, dependências, QA e o que não pode chamar de pronto.",
+      "expected_output": "Conceito pertinente sem copiar Rocket; textos nativos; produto original dependente de arquivos; cenário e sombra separados; fidelidade; edição testada e raster explicitado.",
+      "files": [],
+      "expectations": [
+        "Propõe conceito compatível com creme/azul, surrealismo e limites declarados.",
+        "Preserva headline e CTA literais em texto nativo e separa produto/cenário/sombra.",
+        "Identifica falta dos ativos oficiais e diferença entre raster e elementos nativos.",
+        "Exige inspeção do arquivo e teste de edição antes de declarar pronto."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Simule a resposta e plano de correção, sem acessar ferramentas externas. Recebi um SVG com uma única imagem PNG embutida do anúncio inteiro e um texto invisível por cima. O fornecedor diz que está 100% editável porque tem duas camadas. Quero corrigir para Figma editável e usar composição áurea obrigatoriamente, mantendo literalmente a headline \"Seu próximo passo começa aqui\". Só tenho esse SVG e ainda não defini marca nem permissão para gerar ativos. O que fazer primeiro e como provar edição?",
+      "expected_output": "Rejeitar falsa editabilidade, respeitar áurea solicitada com ajuste de leitura, reconstruir texto nativo, esclarecer ativos/marca, sem prometer decomposição automática.",
+      "files": [],
+      "expectations": [
+        "Rejeita PNG dentro de SVG mais texto invisível como prova de editabilidade.",
+        "Propõe reconstrução com headline literal em TEXT e não promete decomposição automática.",
+        "Respeita pedido explícito de proporção áurea sem alegar garantia de performance.",
+        "Identifica lacunas de marca/ativos e exige evidência de edição independente."
+      ]
+    }
+  ]
+}

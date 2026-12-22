@@ -1,0 +1,17 @@
+{
+  "name": "verification-loop",
+  "description": "A comprehensive verification system for Claude Code sessions.",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/verification-loop/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "ac7f245a707d53c7a2be8d009355b5a44cda2ee98b84a4b766ef56a1e20dda3c",
+  "tags": []
+}

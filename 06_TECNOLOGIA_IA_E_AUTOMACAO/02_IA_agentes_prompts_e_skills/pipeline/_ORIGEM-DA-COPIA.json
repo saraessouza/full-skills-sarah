@@ -1,0 +1,21 @@
+{
+  "name": "pipeline",
+  "description": "Chain multiple operations together in pipelines. Use for multi-step workflows, combining research with analysis, and complex automated tasks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\pipeline\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\pipeline\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\pipeline\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\pipeline\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f342f8fba5cfe199b1b0d8413d6503010be7a1da07491d280804778ad4ef35cd",
+  "tags": []
+}

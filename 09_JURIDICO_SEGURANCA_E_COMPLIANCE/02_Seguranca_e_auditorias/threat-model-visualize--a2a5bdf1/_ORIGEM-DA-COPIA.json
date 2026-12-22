@@ -1,0 +1,16 @@
+{
+  "name": "threat-model-visualize",
+  "description": "Turn an existing threat model into an interactive architecture and threat-path explorer. Resolve simple requests for a target's last scan; do not perform a new assessment.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\defense-factory\\0.1.15\\skills\\threat-model-visualize\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "a2a5bdf171709ecdd5c17b4ce916d161f04f5cc008aa1440392b619ec182b6bd",
+  "tags": []
+}

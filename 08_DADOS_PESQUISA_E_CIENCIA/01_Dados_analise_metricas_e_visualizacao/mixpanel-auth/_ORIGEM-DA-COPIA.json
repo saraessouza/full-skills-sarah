@@ -1,0 +1,16 @@
+{
+  "name": "mixpanel-auth",
+  "description": "Manage Mixpanel Headless authentication: check session state, list/add/use accounts, run OAuth login, switch projects/workspaces, manage targets, and check bridge credentials.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\mixpanel-headless\\skills\\mixpanel-auth\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "78255e53eb44fc0475cf408e60856ea61db7d8e270db150cf2457870429a42aa",
+  "tags": []
+}

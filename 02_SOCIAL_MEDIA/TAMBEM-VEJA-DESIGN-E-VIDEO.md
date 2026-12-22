@@ -1,0 +1,152 @@
+# Recursos de social media em outras áreas
+
+- [brand-profile](../01_DESIGN/01_Marca_identidade_e_branding/brand-profile/SKILL.md) — Design
+- [brand-voice](../01_DESIGN/01_Marca_identidade_e_branding/brand-voice--0b053b23/SKILL.md) — Design
+- [brand-voice](../01_DESIGN/01_Marca_identidade_e_branding/brand-voice--8797360a/SKILL.md) — Design
+- [personal-brand](../01_DESIGN/01_Marca_identidade_e_branding/personal-brand/SKILL.md) — Design
+- [design-and-templates](../01_DESIGN/02_UI_UX_sistemas_e_processos_de_design/design-and-templates/SKILL.md) — Design
+- [flux](../01_DESIGN/02_UI_UX_sistemas_e_processos_de_design/flux/SKILL.md) — Design
+- [ideogram](../01_DESIGN/02_UI_UX_sistemas_e_processos_de_design/ideogram/SKILL.md) — Design
+- [image](../01_DESIGN/02_UI_UX_sistemas_e_processos_de_design/image/SKILL.md) — Design
+- [ai-image-editing](../01_DESIGN/03_Imagens_ilustracao_e_criacao_visual/ai-image-editing/SKILL.md) — Design
+- [graphic-designer](../01_DESIGN/03_Imagens_ilustracao_e_criacao_visual/graphic-designer--ba4b2831/SKILL.md) — Design
+- [graphic-designer](../01_DESIGN/03_Imagens_ilustracao_e_criacao_visual/graphic-designer--c199633f/SKILL.md) — Design
+- [image-prompt](../01_DESIGN/03_Imagens_ilustracao_e_criacao_visual/image-prompt/SKILL.md) — Design
+- [midjourney-card-news-backgrounds](../01_DESIGN/03_Imagens_ilustracao_e_criacao_visual/midjourney-card-news-backgrounds/SKILL.md) — Design
+- [nano-banana](../01_DESIGN/03_Imagens_ilustracao_e_criacao_visual/nano-banana/SKILL.md) — Design
+- [thumbnail-design](../01_DESIGN/03_Imagens_ilustracao_e_criacao_visual/thumbnail-design/SKILL.md) — Design
+- [card-news-generator](../01_DESIGN/04_Criativos_sociais_e_carrosseis/card-news-generator/SKILL.md) — Design
+- [card-news-generator-v2](../01_DESIGN/04_Criativos_sociais_e_carrosseis/card-news-generator-v2/SKILL.md) — Design
+- [carrossel-estruturado](../01_DESIGN/04_Criativos_sociais_e_carrosseis/carrossel-estruturado/SKILL.md) — Design
+- [gemini-carousel](../01_DESIGN/04_Criativos_sociais_e_carrosseis/gemini-carousel--5422f47e/SKILL.md) — Design
+- [gemini-carousel](../01_DESIGN/04_Criativos_sociais_e_carrosseis/gemini-carousel--88ff7c9d/SKILL.md) — Design
+- [pinterest-pin-design](../01_DESIGN/04_Criativos_sociais_e_carrosseis/pinterest-pin-design/SKILL.md) — Design
+- [quote-cards-and-text-graphics](../01_DESIGN/04_Criativos_sociais_e_carrosseis/quote-cards-and-text-graphics/SKILL.md) — Design
+- [social-media-graphic](../01_DESIGN/04_Criativos_sociais_e_carrosseis/social-media-graphic/SKILL.md) — Design
+- [youtube-thumbnail](../01_DESIGN/04_Criativos_sociais_e_carrosseis/youtube-thumbnail--2083fddb/SKILL.md) — Design
+- [youtube-thumbnail](../01_DESIGN/04_Criativos_sociais_e_carrosseis/youtube-thumbnail--2da44fc2/SKILL.md) — Design
+- [figma-single-image-ad](../01_DESIGN/05_Figma/figma-single-image-ad/SKILL.md) — Design
+- [adobe-create-social-variations](../01_DESIGN/06_Canva_e_Adobe/adobe-create-social-variations/SKILL.md) — Design
+- [adobe-design-from-template](../01_DESIGN/06_Canva_e_Adobe/adobe-design-from-template/SKILL.md) — Design
+- [canva](../01_DESIGN/06_Canva_e_Adobe/canva/SKILL.md) — Design
+- [canva-agent-guide](../01_DESIGN/06_Canva_e_Adobe/canva-agent-guide/SKILL.md) — Design
+- [canva-create-flyer](../01_DESIGN/06_Canva_e_Adobe/canva-create-flyer/SKILL.md) — Design
+- [canva-instagram-post](../01_DESIGN/06_Canva_e_Adobe/canva-instagram-post/SKILL.md) — Design
+- [canva-product-ad](../01_DESIGN/06_Canva_e_Adobe/canva-product-ad/SKILL.md) — Design
+- [canva-resize-for-social-media](../01_DESIGN/06_Canva_e_Adobe/canva-resize-for-social-media--66bc42ef/SKILL.md) — Design
+- [canva-resize-for-social-media](../01_DESIGN/06_Canva_e_Adobe/canva-resize-for-social-media--f136886e/SKILL.md) — Design
+- [canva-social-media-campaign](../01_DESIGN/06_Canva_e_Adobe/canva-social-media-campaign/SKILL.md) — Design
+- [canva-thumbnail-maker](../01_DESIGN/06_Canva_e_Adobe/canva-thumbnail-maker/SKILL.md) — Design
+- [jobs-to-be-done](../01_DESIGN/09_Pesquisa_UX_e_usabilidade/jobs-to-be-done/SKILL.md) — Design
+- [ai-video](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/ai-video/SKILL.md) — Vídeo, áudio e motion
+- [capcut](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/capcut/SKILL.md) — Vídeo, áudio e motion
+- [descript](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/descript/SKILL.md) — Vídeo, áudio e motion
+- [editor-video](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/editor-video/SKILL.md) — Vídeo, áudio e motion
+- [faceless-channel](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/faceless-channel/SKILL.md) — Vídeo, áudio e motion
+- [heygen](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/heygen/SKILL.md) — Vídeo, áudio e motion
+- [kling](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/kling/SKILL.md) — Vídeo, áudio e motion
+- [luma](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/luma/SKILL.md) — Vídeo, áudio e motion
+- [runway](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/runway/SKILL.md) — Vídeo, áudio e motion
+- [scripting-and-storyboarding](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/scripting-and-storyboarding/SKILL.md) — Vídeo, áudio e motion
+- [synthesia](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/synthesia/SKILL.md) — Vídeo, áudio e motion
+- [taste](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/taste/SKILL.md) — Vídeo, áudio e motion
+- [veo-3](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/veo-3/SKILL.md) — Vídeo, áudio e motion
+- [video](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/video/SKILL.md) — Vídeo, áudio e motion
+- [video-edit](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/video-edit--9db4594d/SKILL.md) — Vídeo, áudio e motion
+- [video-edit](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/video-edit--ae761617/SKILL.md) — Vídeo, áudio e motion
+- [video-edit](../03_VIDEO_AUDIO_E_MOTION/01_Edicao_roteiros_e_video_IA/video-edit--ff661ae2/SKILL.md) — Vídeo, áudio e motion
+- [hyperframes](../03_VIDEO_AUDIO_E_MOTION/02_Motion_animacao_e_3D/hyperframes--41691af3/SKILL.md) — Vídeo, áudio e motion
+- [hyperframes](../03_VIDEO_AUDIO_E_MOTION/02_Motion_animacao_e_3D/hyperframes--a732f98c/SKILL.md) — Vídeo, áudio e motion
+- [hyperframes](../03_VIDEO_AUDIO_E_MOTION/02_Motion_animacao_e_3D/hyperframes--b3f3a274/SKILL.md) — Vídeo, áudio e motion
+- [hyperframes-media](../03_VIDEO_AUDIO_E_MOTION/02_Motion_animacao_e_3D/hyperframes-media/SKILL.md) — Vídeo, áudio e motion
+- [hyperframes-registry](../03_VIDEO_AUDIO_E_MOTION/02_Motion_animacao_e_3D/hyperframes-registry--6267bd63/SKILL.md) — Vídeo, áudio e motion
+- [motion-dinamico](../03_VIDEO_AUDIO_E_MOTION/02_Motion_animacao_e_3D/motion-dinamico/SKILL.md) — Vídeo, áudio e motion
+- [remotion-video-creation](../03_VIDEO_AUDIO_E_MOTION/02_Motion_animacao_e_3D/remotion-video-creation--f28d9e5a/SKILL.md) — Vídeo, áudio e motion
+- [website-to-hyperframes](../03_VIDEO_AUDIO_E_MOTION/02_Motion_animacao_e_3D/website-to-hyperframes--8151f552/SKILL.md) — Vídeo, áudio e motion
+- [website-to-hyperframes](../03_VIDEO_AUDIO_E_MOTION/02_Motion_animacao_e_3D/website-to-hyperframes--e8b19f63/SKILL.md) — Vídeo, áudio e motion
+- [ai-music-and-sound](../03_VIDEO_AUDIO_E_MOTION/03_Audio_voz_musica_e_transcricao/ai-music-and-sound/SKILL.md) — Vídeo, áudio e motion
+- [ai-voiceover](../03_VIDEO_AUDIO_E_MOTION/03_Audio_voz_musica_e_transcricao/ai-voiceover/SKILL.md) — Vídeo, áudio e motion
+- [captions-and-clipping](../03_VIDEO_AUDIO_E_MOTION/03_Audio_voz_musica_e_transcricao/captions-and-clipping/SKILL.md) — Vídeo, áudio e motion
+- [podcast-and-audiograms](../03_VIDEO_AUDIO_E_MOTION/03_Audio_voz_musica_e_transcricao/podcast-and-audiograms/SKILL.md) — Vídeo, áudio e motion
+- [remotion-captions](../03_VIDEO_AUDIO_E_MOTION/03_Audio_voz_musica_e_transcricao/remotion-captions/SKILL.md) — Vídeo, áudio e motion
+- [subtitles](../03_VIDEO_AUDIO_E_MOTION/03_Audio_voz_musica_e_transcricao/subtitles/SKILL.md) — Vídeo, áudio e motion
+- [suno](../03_VIDEO_AUDIO_E_MOTION/03_Audio_voz_musica_e_transcricao/suno/SKILL.md) — Vídeo, áudio e motion
+- [audience-research](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/audience-research--a681bedd/SKILL.md) — Marketing e vendas
+- [b2b-brand-marketing](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/b2b-brand-marketing/SKILL.md) — Marketing e vendas
+- [competitive-ads-extractor](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/competitive-ads-extractor/SKILL.md) — Marketing e vendas
+- [competitor-analysis](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/competitor-analysis/SKILL.md) — Marketing e vendas
+- [competitor-social-research](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/competitor-social-research/SKILL.md) — Marketing e vendas
+- [d2c-marketing](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/d2c-marketing/SKILL.md) — Marketing e vendas
+- [marketing-campaign](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/marketing-campaign/SKILL.md) — Marketing e vendas
+- [marketing-ideas](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/marketing-ideas--6451b6fe/SKILL.md) — Marketing e vendas
+- [marketing-ideas](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/marketing-ideas--e4df5ca5/SKILL.md) — Marketing e vendas
+- [marketing-psychology](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/marketing-psychology--b6ca953a/SKILL.md) — Marketing e vendas
+- [site-launch-checklist](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/site-launch-checklist/SKILL.md) — Marketing e vendas
+- [Video Optimization Specialist](../04_MARKETING_E_VENDAS/01_Estrategia_publico_mercado_e_campanhas/video-optimization-specialist/marketing-video-optimization-specialist.md) — Marketing e vendas
+- [content-audit](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-audit/SKILL.md) — Marketing e vendas
+- [content-calendar](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-calendar/SKILL.md) — Marketing e vendas
+- [content-creator](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-creator--4148b870/SKILL.md) — Marketing e vendas
+- [content-engine](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-engine--0d54a6d8/SKILL.md) — Marketing e vendas
+- [content-engine](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-engine--14b413a9/SKILL.md) — Marketing e vendas
+- [content-engine](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-engine--4213f637/SKILL.md) — Marketing e vendas
+- [content-engine](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-engine--7a89745e/SKILL.md) — Marketing e vendas
+- [content-engine](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-engine--fcaf22ba/SKILL.md) — Marketing e vendas
+- [content-matrix](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-matrix--57e4ab6b/SKILL.md) — Marketing e vendas
+- [content-matrix](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-matrix--5aa76778/SKILL.md) — Marketing e vendas
+- [content-recycling](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-recycling/SKILL.md) — Marketing e vendas
+- [content-repurposing](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-repurposing/SKILL.md) — Marketing e vendas
+- [content-research-and-sourcing](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-research-and-sourcing/SKILL.md) — Marketing e vendas
+- [content-strategy](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/content-strategy--88d7540a/SKILL.md) — Marketing e vendas
+- [copywriting-hooks](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/copywriting-hooks/SKILL.md) — Marketing e vendas
+- [copywriting-prose-creator](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/copywriting-prose-creator/SKILL.md) — Marketing e vendas
+- [copywriting-tone-of-voice-creator](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/copywriting-tone-of-voice-creator/SKILL.md) — Marketing e vendas
+- [hook-generator](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/hook-generator--20ff8c72/SKILL.md) — Marketing e vendas
+- [hook-generator](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/hook-generator--4040c163/SKILL.md) — Marketing e vendas
+- [hook-writer](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/hook-writer/SKILL.md) — Marketing e vendas
+- [press-release-writer](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/press-release-writer/SKILL.md) — Marketing e vendas
+- [public-relations](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/public-relations/SKILL.md) — Marketing e vendas
+- [voice-builder](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/voice-builder--2a601fdf/SKILL.md) — Marketing e vendas
+- [voice-builder](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/voice-builder--55743098/SKILL.md) — Marketing e vendas
+- [voice-builder](../04_MARKETING_E_VENDAS/02_Copywriting_conteudo_e_redacao/voice-builder--9ea16374/SKILL.md) — Marketing e vendas
+- [ad-creative](../04_MARKETING_E_VENDAS/03_Midia_paga_anuncios_e_mensuracao/ad-creative--4889e22a/SKILL.md) — Marketing e vendas
+- [ad-creative](../04_MARKETING_E_VENDAS/03_Midia_paga_anuncios_e_mensuracao/ad-creative--fcf0d9b1/SKILL.md) — Marketing e vendas
+- [ad-library-teardown](../04_MARKETING_E_VENDAS/03_Midia_paga_anuncios_e_mensuracao/ad-library-teardown/SKILL.md) — Marketing e vendas
+- [ads](../04_MARKETING_E_VENDAS/03_Midia_paga_anuncios_e_mensuracao/ads/SKILL.md) — Marketing e vendas
+- [google-ads](../04_MARKETING_E_VENDAS/03_Midia_paga_anuncios_e_mensuracao/google-ads/SKILL.md) — Marketing e vendas
+- [meta-ads](../04_MARKETING_E_VENDAS/03_Midia_paga_anuncios_e_mensuracao/meta-ads/SKILL.md) — Marketing e vendas
+- [Paid Social Strategist](../04_MARKETING_E_VENDAS/03_Midia_paga_anuncios_e_mensuracao/paid-social-strategist/SKILL.md) — Marketing e vendas
+- [paid-ads](../04_MARKETING_E_VENDAS/03_Midia_paga_anuncios_e_mensuracao/paid-ads/SKILL.md) — Marketing e vendas
+- [Tracking & Measurement Specialist](../04_MARKETING_E_VENDAS/03_Midia_paga_anuncios_e_mensuracao/tracking-measurement-specialist/SKILL.md) — Marketing e vendas
+- [ai-search-optimization](../04_MARKETING_E_VENDAS/04_SEO_busca_e_descoberta/ai-search-optimization/SKILL.md) — Marketing e vendas
+- [lead-magnets-and-funnels](../04_MARKETING_E_VENDAS/05_Email_WhatsApp_CRM_e_nutricao/lead-magnets-and-funnels/SKILL.md) — Marketing e vendas
+- [lead-intelligence](../04_MARKETING_E_VENDAS/06_Vendas_prospeccao_e_receita/lead-intelligence--4517c821/SKILL.md) — Marketing e vendas
+- [lead-intelligence](../04_MARKETING_E_VENDAS/06_Vendas_prospeccao_e_receita/lead-intelligence--f1a9d83b/SKILL.md) — Marketing e vendas
+- [product-demand-research](../05_NEGOCIOS_GESTAO_E_PRODUTO/02_Produto_planejamento_e_priorizacao/product-demand-research/SKILL.md) — Negócios, gestão e produto
+- [ee-s1-auditoria-comunicacao](../05_NEGOCIOS_GESTAO_E_PRODUTO/06_Metodos_V4_e_estruturacao_estrategica/ee-s1-auditoria-comunicacao--0a562c45/SKILL.md) — Negócios, gestão e produto
+- [ee-s1-auditoria-comunicacao](../05_NEGOCIOS_GESTAO_E_PRODUTO/06_Metodos_V4_e_estruturacao_estrategica/ee-s1-auditoria-comunicacao--75ec4e36/SKILL.md) — Negócios, gestão e produto
+- [ee-s3-ecom-marketplace](../05_NEGOCIOS_GESTAO_E_PRODUTO/06_Metodos_V4_e_estruturacao_estrategica/ee-s3-ecom-marketplace/SKILL.md) — Negócios, gestão e produto
+- [contribute-catalog](../06_TECNOLOGIA_IA_E_AUTOMACAO/01_Desenvolvimento_software_e_testes/contribute-catalog/SKILL.md) — Tecnologia, IA e automação
+- [experimentation-and-ab-testing](../06_TECNOLOGIA_IA_E_AUTOMACAO/01_Desenvolvimento_software_e_testes/experimentation-and-ab-testing/SKILL.md) — Tecnologia, IA e automação
+- [scrapecreators-api](../06_TECNOLOGIA_IA_E_AUTOMACAO/01_Desenvolvimento_software_e_testes/scrapecreators-api/SKILL.md) — Tecnologia, IA e automação
+- [idea-generation-and-ideation](../06_TECNOLOGIA_IA_E_AUTOMACAO/02_IA_agentes_prompts_e_skills/idea-generation-and-ideation/SKILL.md) — Tecnologia, IA e automação
+- [recsys-pipeline-architect](../06_TECNOLOGIA_IA_E_AUTOMACAO/02_IA_agentes_prompts_e_skills/recsys-pipeline-architect/SKILL.md) — Tecnologia, IA e automação
+- [googleslides-automation](../06_TECNOLOGIA_IA_E_AUTOMACAO/03_Automacoes_e_integracoes_de_servicos/googleslides-automation/SKILL.md) — Tecnologia, IA e automação
+- [PhantomBuster Automation](../06_TECNOLOGIA_IA_E_AUTOMACAO/03_Automacoes_e_integracoes_de_servicos/phantombuster-automation/SKILL.md) — Tecnologia, IA e automação
+- [twilio-rcs-messaging](../06_TECNOLOGIA_IA_E_AUTOMACAO/04_Infraestrutura_APIs_cloud_e_bancos/twilio-rcs-messaging/SKILL.md) — Tecnologia, IA e automação
+- [twilio-send-message](../06_TECNOLOGIA_IA_E_AUTOMACAO/04_Infraestrutura_APIs_cloud_e_bancos/twilio-send-message/SKILL.md) — Tecnologia, IA e automação
+- [contrarian-and-opinion](../06_TECNOLOGIA_IA_E_AUTOMACAO/05_Ferramentas_tecnicas_e_utilitarios/contrarian-and-opinion/SKILL.md) — Tecnologia, IA e automação
+- [creator-monetization](../06_TECNOLOGIA_IA_E_AUTOMACAO/05_Ferramentas_tecnicas_e_utilitarios/creator-monetization/SKILL.md) — Tecnologia, IA e automação
+- [email-and-newsletter](../06_TECNOLOGIA_IA_E_AUTOMACAO/05_Ferramentas_tecnicas_e_utilitarios/email-and-newsletter/SKILL.md) — Tecnologia, IA e automação
+- [engagement-routine](../06_TECNOLOGIA_IA_E_AUTOMACAO/05_Ferramentas_tecnicas_e_utilitarios/engagement-routine/SKILL.md) — Tecnologia, IA e automação
+- [facebook-groups](../06_TECNOLOGIA_IA_E_AUTOMACAO/05_Ferramentas_tecnicas_e_utilitarios/facebook-groups/SKILL.md) — Tecnologia, IA e automação
+- [opus-clip](../06_TECNOLOGIA_IA_E_AUTOMACAO/05_Ferramentas_tecnicas_e_utilitarios/opus-clip/SKILL.md) — Tecnologia, IA e automação
+- [transcript-intelligence](../07_DOCUMENTOS_E_PRODUTIVIDADE/02_Organizacao_reunioes_e_ferramentas/transcript-intelligence/SKILL.md) — Documentos e produtividade
+- [analytics-and-reporting](../08_DADOS_PESQUISA_E_CIENCIA/01_Dados_analise_metricas_e_visualizacao/analytics-and-reporting/SKILL.md) — Dados, pesquisa e ciência
+- [analytics-dashboard](../08_DADOS_PESQUISA_E_CIENCIA/01_Dados_analise_metricas_e_visualizacao/analytics-dashboard--20b763b8/SKILL.md) — Dados, pesquisa e ciência
+- [analytics-dashboard](../08_DADOS_PESQUISA_E_CIENCIA/01_Dados_analise_metricas_e_visualizacao/analytics-dashboard--86fcc4a0/SKILL.md) — Dados, pesquisa e ciência
+- [data-and-original-research](../08_DADOS_PESQUISA_E_CIENCIA/01_Dados_analise_metricas_e_visualizacao/data-and-original-research/SKILL.md) — Dados, pesquisa e ciência
+- [community-management](../08_DADOS_PESQUISA_E_CIENCIA/02_Pesquisa_sintese_e_investigacao/community-management/SKILL.md) — Dados, pesquisa e ciência
+- [infographic-and-data-viz](../08_DADOS_PESQUISA_E_CIENCIA/02_Pesquisa_sintese_e_investigacao/infographic-and-data-viz/SKILL.md) — Dados, pesquisa e ciência
+- [interactive-content](../08_DADOS_PESQUISA_E_CIENCIA/02_Pesquisa_sintese_e_investigacao/interactive-content/SKILL.md) — Dados, pesquisa e ciência
+- [holanda-paes](../09_JURIDICO_SEGURANCA_E_COMPLIANCE/01_Juridico_contratos_e_privacidade/holanda-paes/SKILL.md) — Jurídico, segurança e compliance
+- [crisis-and-moderation](../09_JURIDICO_SEGURANCA_E_COMPLIANCE/02_Seguranca_e_auditorias/crisis-and-moderation/SKILL.md) — Jurídico, segurança e compliance

@@ -1,0 +1,17 @@
+{
+  "name": "fsharp-testing",
+  "description": "F#テストフレームワーク、プロパティベーステスト、および関数型アプローチ。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/fsharp-testing/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "2613cbfe00c177d4afa9cffd2a0748550979c4844a859454c3c393e682448ff3",
+  "tags": []
+}

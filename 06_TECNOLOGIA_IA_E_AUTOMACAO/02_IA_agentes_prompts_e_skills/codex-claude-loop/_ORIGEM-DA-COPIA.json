@@ -1,0 +1,18 @@
+{
+  "name": "codex-claude-loop",
+  "description": "Orchestrates a dual-AI engineering loop where Claude Code plans and implements, while Codex validates and reviews, with continuous feedback for optimal code quality",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\codex-claude-loop\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\codex-claude-loop\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fd622f4834e4fd179a3c62b26b420e2d3a5ca0ab3a69186cd220fa843094342b",
+  "tags": []
+}

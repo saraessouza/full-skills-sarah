@@ -1,0 +1,18 @@
+{
+  "name": "business-investment-advisor",
+  "description": "This skill should be used when the user asks to \"screen investments\", \"analyze a portfolio\", \"evaluate investment opportunities\", \"run due diligence\", \"assess investment risk\", \"calculate ROI\", or \"diversify portfolio holdings\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\business-investment-advisor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\business-investment-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "53a8aa5894d831020b665abbb81566041acb86f33a182292e9e328f9db6093b2",
+  "tags": []
+}

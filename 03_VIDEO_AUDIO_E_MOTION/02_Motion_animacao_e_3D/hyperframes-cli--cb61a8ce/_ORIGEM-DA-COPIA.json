@@ -1,0 +1,23 @@
+{
+  "name": "hyperframes-cli",
+  "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.agents\\skills\\hyperframes-cli\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\hyperframes-cli\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\hyperframes-cli\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\skills\\hyperframes-cli\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\skills\\hyperframes-cli\\SKILL.md"
+  ],
+  "states": [
+    "Pasta compartilhada .agents",
+    "Pasta de skills Gemini/Antigravity",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cb61a8cebe8aa6dfbd819dbef6455680036c3efe8b202e594cd0550352e61084",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "visa-doc-translate",
+  "description": "将签证申请文件（图片）翻译成英文，并创建包含原文和译文的双语PDF",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/visa-doc-translate/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "37d2fd5ab40918cb1e74b30724974b4e02b478202d68a97712e893d61feb9b80",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "aws-solution-architect",
+  "description": "Design AWS serverless architectures for startups with IaC. Use when designing serverless architecture, writing CloudFormation, optimizing AWS costs, setting up CI/CD, or migrating to AWS across Lambda, API Gateway, and DynamoDB.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\aws-solution-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\aws-solution-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c55fd39b5b8709b36fc0ab896ee43601d549c3059222187983ee8f27534ceabc",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "eval-harness",
+  "description": "Claude Codeセッションの正式な評価フレームワークで、評価駆動開発（EDD）の原則を実装します",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/eval-harness/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "7f16fc8187308720d41d157d676cee8a613ccd4d2ff08625b5453d687a6671b2",
+  "tags": []
+}

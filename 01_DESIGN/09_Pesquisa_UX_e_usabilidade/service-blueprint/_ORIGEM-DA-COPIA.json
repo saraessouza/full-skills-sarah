@@ -1,0 +1,30 @@
+{
+  "name": "service-blueprint",
+  "description": "Map the end-to-end service delivery system including frontstage actions, backstage processes, and supporting infrastructure.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\service-blueprint\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::service-blueprint/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\service-blueprint\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\service-blueprint\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::service-blueprint/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\service-blueprint\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::service-blueprint/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\service-blueprint\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::service-blueprint/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0b29de51529f4a953a5b7aa1ad2d8235460f37971663fe2b903fe7a207ae78d5",
+  "tags": [
+    "Design"
+  ]
+}

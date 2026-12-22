@@ -1,0 +1,20 @@
+{
+  "name": "ee-s3-gmb-otimizacao",
+  "description": "[DEPRECADA — base de conteúdo para ee-s3-pdv-gmn] NÃO usar standalone; está fora do delivery-map. O conteúdo (SEO local, categorias, serviços, posts, Q&As) serve de base ao implementar o stub ee-s3-pdv-gmn. GMB também é auditado em ee-s1-auditoria-comunicacao.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s3-gmb-otimizacao\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s3-gmb-otimizacao\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s3-gmb-otimizacao\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "83d9f537f2f89d0f15058027be7195f0410ca364d1197e282807b472cf309dca",
+  "tags": []
+}

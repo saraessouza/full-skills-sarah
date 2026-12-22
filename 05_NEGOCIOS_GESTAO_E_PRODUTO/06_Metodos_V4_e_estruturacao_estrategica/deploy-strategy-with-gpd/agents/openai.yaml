@@ -1,0 +1,4 @@
+interface:
+  display_name: "Desdobrar Estratégia com GPD"
+  short_description: "Transforme estratégia em metas alinhadas"
+  default_prompt: "Use $deploy-strategy-with-gpd para desdobrar objetivos estratégicos em metas e projetos."

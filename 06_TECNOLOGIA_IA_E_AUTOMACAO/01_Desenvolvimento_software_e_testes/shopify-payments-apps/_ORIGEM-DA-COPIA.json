@@ -1,0 +1,16 @@
+{
+  "name": "shopify-payments-apps",
+  "description": "The Payments Apps API enables payment providers to integrate their payment solutions with Shopify's checkout.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\shopify\\skills\\shopify-payments-apps\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "f51cbcb1599defedc435701f6523dd69d8275058d660e7f2fd4d380c53f72d42",
+  "tags": []
+}

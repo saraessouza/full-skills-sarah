@@ -1,0 +1,18 @@
+{
+  "name": "code-tour",
+  "description": "Build ordered, annotated tours of an unfamiliar codebase and keep the anchors from rotting. Use when onboarding an engineer, handing off a service, or explaining a subsystem before a review.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\code-tour\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\code-tour\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2214ed52686de29865140409b1d02bab858a58c44e1971ca07f135faf292ae95",
+  "tags": []
+}

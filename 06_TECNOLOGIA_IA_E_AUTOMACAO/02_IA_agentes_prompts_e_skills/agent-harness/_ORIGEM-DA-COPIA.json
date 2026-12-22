@@ -1,0 +1,18 @@
+{
+  "name": "agent-harness",
+  "description": "Test and evaluation harness for AI agents — scenario suites, deterministic replay, regression diffing, cost and latency budgets. Use when agent quality is vibe-checked, before shipping a prompt or model change, or when evals drift.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\agent-harness\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\agent-harness\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b98ebe6bb130b6f48d95c9eff2cb91dbea6d314b8c808b5a8b9435aca5ed3081",
+  "tags": []
+}

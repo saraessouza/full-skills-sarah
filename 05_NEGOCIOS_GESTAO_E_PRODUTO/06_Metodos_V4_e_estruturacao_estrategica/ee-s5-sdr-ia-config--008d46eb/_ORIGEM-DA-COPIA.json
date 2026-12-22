@@ -1,0 +1,20 @@
+{
+  "name": "ee-s5-sdr-ia-config",
+  "description": "Configuracao do SDR IA no Patagon + integracao Kommo: setup do agente, field mapping, alertas para vendedor e teste com 5 leads simulados. Use quando o operador disser 'configurar patagon', 'setup sdr', 'integrar kommo', 'colocar o agente no ar', ou apos ee-s5-scripts-sdr.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s5-sdr-ia-config\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s5-sdr-ia-config\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s5-sdr-ia-config\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "008d46eb0a743a54f1eef01712d3230b2ec7b8c7b13f3fa1cd2952fd1638a7eb",
+  "tags": []
+}

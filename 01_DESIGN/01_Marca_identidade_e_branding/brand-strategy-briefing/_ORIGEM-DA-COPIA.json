@@ -1,0 +1,22 @@
+{
+  "name": "brand-strategy-briefing",
+  "description": "Estratégia de marca e briefing para projetos de identidade visual. Use para transformar contexto de negócio, público, posicionamento e diferenciais em uma direção visual clara antes de criar logos, símbolos ou sistemas de identidade.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-strategy-briefing\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-strategy-briefing\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-40b1368ba6534d68ac904e2e5cac38dc\\brand-strategy-briefing\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9155cc4b7341b751035c6becfa1860c04b04149d82679b0acc59f82341ec701d",
+  "tags": [
+    "Design"
+  ]
+}

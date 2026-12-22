@@ -1,0 +1,18 @@
+{
+  "name": "summarize-meeting",
+  "description": "Structured meeting summarization that captures decisions, action items, and open questions in a consistent format.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\summarize-meeting\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\summarize-meeting\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7afd870de25665cf98d27bccfd4b6969da2fa67c83fe1aef8fc00e65ff978285",
+  "tags": []
+}

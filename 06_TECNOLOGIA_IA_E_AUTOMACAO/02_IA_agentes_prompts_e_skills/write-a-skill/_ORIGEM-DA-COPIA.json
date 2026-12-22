@@ -1,0 +1,18 @@
+{
+  "name": "write-a-skill",
+  "description": "Author, lint, and publish skill packages that satisfy the library authoring standard. Use when creating a new skill, reviewing a skill PR, or fixing one that never activates.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\write-a-skill\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\write-a-skill\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "744a74c29e2dc1fc5b6121839850a8dfd62d9a03e19931ac84c0825e561c6f86",
+  "tags": []
+}

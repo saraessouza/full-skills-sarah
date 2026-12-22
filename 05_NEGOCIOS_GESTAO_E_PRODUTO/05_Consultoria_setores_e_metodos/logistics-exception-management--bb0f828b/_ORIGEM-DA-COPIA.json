@@ -1,0 +1,17 @@
+{
+  "name": "logistics-exception-management",
+  "description": "日本語翻訳：このファイルは logistics-exception-management 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/logistics-exception-management/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "bb0f828ba56187bdcd6d302831068cf38d3aeca6e13d92fffc621f19b2181622",
+  "tags": []
+}

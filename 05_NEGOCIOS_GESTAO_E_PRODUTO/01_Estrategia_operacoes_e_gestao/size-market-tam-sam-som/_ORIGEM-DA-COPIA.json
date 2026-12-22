@@ -1,0 +1,25 @@
+{
+  "name": "size-market-tam-sam-som",
+  "description": "Estimar TAM, SAM e SOM com métodos top-down, bottom-up, comparação e triangulação, deixando premissas e incerteza explícitas. Usar em teses de mercado, entrada ou expansão, business cases, planejamento comercial, investimento e validação de metas de crescimento.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\size-market-tam-sam-som\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\size-market-tam-sam-som\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\size-market-tam-sam-som\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\size-market-tam-sam-som\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\size-market-tam-sam-som.zip::size-market-tam-sam-som/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\size-market-tam-sam-som\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9af924fa96703770df3e516527c108cd74e052c201fc10f49240838ed09f88ce",
+  "tags": []
+}

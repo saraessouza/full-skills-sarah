@@ -1,0 +1,18 @@
+{
+  "name": "spec-driven-workflow",
+  "description": "Run development from an executable specification with traceable requirement IDs and merge-time coverage gates. Use when starting a greenfield feature, reviving a stale spec, or gating merges on requirement coverage.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\spec-driven-workflow\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\spec-driven-workflow\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "012b860e98bda2bf4df61218b9d839666471988e1f26ed89388f683ae6d1f231",
+  "tags": []
+}

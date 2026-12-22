@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditar Fábrica de Receita"
+  short_description: "Diagnostique gargalos no sistema de receita"
+  default_prompt: "Use $audit-revenue-factory para diagnosticar a principal trava do meu sistema de receita."

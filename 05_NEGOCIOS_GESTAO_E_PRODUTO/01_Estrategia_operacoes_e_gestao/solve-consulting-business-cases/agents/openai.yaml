@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resolver Cases de Negócio"
+  short_description: "Estruture cases com hipóteses, MECE e síntese"
+  default_prompt: "Use $solve-consulting-business-cases para resolver este problema como um case de consultoria."

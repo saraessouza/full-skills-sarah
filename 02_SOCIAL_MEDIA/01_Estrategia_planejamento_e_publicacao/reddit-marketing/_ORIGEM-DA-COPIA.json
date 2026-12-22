@@ -1,0 +1,18 @@
+{
+  "name": "reddit-marketing",
+  "description": "Advisory-only guidance for showing up credibly on Reddit so your brand is accurately represented in the source layer AI engines cite most. Use when someone asks to \"do Reddit marketing,\" \"post on Reddit,\" \"which subreddits should we be in,\" \"get cited on Reddit,\" \"respond to a subreddit thread,\" \"why does AI cite Reddit about us,\" \"fix what Reddit says about our brand,\" or \"my Reddit post got removed / account got banned.\" WoopSocial does NOT support Reddit — this skill drafts; the human posts as themselves. Never automates, never uses alts or vote manipulation. Pairs with ai-search-optimization.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\reddit-marketing\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "9f8ea4ebcd04c832fd879a5b3b798f2a2692af275946880e2f2afdcb9ecbfc66",
+  "tags": [
+    "Social media"
+  ]
+}

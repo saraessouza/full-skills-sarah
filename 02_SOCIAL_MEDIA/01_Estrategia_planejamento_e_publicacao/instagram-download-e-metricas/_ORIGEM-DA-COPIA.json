@@ -1,0 +1,20 @@
+{
+  "name": "instagram-download-e-metricas",
+  "description": "Baixar vídeos do Instagram para arquivos locais, coletar métricas públicas de perfis e Reels e selecionar referências por sinais de desempenho. Usar para downloads, análises por período e rankings públicos; integra envio ao Drive somente quando solicitado e houver conector com escrita.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\Instagram-para-Claude-2026-12-04\\.claude\\skills\\instagram-download-e-metricas\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\Instagram-para-Claude-2026-12-04\\Instagram-para-Claude-2026-12-04.zip::Instagram-para-Claude-2026-12-04/.claude/skills/instagram-download-e-metricas/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local"
+  ],
+  "fingerprint": "2d93bcdcee2d0c44077ce5f0618450a5846e80e631b1f72984abfeed7eb99edf",
+  "tags": [
+    "Social media"
+  ]
+}

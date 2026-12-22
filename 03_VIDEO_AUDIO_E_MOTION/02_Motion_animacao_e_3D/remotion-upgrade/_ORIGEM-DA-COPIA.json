@@ -1,0 +1,16 @@
+{
+  "name": "remotion-upgrade",
+  "description": "Upgrade Remotion, and related packages",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-upgrade\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "f8aab76ff23da7802d8cc72ba3f2df6f4863e896d020644826e59424f6e8a5d4",
+  "tags": []
+}

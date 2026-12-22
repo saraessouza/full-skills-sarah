@@ -1,0 +1,16 @@
+{
+  "name": "zoom-general",
+  "description": "Use when comparing products.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\general\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "590b417a95e8e1d2956d213997dfae7b8f0e4efa5f385c9b816d8e94cd68b620",
+  "tags": []
+}

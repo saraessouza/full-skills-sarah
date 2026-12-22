@@ -1,0 +1,16 @@
+{
+  "name": "company-tearsheet",
+  "description": "Use when creating source-backed public issuer tearsheets. Do not use for private diligence, fund diligence, vendors, or market maps.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\public-equity-investing\\skills\\company-tearsheet\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "e0d034cc66c76942dcedbdb9298bd91cb6d20e3db6696ef41f0d608548c98951",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "continuous-learning",
+  "description": "自动从Claude Code会话中提取可重复使用的模式，并将其保存为学习到的技能以供将来使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/continuous-learning/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "cbb6bd854957c5399ce06e89a33737ba882352dbd49ba0340897bcce3ec33b64",
+  "tags": []
+}

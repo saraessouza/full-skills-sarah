@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Régua de Relacionamento e CRM (E-mail + WhatsApp)",
+  "description": "Output estruturado de ee-s3-ecom-crm-regua (POP 3.4 — E-commerce). Segmentação RFM + ciclo de vida, jornadas/réguas por estágio (boas-vindas, pós-compra, nutrição, recompra/cross-sell, reativação/winback, VIP), stack de ferramentas e KPIs de retenção. pt-BR. Regra de completude: ver shared-templates/PADRAO-OUTPUT.md — todo campo é obrigatório no output; dado ausente = null + unavailable_reason no objeto pai; estimativa = estimated:true.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "client_name",
+    "summary",
+    "summary_headline",
+    "summary_highlights",
+    "summary_key_findings",
+    "segmentation",
+    "lifecycle_journeys",
+    "tooling",
+    "crm_kpis",
+    "key_leverage_point"
+  ],
+  "$defs": {
+    "tone": {
+      "type": "string",
+      "enum": ["green", "yellow", "red", "blue", "gray"],
+      "description": "Tom semântico. green=vantagem/confirmado; yellow=atenção/potencial; red=risco/fraco; blue=contexto/neutro; gray=ausente/aspiracional."
+    }
+  },
+  "properties": {
+    "client_name": {
+      "type": "string",
+      "description": "Nome do cliente — sempre presente."
+    },
+    "summary": {
+      "type": "string",
+      "description": "Resumo de 1-2 frases: base ativável, régua de maior retorno e meta de recompra/LTV. Específico, com números reais."
+    },
+    "summary_headline": {
+      "type": "string",
+      "description": "Manchete em 1 linha (~120 chars) com o veredito. Ver PADRAO-OUTPUT.md."
+    },
+    "summary_highlights": {
+      "type": "array",
+      "description": "4-6 KPIs visuais (ex.: recompra atual vs meta, base ativável, receita potencial das réguas, maturidade de CRM).",
+      "minItems": 4,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["label", "value"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "posicao | competicao | janela | maturidade | oportunidade | risco",
+            "enum": ["posicao", "competicao", "janela", "maturidade", "oportunidade", "risco"]
+          },
+          "label": { "type": "string", "description": "Rótulo curto (max ~30 char)." },
+          "value": { "type": "string", "description": "Valor em destaque (número, %, status)." },
+          "subtext": { "type": "string", "description": "Contexto em 1 linha (max ~60 char)." },
+          "tone": { "$ref": "#/$defs/tone" }
+        }
+      }
+    },
+    "summary_key_findings": {
+      "type": "array",
+      "description": "3-5 achados categorizados que embasam a manchete.",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["category", "text"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["vantagem", "contexto", "ameaca", "acao"]
+          },
+          "text": { "type": "string", "description": "Achado em 1-2 linhas, específico e acionável." }
+        }
+      }
+    },
+    "segmentation": {
+      "type": "array",
+      "description": "Segmentos da base por RFM + ciclo de vida (novo, ativo, VIP, em risco, inativo). Mutuamente exclusivos onde possível; cobrem a base. Mínimo 4 segmentos.",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["name", "definition", "size_estimate", "priority_action", "tone"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Nome do segmento (ex.: 'Novo', 'Ativo', 'VIP', 'Em risco', 'Inativo/dormente')."
+          },
+          "definition": {
+            "type": "string",
+            "description": "Regra ACIONÁVEL (RFM/lifecycle) — não conceitual. Ex.: '2+ compras, recência < 90 dias' ou 'sem compra há > 2× o ciclo de compra do produto'."
+          },
+          "size_estimate": {
+            "type": "string",
+            "description": "Tamanho estimado do segmento (nº absoluto ou % da base). Use null-string 'indisponível' + estimated:true se inferido."
+          },
+          "priority_action": {
+            "type": "string",
+            "description": "Ação de CRM que este segmento dispara (ex.: 'Régua de recompra com incentivo crescente')."
+          },
+          "estimated": {
+            "type": "boolean",
+            "description": "true se o size_estimate foi inferido (sem dado real da base)."
+          },
+          "tone": { "$ref": "#/$defs/tone" }
+        }
+      }
+    },
+    "lifecycle_journeys": {
+      "type": "array",
+      "description": "Réguas/jornadas por estágio (boas-vindas, pós-compra/onboarding, nutrição, recompra/cross-sell, reativação/winback, VIP/fidelidade). Mínimo 5.",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "trigger",
+          "target_segment",
+          "channel",
+          "timing",
+          "objective",
+          "kpi",
+          "messages",
+          "expected_impact"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Nome da régua (ex.: 'Boas-vindas + 1ª compra', 'Recompra 45 dias')."
+          },
+          "trigger": {
+            "type": "string",
+            "description": "Gatilho exato que inicia a régua (ex.: 'pedido marcado como entregue + 3 dias', 'sem compra há 2× o ciclo')."
+          },
+          "target_segment": {
+            "type": "string",
+            "description": "Segmento-alvo (deve casar com um name de segmentation)."
+          },
+          "channel": {
+            "type": "string",
+            "enum": ["whatsapp", "email", "ambos", "sms"],
+            "description": "Canal da régua. Respeitar opt-in disponível e canal preferencial da persona."
+          },
+          "timing": {
+            "type": "string",
+            "description": "Cadência concreta (ex.: 'D0, D+2, D+5' ou 'D+30, D+40, D+55 com incentivo crescente'). NÃO genérico."
+          },
+          "objective": {
+            "type": "string",
+            "description": "O que a régua faz avançar (ex.: 'converter 1ª compra em 2ª', 'reduzir tempo até recompra')."
+          },
+          "kpi": {
+            "type": "string",
+            "description": "Métrica que mede o sucesso desta régua (ex.: 'taxa de 2ª compra em 60 dias', 'receita/destinatário')."
+          },
+          "messages": {
+            "type": "array",
+            "description": "Esqueleto das mensagens da régua, em ordem.",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["step", "delay", "channel", "copy_skeleton"],
+              "properties": {
+                "step": {
+                  "type": "integer",
+                  "description": "Número da mensagem na sequência (1, 2, 3...)."
+                },
+                "delay": {
+                  "type": "string",
+                  "description": "Quando dispara em relação ao gatilho (ex.: 'D0', 'D+2', '+3 dias após entrega')."
+                },
+                "channel": {
+                  "type": "string",
+                  "enum": ["whatsapp", "email", "sms"],
+                  "description": "Canal desta mensagem específica."
+                },
+                "copy_skeleton": {
+                  "type": "string",
+                  "description": "Modelo de copy com o tom da persona e placeholders ({primeiro_nome}, {produto}, {cupom}). Esqueleto reutilizável — não a copy final de nenhum cliente."
+                }
+              }
+            }
+          },
+          "expected_impact": {
+            "type": "string",
+            "description": "Ganho esperado da régua (ex.: '+X pontos na recompra'), ancorado no número do funil quando possível."
+          },
+          "estimated": {
+            "type": "boolean",
+            "description": "true se o expected_impact é estimativa sem base histórica do cliente."
+          }
+        }
+      }
+    },
+    "tooling": {
+      "type": "object",
+      "description": "Stack recomendado para operar as réguas, dimensionado ao tamanho da base e apetite operacional.",
+      "required": ["recommended_tool", "rationale", "integrations", "alternatives"],
+      "properties": {
+        "recommended_tool": {
+          "type": "string",
+          "description": "UMA ferramenta principal recomendada (ex.: 'Klaviyo', 'RD Station + ManyChat')."
+        },
+        "rationale": {
+          "type": "string",
+          "description": "Por que essa ferramenta e não outra — ancorado no tamanho da base, canal e no que o cliente já usa."
+        },
+        "integrations": {
+          "type": "array",
+          "description": "O que precisa ser conectado (plataforma da loja, checkout, WhatsApp API/HSM, pixel, etc.).",
+          "items": { "type": "string" }
+        },
+        "alternatives": {
+          "type": "array",
+          "description": "2-3 alternativas com o trade-off de cada.",
+          "items": {
+            "type": "object",
+            "required": ["name", "tradeoff"],
+            "properties": {
+              "name": { "type": "string" },
+              "tradeoff": { "type": "string", "description": "Quando faria sentido / o que se ganha e se perde." }
+            }
+          }
+        }
+      }
+    },
+    "crm_kpis": {
+      "type": "array",
+      "description": "KPIs de retenção com estado atual (do ee-s3-ecom-funil quando existir) e meta pós-régua. Mínimo: taxa de recompra, LTV, open/CTR, receita por régua.",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["metric", "current", "target", "tone"],
+        "properties": {
+          "metric": {
+            "type": "string",
+            "description": "Nome do KPI (ex.: 'Taxa de recompra', 'LTV', 'Open rate', 'Receita por régua')."
+          },
+          "current": {
+            "type": ["string", "number", "null"],
+            "description": "Valor atual (do funil). null se indisponível — adicionar unavailable_reason no objeto."
+          },
+          "target": {
+            "type": ["string", "number"],
+            "description": "Meta pós-régua, realista e ancorada em benchmark de e-commerce BR."
+          },
+          "unavailable_reason": {
+            "type": "string",
+            "description": "Obrigatório quando current é null."
+          },
+          "tone": { "$ref": "#/$defs/tone" }
+        }
+      }
+    },
+    "key_leverage_point": {
+      "type": "object",
+      "description": "Régua de maior retorno — tipicamente pós-compra → recompra. Ganha hero visual no portal.",
+      "required": ["headline", "context", "numbered_reasons", "discussion_anchor"],
+      "properties": {
+        "headline": {
+          "type": "string",
+          "description": "Frase-manchete do ponto (pode ir como quote)."
+        },
+        "context": {
+          "type": "string",
+          "description": "Contexto em 2-3 linhas explicando por que esta é a régua de maior retorno."
+        },
+        "numbered_reasons": {
+          "type": "array",
+          "description": "Razões numeradas (2-4) que sustentam a priorização.",
+          "minItems": 2,
+          "items": { "type": "string" }
+        },
+        "discussion_anchor": {
+          "type": "string",
+          "description": "Por que este é o ponto de conversa com a stakeholder."
+        }
+      }
+    },
+    "honesty_alert": {
+      "type": "string",
+      "description": "Opcional. Fragilidade encontrada (base sem opt-in, base pequena demais para segmentar, sem ferramenta e sem quem opere) e o que fazer antes de disparar. Nunca omitir se a realidade justifica."
+    }
+  }
+}

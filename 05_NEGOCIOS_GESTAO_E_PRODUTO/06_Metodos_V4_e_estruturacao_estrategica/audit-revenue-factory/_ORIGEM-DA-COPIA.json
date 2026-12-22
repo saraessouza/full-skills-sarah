@@ -1,0 +1,25 @@
+{
+  "name": "audit-revenue-factory",
+  "description": "Auditar um sistema de receita ponta a ponta, localizar sua principal restrição e priorizar a próxima intervenção com base em dados. Usar quando houver queda ou estagnação de receita, funil inconsistente, CAC alto, conversão baixa, no-show, churn ou dúvida sobre onde marketing, vendas e retenção estão travando.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\audit-revenue-factory\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\audit-revenue-factory\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\audit-revenue-factory\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\audit-revenue-factory\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\audit-revenue-factory.zip::audit-revenue-factory/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\audit-revenue-factory\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c787498a781524299f85acd707cb8c87b8ac25d092640b4148075593020cc435",
+  "tags": []
+}

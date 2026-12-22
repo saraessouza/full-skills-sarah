@@ -1,0 +1,22 @@
+{
+  "name": "ee-s3-identidade-visual",
+  "description": "[DEPRECADA — substituída por ee-s3-manual-marca] NÃO usar em novos clientes; mantida apenas como histórico. O conceito de identidade visual (paleta, tipografia, diretrizes de forma, prompts de logo) foi unificado em ee-s3-manual-marca.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s3-identidade-visual\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s3-identidade-visual\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s3-identidade-visual\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "77edeb514a9091e20ce50d0cc941dc7487baddc290ba4a835bda15cb977cb76d",
+  "tags": [
+    "Design"
+  ]
+}

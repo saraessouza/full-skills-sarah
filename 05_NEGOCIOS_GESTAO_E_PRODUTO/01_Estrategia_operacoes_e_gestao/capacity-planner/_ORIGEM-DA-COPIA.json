@@ -1,0 +1,18 @@
+{
+  "name": "capacity-planner",
+  "description": "Headcount and delivery-capacity planning — effective capacity from raw headcount, hire/contract/defer scenarios, and capacity-vs-commitment gap reports. Use when planning a quarter, sizing a hiring ask, or testing whether a roadmap fits.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\capacity-planner\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\capacity-planner\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9da81834f5ec174795e102789f754524367f9d0f87f9371641a936ff8ff1edd0",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "moeda-social",
+  "description": "Encontra ângulos que fazem o público parecer interessante, informado, competente ou pertencente ao compartilhar.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/02-moeda-social/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "0bb80405d531fb0de8febf597589b45c4b79ef8cb7f72ae1307852ef4e026e54",
+  "tags": [
+    "Social media"
+  ]
+}

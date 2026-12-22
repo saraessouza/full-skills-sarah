@@ -1,0 +1,18 @@
+{
+  "name": "senior-pm",
+  "description": "Senior PM for enterprise software and SaaS — portfolio management, quantitative risk analysis, prioritization, and executive reporting. Use for portfolio health reviews, board-ready status reports, and multi-project risk/capacity analysis.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-pm\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-pm\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "349aeb2a70fff02c34ee1c6d2c5c0d6dfd522d51972f32258c0587401c43830d",
+  "tags": []
+}

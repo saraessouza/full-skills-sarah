@@ -1,0 +1,18 @@
+{
+  "name": "analytics-engineer",
+  "description": "Analytics engineering across data modeling, dbt, transformation, and semantic layers. Use when building dbt models, designing star schemas, writing staging or mart SQL, configuring data tests, or optimizing warehouse queries.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\analytics-engineer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\analytics-engineer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "737a52c021986d615c13b4e237c23a509d6d0cbee461c827fd3d9224baca093a",
+  "tags": []
+}

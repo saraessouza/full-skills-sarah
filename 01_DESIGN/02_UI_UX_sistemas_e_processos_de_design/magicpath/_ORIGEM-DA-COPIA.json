@@ -1,0 +1,18 @@
+{
+  "name": "magicpath",
+  "description": "Use when the user mentions MagicPath, designs, UI components, themes, canvas selections, or repo-to-canvas UI work; run magicpath-ai to search, inspect, install, or author components.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\magicpath\\skills\\magicpath\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "da90a5faf3d5f11574a5b6c16f60f0ff9b5119f65f94cb53032a4b3f5476bb1d",
+  "tags": [
+    "Design"
+  ]
+}

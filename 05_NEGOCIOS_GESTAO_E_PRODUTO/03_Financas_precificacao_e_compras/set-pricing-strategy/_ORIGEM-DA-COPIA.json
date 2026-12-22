@@ -1,0 +1,25 @@
+{
+  "name": "set-pricing-strategy",
+  "description": "Analisar ou definir preço, pacotes e descontos considerando valor percebido, willingness to pay, custos, margem, markup, elasticidade e resposta competitiva. Usar para lançamento, reajuste, mudança de pacote, queda de margem, guerra de preços ou simulação do impacto de preço e volume no lucro.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\set-pricing-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\set-pricing-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\set-pricing-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\set-pricing-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\set-pricing-strategy.zip::set-pricing-strategy/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\set-pricing-strategy\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ab739bc0a6daa22ad9187592904503afec158afdfbce31962414799ad1eedc97",
+  "tags": []
+}

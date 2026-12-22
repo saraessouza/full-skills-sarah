@@ -1,0 +1,16 @@
+{
+  "name": "ecc-conventions",
+  "description": "Development conventions and patterns for ECC. JavaScript project with conventional commits.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/.agents/skills/ecc-conventions/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "8c0ee3a99957a590b7bd36fd7cf426a38820af9bf95e9e7c59656ae1a532b0e1",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ee-revisao-semanal",
+  "description": "Executa pente-fino de fim de semana no consolidado + outputs. Lê de baixo pra cima (semana mais recente primeiro), mapeia a EVOLUÇÃO estratégica (briefing/hipótese inicial → diagnóstico → decisão), detecta divergências factuais reais e gaps narrativos, e propõe atualizações pontuais nos outputs que alimentam o portal. Após aprovação, regenera portal + consolidated automaticamente. Use quando o operador disser 'revisar semana', 'fechar ciclo', 'revisão semanal', ou ao final de qualquer semana com todas as skills completas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-revisao-semanal\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "cb326074d3cc25a1c8a3de0d5454f5d3af4f357e71fe6d13a0721c116f39f6c7",
+  "tags": []
+}

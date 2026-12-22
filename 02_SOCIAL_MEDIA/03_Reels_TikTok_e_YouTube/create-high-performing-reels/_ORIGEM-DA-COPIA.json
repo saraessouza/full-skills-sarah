@@ -1,0 +1,27 @@
+{
+  "name": "create-high-performing-reels",
+  "description": "Criar ou revisar conceito, roteiro, storyboard e plano de teste para Reels nativos de Instagram ou Facebook, incluindo adaptação para anúncios. Usar quando o usuário pedir ideias, hooks, roteiro vertical, story types, melhoria de retenção, adaptação de ativos ou conformidade com práticas criativas de Reels.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "03_Reels_TikTok_e_YouTube",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\create-high-performing-reels\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\create-high-performing-reels\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\create-high-performing-reels\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\create-high-performing-reels\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\create-high-performing-reels.zip::create-high-performing-reels/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\create-high-performing-reels\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fc81fe190002b87e7bc401597f993785c795f9c382b2416f5b065b7bb455e3c4",
+  "tags": [
+    "Social media"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Desenhar Arquitetura de Receita"
+  short_description: "Projete modelos sustentáveis de receita recorrente"
+  default_prompt: "Use $design-revenue-architecture para desenhar a arquitetura de receita deste negócio."

@@ -1,0 +1,25 @@
+{
+  "name": "deploy-strategy-with-gpd",
+  "description": "Desdobrar formulação estratégica em metas anuais, projetos e responsabilidades usando Gerenciamento pelas Diretrizes (GPD/Hoshin Kanri). Usar quando a organização possui prioridades dispersas, metas sem plano, projetos desconectados ou precisa alinhar níveis executivo, tático e operacional em torno de resultados.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\deploy-strategy-with-gpd\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\deploy-strategy-with-gpd\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\deploy-strategy-with-gpd\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\deploy-strategy-with-gpd\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\deploy-strategy-with-gpd.zip::deploy-strategy-with-gpd/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\deploy-strategy-with-gpd\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "87eb4dffa7b5721272cde7e6037217ccce5cebc81277cbca8bc5844263280fe2",
+  "tags": []
+}

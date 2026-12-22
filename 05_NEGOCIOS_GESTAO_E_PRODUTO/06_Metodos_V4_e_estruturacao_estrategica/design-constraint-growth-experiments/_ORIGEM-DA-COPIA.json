@@ -1,0 +1,25 @@
+{
+  "name": "design-constraint-growth-experiments",
+  "description": "Identificar uma única restrição de crescimento ou receita com os cinco passos da TOC e criar, refutar, priorizar, executar e documentar hipóteses experimentais com três agentes obrigatórios — Winning by Design, RDS Estatístico e Growth Hacker. Usar quando o usuário quiser transformar o objetivo de um projeto de cliente em um backlog R-ID/E-ID, User Stories INVEST, testes causais, ICE Score, workflow multidisciplinar, métricas, prazos, DRI, resultados e aprendizados no Ekyte.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design-constraint-growth-experiments\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\design-constraint-growth-experiments\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\design-constraint-growth-experiments\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\design-constraint-growth-experiments\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\design-constraint-growth-experiments.zip::design-constraint-growth-experiments/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\design-constraint-growth-experiments\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "71cb86e0f4b164fb4d24a31cd4341cc0ddf03792cacf5394f8714423c2687c28",
+  "tags": []
+}

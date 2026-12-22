@@ -1,0 +1,18 @@
+{
+  "name": "procurement-optimizer",
+  "description": "Cut software and services spend through seat-utilisation analysis, redundant-tool detection, and renewal-timing leverage. Use when auditing SaaS spend, preparing a renewal negotiation, or hunting a budget-reduction target.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\procurement-optimizer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\procurement-optimizer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "65025f47c518c98b27066cad5e3a692b53da3cb8af935cc715187861e856f05e",
+  "tags": []
+}

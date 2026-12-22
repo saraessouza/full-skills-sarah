@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analisar Concorrência e Portfólio"
+  short_description: "Avalie mercado, rivais e escolhas de portfólio"
+  default_prompt: "Use $analyze-competition-and-portfolio para avaliar concorrentes e recomendar o portfólio."

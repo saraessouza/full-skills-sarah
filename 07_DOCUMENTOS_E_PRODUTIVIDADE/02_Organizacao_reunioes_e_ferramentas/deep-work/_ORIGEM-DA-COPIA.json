@@ -1,0 +1,18 @@
+{
+  "name": "deep-work",
+  "description": "Protect, design, and measure focused work — block defence, session structure, interruption budgets, and deep-work ratio. Use when the calendar is fragmented, focus blocks keep getting eaten, or output has stalled.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\deep-work\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\deep-work\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "d30b1789b516e16773d7871f6d59a5d3ffba33aa7345ab76b1179d7e3b437ad8",
+  "tags": []
+}

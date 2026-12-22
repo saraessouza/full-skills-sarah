@@ -1,0 +1,18 @@
+{
+  "name": "workthrough",
+  "description": "Automatically document all development work and code modifications in a structured workthrough format. Use this skill after completing any development task, bug fix, feature implementation, or code refactoring to create comprehensive documentation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\workthrough\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\workthrough\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "22934f160523ed7d4daf76773a233b91f810154a5ac0588e2e5b72088bbe5980",
+  "tags": []
+}

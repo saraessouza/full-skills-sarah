@@ -1,0 +1,18 @@
+{
+  "name": "azure-cloud-architect",
+  "description": "Design, review, and validate Azure cloud architectures. Use when choosing Azure compute, storage, networking, or identity services, or applying the Azure Well-Architected Framework to a workload.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\azure-cloud-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\azure-cloud-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f2c461e5b9e6a49f86854b9e4484f75a366cf33d4a3fdb7d5126968905749fb2",
+  "tags": []
+}

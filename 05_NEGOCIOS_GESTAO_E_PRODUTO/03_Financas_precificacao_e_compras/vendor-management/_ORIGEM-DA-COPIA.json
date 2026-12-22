@@ -1,0 +1,18 @@
+{
+  "name": "vendor-management",
+  "description": "Vendor lifecycle — weighted selection scorecards, risk tiering, renewal and notice-deadline tracking, spend concentration, and SLA credits. Use when selecting a vendor, preparing a renewal, or reviewing a vendor portfolio.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\vendor-management\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\vendor-management\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ab6ef356242ee4e8341b921c22768af2e30db7327b1b25f957e04dc28226c1d9",
+  "tags": []
+}

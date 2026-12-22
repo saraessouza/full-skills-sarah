@@ -1,0 +1,18 @@
+{
+  "name": "figma-use-figjam",
+  "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has foundational context for using the use_figma tool.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\figma\\skills\\figma-use-figjam\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "7e0e88f42cadb4173b0cd1cc7ee4d3ac1614767182c2c86ad57c4551d12720ca",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "seo",
+  "description": "审计、规划并实施SEO改进，涵盖技术SEO、页面优化、结构化数据、核心网页指标和内容策略。当用户希望提升搜索可见性、进行SEO修复、使用架构标记、处理站点地图/robots文件或进行关键词映射时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/seo/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "f85464a00a26f490a62c67669dcfd5ed714f9eb32e171aca8e445f7a3f772da6",
+  "tags": []
+}

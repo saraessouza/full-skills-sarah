@@ -1,0 +1,18 @@
+{
+  "name": "porters-five-forces",
+  "description": "Porter's Five Forces — analyze the competitive intensity and attractiveness of an industry. Use when evaluating a new market entry, diagnosing margin pressure, designing a defensive strategy, or auditing industry-level positioning.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\porters-five-forces\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\porters-five-forces\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "484bf813a87712480d4610e6ef43d87ef73cfc28704b732bff211a6a4fa81785",
+  "tags": []
+}

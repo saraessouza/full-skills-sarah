@@ -1,0 +1,18 @@
+{
+  "name": "code-reviewer",
+  "description": "Code review automation for TypeScript, JavaScript, Python, Go, Swift, and Kotlin. Analyzes PRs for complexity, risk, SOLID violations, and code smells. Use when reviewing PRs, analyzing code quality, or generating review checklists.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\code-reviewer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\code-reviewer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "250afddbb1c3b2d87180e7c28553bd5f3336af5bbb4067225901f26315ca99ed",
+  "tags": []
+}

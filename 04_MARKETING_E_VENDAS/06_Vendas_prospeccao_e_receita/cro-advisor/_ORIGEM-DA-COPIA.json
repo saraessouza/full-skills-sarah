@@ -1,0 +1,18 @@
+{
+  "name": "cro-advisor",
+  "description": "Revenue leadership for B2B SaaS: forecasting, sales model design, pricing, and net revenue retention. Use when designing the revenue engine, setting quotas, modeling NRR, evaluating pricing, or scaling sales teams.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\cro-advisor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\cro-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "58a451afa6efbdbc6df11631bb6e26439cb7f613cc2a0dd4b69e07f3dbce4024",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "strategic-compact",
+  "description": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction.",
+  "kind": "Skill",
+  "language": "Chinês tradicional",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-TW/skills/strategic-compact/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês tradicional"
+  ],
+  "fingerprint": "470913c16ce2fd052519de99ea5030bdbb5cff319b833f959e98978055c9e497",
+  "tags": []
+}

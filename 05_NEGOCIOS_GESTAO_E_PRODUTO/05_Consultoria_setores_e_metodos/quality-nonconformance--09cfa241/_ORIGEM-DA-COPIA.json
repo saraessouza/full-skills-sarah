@@ -1,0 +1,17 @@
+{
+  "name": "quality-nonconformance",
+  "description": "日本語翻訳：このファイルは quality-nonconformance 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/quality-nonconformance/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "09cfa2412a3e89b41efe47c6beddbfe69de73688b0ee5db126f3815565e96b53",
+  "tags": []
+}

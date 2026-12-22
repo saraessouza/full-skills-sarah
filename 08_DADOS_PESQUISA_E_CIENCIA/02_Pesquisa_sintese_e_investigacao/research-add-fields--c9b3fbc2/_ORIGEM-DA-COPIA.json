@@ -1,0 +1,16 @@
+{
+  "name": "research-add-fields",
+  "description": "向现有调研outline补充字段定义。",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-zh\\research-add-fields\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "c9b3fbc25c89879c52aa5e3677c7cc9803e1219ce1fbf991023f2e41d362122c",
+  "tags": []
+}

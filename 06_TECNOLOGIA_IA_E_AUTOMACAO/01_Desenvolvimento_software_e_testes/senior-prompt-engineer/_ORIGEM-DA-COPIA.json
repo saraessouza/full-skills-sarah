@@ -1,0 +1,18 @@
+{
+  "name": "senior-prompt-engineer",
+  "description": "Prompt engineering and LLM evaluation. Use when optimizing prompts, designing prompt templates, evaluating LLM outputs, building agentic systems, implementing RAG, creating few- shot examples, or designing structured-output workflows.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-prompt-engineer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-prompt-engineer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "daa2a28471f894be93293a45cdff7bda0b3cdeef863670d424818842a821cbe2",
+  "tags": []
+}

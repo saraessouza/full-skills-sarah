@@ -1,0 +1,18 @@
+{
+  "name": "ms365-tenant-manager",
+  "description": "Microsoft 365 tenant administration for Global Administrators. Use for tenant setup, Azure AD user management, Exchange Online and Teams config, Conditional Access policies, license management, and PowerShell bulk-operation scripts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ms365-tenant-manager\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ms365-tenant-manager\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "73a2677883a36c1eceab0fa8ec7b2b0998dba1b0a0f90df411c6cabf56178611",
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "brand-measurement",
+  "description": "Define KPIs, metrics, and tracking systems to measure brand health, awareness, perception, and equity over time. Use when the user says \"brand measurement\", \"brand metrics\", \"how do we measure the brand\", \"brand KPIs\", \"brand health tracking\", \"brand awareness metrics\", \"brand equity measurement\", \"is our brand working\", \"brand ROI\", \"brand performance\", \"brand tracking\", \"brand health score\", \"prove brand value\", \"brand dashboard\", or needs to show stakeholders whether brand investment is delivering results.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-measurement\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-measurement\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e84a36256deaf68865184ba09181fc9c8d5e86f2643b68bacd8dbac0aa4ad13f",
+  "tags": [
+    "Design"
+  ]
+}

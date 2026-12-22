@@ -1,0 +1,16 @@
+{
+  "name": "model-audit-tieout",
+  "description": "Use when auditing existing Public Equity Investing models or spreadsheets. Do not use to build a new model from scratch.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\public-equity-investing\\skills\\model-audit-tieout\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "969858754e78c935d631de895a0115abeb17229924826e6826f991c0c8bf645d",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "pr-review-expert",
+  "description": "Systematic PR review with blast-radius analysis, security scanning, and breaking-change and test-coverage deltas. Use when reviewing PRs that touch shared libraries, APIs, database schemas, auth, or security-sensitive code.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\pr-review-expert\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\pr-review-expert\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f1ca98e72cd16f99b0fa836c29acfceb0689b95c756c861a83809acf316b2c19",
+  "tags": []
+}

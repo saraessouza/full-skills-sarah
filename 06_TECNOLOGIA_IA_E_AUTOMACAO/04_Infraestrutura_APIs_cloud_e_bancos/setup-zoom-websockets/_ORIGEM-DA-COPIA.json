@@ -1,0 +1,17 @@
+{
+  "name": "setup-zoom-websockets",
+  "description": "Use when building Zoom WebSockets.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins-backup-1WQlTl\\repo\\plugins\\zoom\\skills\\websockets\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\websockets\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "e3babd890dead1212bfcb54570faabeef3ea087d730b87738d39dffe35745c5c",
+  "tags": []
+}

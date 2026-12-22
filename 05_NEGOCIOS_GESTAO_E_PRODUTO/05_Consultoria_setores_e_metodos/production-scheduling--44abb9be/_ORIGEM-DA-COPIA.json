@@ -1,0 +1,17 @@
+{
+  "name": "production-scheduling",
+  "description": "日本語翻訳：このファイルは production-scheduling 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/production-scheduling/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "44abb9be1bf7b03685167c093eed3966d819bc3ae604de0f78035c91899235ef",
+  "tags": []
+}

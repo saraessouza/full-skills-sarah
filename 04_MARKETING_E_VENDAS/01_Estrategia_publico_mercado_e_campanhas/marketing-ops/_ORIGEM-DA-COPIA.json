@@ -1,0 +1,18 @@
+{
+  "name": "marketing-ops",
+  "description": "Central marketing operations hub for MarTech stack, automation, attribution, campaign orchestration, and skill routing. Use when routing marketing questions, orchestrating multi-skill campaigns, or managing the MarTech stack and automation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\marketing-ops\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\marketing-ops\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "04433203883c719b4887659e50e2738e67beb96cd45a3dd1494681a8bd58d815",
+  "tags": []
+}

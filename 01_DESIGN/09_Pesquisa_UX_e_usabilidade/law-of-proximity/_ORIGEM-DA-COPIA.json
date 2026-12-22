@@ -1,0 +1,30 @@
+{
+  "name": "law-of-proximity",
+  "description": "Apply the Law of Proximity to group related elements through spatial relationships.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\law-of-proximity\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::law-of-proximity/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\law-of-proximity\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\law-of-proximity\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::law-of-proximity/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\law-of-proximity\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::law-of-proximity/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\law-of-proximity\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::law-of-proximity/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "07c78e3c7342f15fcd56e0b225cc1dbbb3def9da02cd7de4e09ee3baae6d9111",
+  "tags": [
+    "Design"
+  ]
+}

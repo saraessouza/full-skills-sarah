@@ -1,0 +1,16 @@
+{
+  "name": "remotion-interactivity",
+  "description": "Structure Remotion markup for interactivity",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-interactivity\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "04e5f7ab15824c221119eebd6f9cefcd73aa36d06bc36d4d9eb2c66d61fb04fd",
+  "tags": []
+}

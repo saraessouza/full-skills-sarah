@@ -1,0 +1,18 @@
+{
+  "name": "prompt-enhancer",
+  "description": "Enhance user prompts by analyzing project context (code structure, dependencies, conventions, existing patterns). Use when users provide brief development requests that would benefit from project-specific context to generate more accurate, contextually-aware prompts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\prompt-enhancer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\prompt-enhancer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "319132b86f5fd6a2e0038ce556c7c2ef052b13b23064a2d196e13ac9eeee7ea0",
+  "tags": []
+}

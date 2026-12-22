@@ -1,0 +1,19 @@
+{
+  "name": "canva-social-media-campaign",
+  "description": "Create a coordinated, editable Instagram campaign in Canva from user-provided brand references, public websites, images or existing designs. By default it confirms a short plan, then builds a portrait feed post, a three-page carousel in one design, and a 15-second vertical video with a logo end card stitched into one MP4. Use when the user asks to \"make a social campaign\", \"create an Instagram campaign for this brand\", \"turn our website into a post, carousel and reel\", or \"launch campaign for our sale\", even if they do not name Canva. Preserves the user's intent and supplied assets. Not for a single Instagram post (canva-instagram-post), other sizes of an existing design (canva-resize-for-social-media), or a product-photo ad (canva-product-ad).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "06_Canva_e_Adobe",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\canva\\17.0.4\\skills\\canva-social-media-campaign\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "0c2a76a4979a3796f6b97725320f2234d0a9e1d863da537b0d0e470a520233b0",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

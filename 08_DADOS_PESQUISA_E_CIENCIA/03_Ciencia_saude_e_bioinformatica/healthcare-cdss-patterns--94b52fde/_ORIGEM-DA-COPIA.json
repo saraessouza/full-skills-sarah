@@ -1,0 +1,17 @@
+{
+  "name": "healthcare-cdss-patterns",
+  "description": "临床决策支持系统（CDSS）开发模式。药物相互作用检查、剂量验证、临床评分（NEWS2、qSOFA）、警报严重性分类以及集成到电子病历工作流程中。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/healthcare-cdss-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "94b52fde004f86cd644efb22172f2f0dd74bbb75a7ca0e932b749e2f77f051ae",
+  "tags": []
+}

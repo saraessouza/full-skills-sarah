@@ -1,0 +1,30 @@
+{
+  "name": "critique-information-density",
+  "description": "Critique a screen's information density — cognitive load, content prioritisation, scanning patterns, and progressive disclosure.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\critique-information-density\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::critique-information-density/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\critique-information-density\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\critique-information-density\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::critique-information-density/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\critique-information-density\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::critique-information-density/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\critique-information-density\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::critique-information-density/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "3de4bd693d3d8cac6e86697dedea8ff6b6e0d39d86961e38f0adafe3406137a2",
+  "tags": [
+    "Design"
+  ]
+}

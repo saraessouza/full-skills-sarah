@@ -1,0 +1,19 @@
+{
+  "name": "crosspost",
+  "description": "跨X、LinkedIn、Threads和Bluesky的多平台内容分发。使用内容引擎模式根据平台适配内容。从不跨平台发布相同内容。当用户希望跨社交平台分发内容时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/crosspost/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "3ed7c4175bb818aece016725fa6d33d7ebc7a28c1c6cb586ec6269778f8e6dc6",
+  "tags": [
+    "Social media"
+  ]
+}

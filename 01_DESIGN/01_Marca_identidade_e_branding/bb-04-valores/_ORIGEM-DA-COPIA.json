@@ -1,0 +1,20 @@
+{
+  "name": "bb-04-valores",
+  "description": "BB 04 · Valores — define os valores centrais (core values) da marca como comportamentos próprios, não palavras de parede, pelo método Business Branding: experiências negativas → sentimentos → experiência positiva → sentimento desejado, valores escritos com verbos e linguagem da casa, frase de significado e prova de comportamento. Use quando pedirem valores, princípios, cultura, código de conduta da marca, 'o que defendemos', ou quando os valores atuais forem genéricos (integridade, respeito, excelência, inovação). Também serve para valores de marca pessoal e de times.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-04-valores\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-04-valores\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0bca03923137e06ee7b03f6372938b34da22acc640c40ff91d749c2c8246ac2f",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "ci-cd-pipeline-builder",
+  "description": "Design and generate CI/CD pipelines from project stack signals across GitHub Actions, GitLab CI, CircleCI, and Buildkite. Use when bootstrapping CI, migrating pipelines, adding deployment gates, or optimizing build times.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ci-cd-pipeline-builder\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ci-cd-pipeline-builder\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ac7a8f4a89f5cd989908b0d4daf0fef11cfb286dd2e1d7c4cc923d76b55fa3fe",
+  "tags": []
+}

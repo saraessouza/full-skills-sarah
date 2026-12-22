@@ -1,0 +1,17 @@
+{
+  "name": "laravel-verification",
+  "description": "日本語翻訳：このファイルは laravel-verification 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/laravel-verification/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "c15c185e98623c5b0497f31c99883b59983f341fb8e4c264e659514ca02b69f9",
+  "tags": []
+}

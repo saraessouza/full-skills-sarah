@@ -1,0 +1,25 @@
+{
+  "name": "improve-results-with-pdca",
+  "description": "Resolver problemas de desempenho e estabilizar melhorias usando PDCA/MASP, análise de fenômeno, causa, plano de ação, verificação e padronização. Usar para desvios de meta, falhas recorrentes, variação de processo, qualidade insuficiente ou iniciativas que exigem disciplina de melhoria contínua.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\improve-results-with-pdca\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\improve-results-with-pdca\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\improve-results-with-pdca\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\improve-results-with-pdca\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\improve-results-with-pdca.zip::improve-results-with-pdca/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\improve-results-with-pdca\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "93ab94bbca95df90aca8ccf345929ab6fba13556d9a61eb6eb4a56650847ad87",
+  "tags": []
+}

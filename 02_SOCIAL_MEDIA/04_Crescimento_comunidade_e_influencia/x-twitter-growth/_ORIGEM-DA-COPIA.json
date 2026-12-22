@@ -1,0 +1,18 @@
+{
+  "name": "x-twitter-growth",
+  "description": "This skill should be used when the user asks to \"analyze tweets\", \"grow on Twitter\", \"build Twitter threads\", \"optimize X posting schedule\", \"track follower growth\", \"improve tweet engagement\", or \"create a Twitter content strategy\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "04_Crescimento_comunidade_e_influencia",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\x-twitter-growth\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "53f7e718b490fe49ab80fc1758042bbeeba522ab7e70d1a621496bfabcf2aa82",
+  "tags": [
+    "Social media"
+  ]
+}

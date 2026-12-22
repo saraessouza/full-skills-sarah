@@ -1,0 +1,18 @@
+{
+  "name": "playwright-pro",
+  "description": "End-to-end testing with Playwright: test generation, page objects, locator strategy, flaky- test diagnosis, visual regression, and CI integration. Use when writing E2E tests, fixing flaky tests, or migrating from Cypress/Selenium.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\playwright-pro\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\playwright-pro\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "dbc916f0ead4d814213da3a20df7d1920a4c7aae22f577d4a218c611f7169e36",
+  "tags": []
+}

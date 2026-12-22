@@ -1,0 +1,18 @@
+{
+  "name": "roadmap-communicator",
+  "description": "Translate one internal roadmap into audience-appropriate formats with confidence-band discipline. Use when preparing a roadmap readout, tailoring it for an exec, customer, eng, or sales audience, or auditing over-promise risk.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\roadmap-communicator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\roadmap-communicator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4ffed9e2d410bb7e915965b3134e06ed701bd4cd932ecc83650202859860f158",
+  "tags": []
+}

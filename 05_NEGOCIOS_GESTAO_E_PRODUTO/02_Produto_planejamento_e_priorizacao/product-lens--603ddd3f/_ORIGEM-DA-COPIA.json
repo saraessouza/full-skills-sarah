@@ -1,0 +1,17 @@
+{
+  "name": "product-lens",
+  "description": "日本語翻訳：このファイルは product-lens 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/product-lens/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "603ddd3f1e71460d28cf450f03c0769d3de0b992a8fc14a16ec06bdccbf8b543",
+  "tags": []
+}

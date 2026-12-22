@@ -1,0 +1,16 @@
+{
+  "name": "notion-weekly-project-digest",
+  "description": "Produces evidence-based weekly project or team updates by comparing reporting periods, tasks, decisions, and blockers in Notion. Use for recurring status digests; use spec-to-implementation for requirement-level implementation tracking.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\notion\\3.0.9\\skills\\notion-weekly-project-digest\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "35a397ec96058eb5440d40826d9d79b265f89d10704abf8ab05080e6a4d0e1a0",
+  "tags": []
+}

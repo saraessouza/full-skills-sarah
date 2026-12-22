@@ -1,0 +1,18 @@
+{
+  "name": "ee-s1-auditoria-comunicacao",
+  "description": "Audita todos os pontos de contato digitais do cliente (site, Instagram, anúncios, GMB, WhatsApp) e gera matriz de gaps com quick wins. Usa capacidade multimodal para analisar screenshots. Use quando o operador disser 'auditoria', 'comunicação', 'pontos de contato', 'gaps', ou após completar ee-s1-persona-icp.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s1-auditoria-comunicacao\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "75ec4e362fc7075839e1cad847c202389cf14502c6c0f4fbcd502828dd2bf770",
+  "tags": [
+    "Social media"
+  ]
+}

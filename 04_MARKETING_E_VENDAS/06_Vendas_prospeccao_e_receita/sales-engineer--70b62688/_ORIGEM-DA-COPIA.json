@@ -1,0 +1,18 @@
+{
+  "name": "sales-engineer",
+  "description": "Analyzes RFP responses for coverage gaps, builds competitive feature matrices, and plans proof-of-concept engagements for pre-sales engineering",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\sales-engineer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\sales-engineer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "70b62688571391c91301622fe7a41d2798598c11099e0b5c05abbc9d1f579c29",
+  "tags": []
+}

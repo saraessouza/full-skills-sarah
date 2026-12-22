@@ -1,0 +1,18 @@
+{
+  "name": "content-production",
+  "description": "Full content production pipeline from blank page to publish-ready piece: research, briefs, drafting, SEO, readability, and editorial gates. Use when writing blog posts, articles, guides, or long-form content end-to-end at scale.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\content-production\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\content-production\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c79afa69b8b8a097dd45c38f24da54f9d21fc0c2951a44d19b572d317e4c51ae",
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "verification-loop",
+  "description": "Claude Code 会话的全面验证系统。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/verification-loop/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "29f07315ff04c77adb1a60b9043345e9220db2efdd314c2727e63ffdf7bc3ea7",
+  "tags": []
+}

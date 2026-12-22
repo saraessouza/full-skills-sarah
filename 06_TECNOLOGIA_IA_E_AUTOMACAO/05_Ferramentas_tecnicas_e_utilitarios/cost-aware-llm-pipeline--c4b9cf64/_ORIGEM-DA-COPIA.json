@@ -1,0 +1,17 @@
+{
+  "name": "cost-aware-llm-pipeline",
+  "description": "LLM APIの使用量のコスト最適化パターン — タスクの複雑さによるモデルルーティング、予算追跡、リトライロジック、プロンプトキャッシング。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/cost-aware-llm-pipeline/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "c4b9cf6414ff8c0e1a7f10470e5167af619cf9b98e9bff218dbc5e7f8e0b6043",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "nextjs15-init",
+  "description": "Use when user wants to create a new Next.js 15 project (Todo/Blog/Dashboard/E-commerce/Custom domain) with App Router, ShadCN, Zustand, Tanstack Query, and modern Next.js stack",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\nextjs15-init\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\nextjs15-init\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "67b2d3b316eac1c30b0ea24b1667b9b6ac72140f09d9ff3e8377a220628b8797",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "cs-onboard",
+  "description": "Structured C-suite onboarding via a founder interview that captures company context into a persistent file used by all advisory skills. Use when setting up advisory context, refreshing stale context, or onboarding a new executive.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\cs-onboard\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\cs-onboard\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f8236865a33fd8d1229f1e6e62788bbd330d7a23d01a0bc3e49fd38327ae2e82",
+  "tags": []
+}

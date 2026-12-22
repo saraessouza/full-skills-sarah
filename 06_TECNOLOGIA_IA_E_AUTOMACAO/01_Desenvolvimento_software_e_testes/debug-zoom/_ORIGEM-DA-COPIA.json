@@ -1,0 +1,16 @@
+{
+  "name": "debug-zoom",
+  "description": "Use when debugging issues.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\debug-zoom\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "db2dd4163bad57fc9f0ea937da02465a6555b19f0ee36428a581fdf7da43d2bc",
+  "tags": []
+}

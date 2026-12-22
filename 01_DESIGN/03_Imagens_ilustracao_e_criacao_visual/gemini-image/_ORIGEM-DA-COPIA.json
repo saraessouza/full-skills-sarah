@@ -1,0 +1,23 @@
+{
+  "name": "gemini-image",
+  "description": "Analyze images using Gemini's vision capabilities. Use for image analysis, text extraction from screenshots, and visual content understanding.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\gemini-image\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\gemini-image\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\gemini-image\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\gemini-image\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "89ce67cca74fb5bf9c3f068dc2e5977c30c47ed0f52ba810c664d9f9d3d7d692",
+  "tags": [
+    "Design"
+  ]
+}

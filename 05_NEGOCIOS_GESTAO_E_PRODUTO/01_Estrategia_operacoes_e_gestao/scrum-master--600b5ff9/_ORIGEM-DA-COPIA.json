@@ -1,0 +1,18 @@
+{
+  "name": "scrum-master",
+  "description": "Data-driven Scrum Master for sprint health scoring, Monte Carlo velocity forecasting, retrospective analysis, capacity planning, and Tuckman team coaching. Use when facilitating sprint planning, diagnosing velocity, or running retrospectives.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills-backup-20261107\\scrum-master\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\scrum-master\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "600b5ff9c2bc9aa9bcbf18824c52ce7a8213c9986dfff156edff4c26ac8691c7",
+  "tags": []
+}

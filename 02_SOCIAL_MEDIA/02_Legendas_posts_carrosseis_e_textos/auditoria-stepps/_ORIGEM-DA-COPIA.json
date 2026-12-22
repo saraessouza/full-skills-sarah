@@ -1,0 +1,18 @@
+{
+  "name": "auditoria-stepps",
+  "description": "Diagnostica conteúdo existente, identifica mecanismos presentes e propõe melhorias priorizadas sem forçar viralização.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/10-auditoria-stepps/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "6ad1ba9293fd4ad3089c542f1078939afedbacda747aba921a16b3f85ab576cf",
+  "tags": [
+    "Social media"
+  ]
+}

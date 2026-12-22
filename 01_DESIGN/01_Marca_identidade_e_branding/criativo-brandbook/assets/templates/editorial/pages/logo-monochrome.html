@@ -1,0 +1,56 @@
+<!-- PAGE TYPE: Logo — monocromático (tipo 9 do catálogo)
+     2 células grandes: positivo (preto sobre branco) + negativo (branco sobre preto).
+     Aplicação sobre fundos coloridos pertence à página 2.8 (logo-backgrounds). -->
+<div class="page" data-page-type="logo-monochrome" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="logo-mono-body">
+      <div class="side-panel">
+        <div>
+          <div class="side-kicker">{{SUBSECTION_NUMBER}} — {{SUBSECTION_TITLE}}</div>
+          <h2 class="side-title">Monocromia</h2>
+          <p class="side-description">{{MONO_DESCRIPTION}}</p>
+        </div>
+
+        <div class="side-meta">
+          <div class="side-meta-row">
+            <span class="label">Uso</span>
+            <span class="value">Impressão 1 cor, bordados, gravações</span>
+          </div>
+          <div class="side-meta-row">
+            <span class="label">Formato</span>
+            <span class="value">SVG · EPS · PDF</span>
+          </div>
+          <div class="side-meta-row">
+            <span class="label">Proibido</span>
+            <span class="value">Escala de cinza, efeito outline</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="logo-mono-grid duo">
+        <div class="logo-mono-cell white">
+          {{LOGO_BLACK}}
+          <span class="cell-label">Positivo · Preto</span>
+        </div>
+        <div class="logo-mono-cell black">
+          {{LOGO_WHITE}}
+          <span class="cell-label on-dark">Negativo · Branco</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

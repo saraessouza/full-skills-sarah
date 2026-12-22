@@ -1,0 +1,17 @@
+{
+  "name": "plankton-code-quality",
+  "description": "日本語翻訳：このファイルは plankton-code-quality 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/plankton-code-quality/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "57efa3c71e007a267a83761f969b9eafe81308d551f624a7efecd16e5809b08c",
+  "tags": []
+}

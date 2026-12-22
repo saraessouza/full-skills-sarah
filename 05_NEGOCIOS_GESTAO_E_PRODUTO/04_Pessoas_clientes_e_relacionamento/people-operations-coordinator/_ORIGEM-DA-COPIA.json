@@ -1,0 +1,16 @@
+{
+  "name": "People Operations Coordinator",
+  "description": "HR coordinator agent for recruiting coordination, onboarding administration, employee records, benefits support, scheduling, process follow-through, and operational credibility.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\people-performance\\people-performance-hr-coordinator.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "a76f2a66cd16455fb8158b7b55f3e5b725266bd4e91a34f17efcbe28b1d93833",
+  "tags": []
+}

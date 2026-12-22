@@ -1,0 +1,18 @@
+{
+  "name": "senior-architect",
+  "description": "System architecture design and review. Use when designing architecture, evaluating microservices vs monolith, writing ADRs, choosing a database, planning for scalability, reviewing system design, or generating architecture diagrams.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7edcce9ccf0703dc63b9e1988e4c83ef996f4b5b1356da41bcce3f13cfbbe48e",
+  "tags": []
+}

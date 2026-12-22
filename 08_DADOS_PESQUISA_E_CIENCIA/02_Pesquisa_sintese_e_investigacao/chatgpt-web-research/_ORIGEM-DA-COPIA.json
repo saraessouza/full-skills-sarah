@@ -1,0 +1,18 @@
+{
+  "name": "chatgpt-web-research",
+  "description": "Use the user's already signed-in official ChatGPT website account, especially GPT-5.5 Pro / ChatGPT Pro, to perform product research, market research, competitor research, second-opinion research, or any browser-only work. Load chrome:control-chrome first, then computer-use:computer-use for fallback. Save verified Markdown reports. Do not use free-account routes, OpenAI API, local models, web search, or memory when the real ChatGPT web page is available.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\chatgpt-web-research\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\chatgpt-web-research\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9eb67c79bf8a6183cfc4146240a4f9cffa2715b3e5e558527ef317fa19951122",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "figma-implement-motion",
+  "description": "Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion from a Figma design — user mentions \"implement this motion\", \"add animation from Figma\", \"animate this component\", provides a Figma URL whose node is animated, or when `get_design_context` returns motion data or instructs you to call `get_motion_context`.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\figma\\25.0.0\\skills\\figma-implement-motion\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "db69a4eaef4c20a4cb6815e1e6ce57e855e8939ce9681f8df531c7e18e60f2a5",
+  "tags": [
+    "Design"
+  ]
+}

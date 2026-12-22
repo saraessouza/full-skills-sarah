@@ -1,0 +1,6 @@
+interface:
+  display_name: "Pesquisa e repertório verificável"
+  short_description: "Pesquisa e repertório verificável"
+  default_prompt: "Use $sm-pesquisa para continuar o trabalho deste cliente a partir do Drive e do estado aprovado."
+policy:
+  allow_implicit_invocation: true

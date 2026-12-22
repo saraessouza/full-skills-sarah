@@ -1,0 +1,17 @@
+{
+  "name": "remotion-video-creation",
+  "description": "Remotion 最佳实践 - 在 React 中创建视频。29 条领域特定规则，涵盖 3D、动画、音频、字幕、图表、过渡等。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/remotion-video-creation/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "b22f2d22fb9ddabc2cb68caba811acda2f4651254d857cd34ec027a113594d1e",
+  "tags": []
+}

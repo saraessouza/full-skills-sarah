@@ -1,0 +1,17 @@
+{
+  "name": "manim-video",
+  "description": "日本語翻訳：このファイルは manim-video 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/manim-video/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "28d1a20705a284c243e57a0527937b43970d9f278e07fa97c418deaa19d9c5dd",
+  "tags": []
+}

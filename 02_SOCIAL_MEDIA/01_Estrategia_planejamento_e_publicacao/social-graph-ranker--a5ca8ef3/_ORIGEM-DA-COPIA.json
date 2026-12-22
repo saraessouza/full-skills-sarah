@@ -1,0 +1,19 @@
+{
+  "name": "social-graph-ranker",
+  "description": "XとLinkedInでのウォームイントロ発見、ブリッジスコアリング、ネットワークギャップ分析のための重み付きソーシャルグラフランキング。ユーザーがランキングエンジン自体を必要としている場合（より広いプロモーションやネットワーク維持ワークフローではなく）に使用する。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/social-graph-ranker/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "a5ca8ef3a075e90e4bdb2a02e37436007efdeea92f1f68bcb699ab8b7c924bc9",
+  "tags": [
+    "Social media"
+  ]
+}

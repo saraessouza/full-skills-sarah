@@ -1,0 +1,17 @@
+{
+  "name": "healthcare-phi-compliance",
+  "description": "保護医療情報（PHI）コンプライアンス、HIPAA準拠、およびデータセキュリティ。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/healthcare-phi-compliance/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "5b17c0c391a6fc816802957752c61413654d673523952d26b6f577cf627a51a0",
+  "tags": []
+}

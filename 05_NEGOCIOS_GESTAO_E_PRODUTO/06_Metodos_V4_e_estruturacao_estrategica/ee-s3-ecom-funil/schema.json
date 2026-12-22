@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagnóstico do Funil de Vendas E-commerce",
+  "description": "Output estruturado de ee-s3-ecom-funil (POP 3.2 — E-commerce). Desenha o funil do clique ao pedido pago e à recompra, com taxa de conversão + volume_index + drop_off por etapa, gargalo de maior alavancagem e economia unitária (AOV, CAC, margem, break-even ROAS, LTV, payback, recompra). pt-BR. Regra de completude: campo sem dado real recebe null + unavailable_reason no pai; estimativas marcadas com estimated: true.",
+  "type": "object",
+  "required": [
+    "client_name",
+    "summary",
+    "summary_headline",
+    "summary_highlights",
+    "summary_key_findings",
+    "funnel_stages",
+    "bottleneck_analysis",
+    "unit_economics",
+    "repurchase_analysis",
+    "projections",
+    "key_leverage_point"
+  ],
+  "properties": {
+    "client_name": { "type": "string", "description": "Nome do cliente — sempre presente." },
+    "summary": { "type": "string", "description": "Resumo de 1-2 frases do funil: conversão global, gargalo primário (etapa + quanto vaza) e economia unitária-chave. Com o cliente pelo nome e números reais." },
+    "summary_headline": { "type": "string", "description": "Manchete em 1 linha (~120 chars) com o veredito e um número. Ver PADRAO-OUTPUT.md." },
+
+    "summary_highlights": {
+      "type": "array",
+      "description": "4-6 KPIs visuais. Candidatos: conversão global, add-to-cart rate, abandono de checkout, AOV, CAC/LTV, recompra.",
+      "minItems": 4,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["label", "value"],
+        "properties": {
+          "category": { "type": "string", "enum": ["posicao", "competicao", "janela", "maturidade", "oportunidade", "risco"] },
+          "label": { "type": "string" },
+          "value": { "type": "string" },
+          "subtext": { "type": "string" },
+          "tone": { "type": "string", "enum": ["green", "yellow", "red", "blue", "gray"] }
+        }
+      }
+    },
+
+    "summary_key_findings": {
+      "type": "array",
+      "description": "3-5 achados categorizados que embasam a manchete.",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["category", "text"],
+        "properties": {
+          "category": { "type": "string", "enum": ["vantagem", "contexto", "ameaca", "acao"] },
+          "text": { "type": "string" }
+        }
+      }
+    },
+
+    "funnel_stages": {
+      "type": "array",
+      "description": "Etapas do funil de e-commerce, do clique ao pedido pago e à recompra (impressão/clique → sessão → PDP → add-to-cart → início de checkout → pedido pago → recompra). CADA etapa DEVE ter conversion_rate, volume_index e drop_off — sem volume_index o renderer de funil quebra e mostra 'vaza 32%' fixo.",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["name", "conversion_rate", "volume_index", "drop_off"],
+        "properties": {
+          "name": { "type": "string", "description": "Nome da etapa (ex.: 'Sessão → PDP', 'PDP → Add-to-Cart', 'Início de Checkout → Pedido Pago')." },
+          "conversion_rate": {
+            "type": ["number", "null"],
+            "description": "Taxa de passagem para a próxima etapa (0-1 ou %, consistente no output todo). null + unavailable_reason se o dado não existir."
+          },
+          "volume_index": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "OBRIGATÓRIO. Índice de volume relativo ao topo do funil (topo = 100). Cada etapa ≈ volume_index_anterior × conversion_rate_anterior. É o campo que faz o funil renderizar."
+          },
+          "drop_off": {
+            "type": ["number", "null"],
+            "description": "% que se perde nesta etapa = 1 − conversion_rate (ou 100 − conversion_rate se em %). Deve bater com conversion_rate."
+          },
+          "benchmark": {
+            "type": ["number", "null"],
+            "description": "Valor de referência BR desta etapa, para comparar com o real. null se não aplicável."
+          },
+          "real_or_estimated": {
+            "type": "string",
+            "enum": ["real", "estimated"],
+            "description": "'real' = veio de GA4/Shopify/connectors do cliente; 'estimated' = benchmark BR."
+          },
+          "diagnosis": { "type": "string", "description": "1-2 frases de leitura consultiva do número, ligadas à dor da persona quando fizer sentido." },
+          "tone": { "type": "string", "enum": ["green", "yellow", "red", "blue", "gray"], "description": "green=acima do benchmark · yellow=na média · red=abaixo/gargalo · blue=contexto · gray=sem dado." },
+          "unavailable_reason": { "type": "string", "description": "Presente quando conversion_rate/drop_off/benchmark são null por falta de dado." }
+        }
+      }
+    },
+
+    "bottleneck_analysis": {
+      "type": "object",
+      "description": "Gargalo primário pelo critério maior perda × maior alavancagem econômica (não apenas a pior taxa).",
+      "required": ["stage", "why", "leverage", "projected_uplift"],
+      "properties": {
+        "stage": { "type": "string", "description": "Etapa gargalo (deve corresponder a um name de funnel_stages)." },
+        "why": { "type": "string", "description": "Por que é AQUI o gargalo: quanto se perde + causa provável ligada à persona/CRO." },
+        "leverage": { "type": "string", "description": "Por que atacar aqui rende mais que as outras etapas (proximidade do dinheiro + headroom vs benchmark)." },
+        "projected_uplift": {
+          "type": "object",
+          "description": "Ganho estimado ao levar a etapa do valor atual à meta/benchmark.",
+          "required": ["description"],
+          "properties": {
+            "description": { "type": "string", "description": "Descrição do ganho (ex.: 'levar o checkout de 40% a 52% = +N pedidos/mês')." },
+            "extra_orders_month": { "type": ["number", "null"], "description": "Pedidos adicionais estimados por mês." },
+            "extra_revenue_brl_month": { "type": ["number", "null"], "description": "Receita adicional estimada por mês (R$)." },
+            "estimated": { "type": "boolean", "description": "true quando derivado de benchmark/premissa." }
+          }
+        }
+      }
+    },
+
+    "unit_economics": {
+      "type": "object",
+      "description": "Economia unitária por pedido/cliente. Cada métrica é um objeto com value + estimated (+ unavailable_reason quando null).",
+      "required": ["aov", "cac", "contribution_margin_pct", "break_even_roas", "ltv", "payback_months", "repurchase_rate", "avg_frequency_year"],
+      "properties": {
+        "aov": {
+          "type": "object",
+          "required": ["value"],
+          "properties": {
+            "value": { "type": ["number", "null"], "description": "Ticket médio do pedido pago (R$)." },
+            "estimated": { "type": "boolean" },
+            "unavailable_reason": { "type": "string" }
+          }
+        },
+        "cac": {
+          "type": "object",
+          "required": ["value"],
+          "properties": {
+            "value": { "type": ["number", "null"], "description": "Custo de aquisição = investimento em mídia ÷ pedidos pagos atribuídos (R$)." },
+            "estimated": { "type": "boolean" },
+            "unavailable_reason": { "type": "string" }
+          }
+        },
+        "contribution_margin_pct": {
+          "type": "object",
+          "required": ["value"],
+          "properties": {
+            "value": { "type": ["number", "null"], "description": "Margem de contribuição % = (AOV − CMV − custos variáveis) ÷ AOV." },
+            "estimated": { "type": "boolean" },
+            "unavailable_reason": { "type": "string" }
+          }
+        },
+        "break_even_roas": {
+          "type": "object",
+          "required": ["value"],
+          "properties": {
+            "value": { "type": ["number", "null"], "description": "ROAS de equilíbrio ≈ 1 ÷ contribution_margin_pct. Abaixo disso cada venda paga dá prejuízo." },
+            "estimated": { "type": "boolean" },
+            "unavailable_reason": { "type": "string" }
+          }
+        },
+        "ltv": {
+          "type": "object",
+          "required": ["value"],
+          "properties": {
+            "value": { "type": ["number", "null"], "description": "LTV = AOV × margem_contribuição × frequência_anual × horizonte (R$)." },
+            "horizon_months": { "type": ["number", "null"], "description": "Horizonte usado no cálculo (meses)." },
+            "estimated": { "type": "boolean" },
+            "unavailable_reason": { "type": "string" }
+          }
+        },
+        "payback_months": {
+          "type": "object",
+          "required": ["value"],
+          "properties": {
+            "value": { "type": ["number", "null"], "description": "Meses para o CAC se pagar pela margem acumulada." },
+            "estimated": { "type": "boolean" },
+            "unavailable_reason": { "type": "string" }
+          }
+        },
+        "repurchase_rate": {
+          "type": "object",
+          "required": ["value"],
+          "properties": {
+            "value": { "type": ["number", "null"], "description": "% de clientes que recompram (12m)." },
+            "estimated": { "type": "boolean" },
+            "unavailable_reason": { "type": "string" }
+          }
+        },
+        "avg_frequency_year": {
+          "type": "object",
+          "required": ["value"],
+          "properties": {
+            "value": { "type": ["number", "null"], "description": "Nº médio de pedidos por cliente/ano." },
+            "estimated": { "type": "boolean" },
+            "unavailable_reason": { "type": "string" }
+          }
+        },
+        "ltv_cac_ratio": {
+          "type": ["number", "null"],
+          "description": "LTV ÷ CAC. Guia: ≥3 saudável; <1 insustentável. null se CAC ou LTV indisponível."
+        },
+        "reading": {
+          "type": "string",
+          "description": "Leitura consultiva da economia: ROAS atual vs break-even, LTV:CAC, e implicação (escalar mídia vs ganhar margem/recompra primeiro)."
+        }
+      }
+    },
+
+    "repurchase_analysis": {
+      "type": "object",
+      "description": "Leitura da recompra: taxa atual vs benchmark da categoria, frequência natural do produto (consumível vs durável) e a alavanca de recompra que a régua de CRM vai executar.",
+      "required": ["current_rate", "benchmark", "reading"],
+      "properties": {
+        "current_rate": { "type": ["number", "null"], "description": "Taxa de recompra atual (12m)." },
+        "benchmark": { "type": ["number", "null"], "description": "Benchmark de recompra da categoria." },
+        "product_nature": { "type": "string", "enum": ["consumivel", "duravel", "misto"], "description": "Natureza do produto que define a frequência natural de recompra." },
+        "reading": { "type": "string", "description": "O que a persona/pesquisa dizem sobre frequência natural e onde está a alavanca de LTV via CRM." },
+        "estimated": { "type": "boolean" },
+        "unavailable_reason": { "type": "string" }
+      }
+    },
+
+    "projections": {
+      "type": "object",
+      "description": "Impacto de destravar o gargalo: cenário base × cenário corrigido. Amarrar com bottleneck_analysis.projected_uplift.",
+      "required": ["assumptions", "base_scenario", "unlocked_scenario"],
+      "properties": {
+        "assumptions": { "type": "string", "description": "Premissas explícitas da projeção (período, meta da etapa, o que é constante)." },
+        "base_scenario": {
+          "type": "object",
+          "required": ["orders_month", "revenue_brl_month"],
+          "properties": {
+            "orders_month": { "type": ["number", "null"] },
+            "revenue_brl_month": { "type": ["number", "null"] },
+            "contribution_profit_brl_month": { "type": ["number", "null"] }
+          }
+        },
+        "unlocked_scenario": {
+          "type": "object",
+          "required": ["orders_month", "revenue_brl_month"],
+          "properties": {
+            "orders_month": { "type": ["number", "null"] },
+            "revenue_brl_month": { "type": ["number", "null"] },
+            "contribution_profit_brl_month": { "type": ["number", "null"] }
+          }
+        },
+        "estimated": { "type": "boolean" },
+        "unavailable_reason": { "type": "string" }
+      }
+    },
+
+    "key_leverage_point": {
+      "type": "object",
+      "description": "O gargalo principal promovido a hero visual — ponto de conversa com o stakeholder. Ver PADRAO-OUTPUT.md.",
+      "required": ["headline", "context", "numbered_reasons", "discussion_anchor"],
+      "properties": {
+        "headline": { "type": "string", "description": "Frase-manchete do ponto (pode ir como quote)." },
+        "context": { "type": "string", "description": "Contexto em 2-3 linhas explicando o cenário do gargalo." },
+        "numbered_reasons": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "string" },
+          "description": "Razões numeradas de por que atacar este ponto primeiro."
+        },
+        "discussion_anchor": { "type": "string", "description": "Por que este é o ponto de conversa com o stakeholder." }
+      }
+    },
+
+    "honesty_alert": {
+      "type": "string",
+      "description": "OPCIONAL. Fragilidade encontrada (ROAS < break-even, margem apertada, funil 100% dependente de mídia sem recompra, dados quase todos estimados). Não omitir quando a realidade justifica."
+    }
+  }
+}

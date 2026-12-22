@@ -1,0 +1,30 @@
+{
+  "name": "doherty-threshold",
+  "description": "Apply the Doherty Threshold — keep system response times under 400ms to maintain user flow and perceived performance.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\doherty-threshold\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::doherty-threshold/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\doherty-threshold\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\doherty-threshold\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::doherty-threshold/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\doherty-threshold\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::doherty-threshold/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\doherty-threshold\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::doherty-threshold/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "aef1f3108754f14ffa0b737a8991bc0ba52c589ac6cb68bf8189f79878d957df",
+  "tags": [
+    "Design"
+  ]
+}

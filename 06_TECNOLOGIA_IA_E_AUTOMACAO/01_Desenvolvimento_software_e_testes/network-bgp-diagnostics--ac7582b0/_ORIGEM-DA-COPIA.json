@@ -1,0 +1,17 @@
+{
+  "name": "network-bgp-diagnostics",
+  "description": "日本語翻訳：このファイルは network-bgp-diagnostics 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/network-bgp-diagnostics/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "ac7582b0faa5ef76aa2881fc24c7e5a6a2ab4db14081c8d8e5a497c5ce63ad33",
+  "tags": []
+}

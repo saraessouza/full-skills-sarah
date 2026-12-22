@@ -1,0 +1,16 @@
+{
+  "name": "setup-zoom-oauth",
+  "description": "Use when setting up OAuth.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\setup-zoom-oauth\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "4158537d8666092b651e7e21802cadc1e8f232d6570cea069f5ab901decd64e3",
+  "tags": []
+}

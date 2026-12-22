@@ -1,0 +1,18 @@
+{
+  "name": "atlassian-templates",
+  "description": "Create, modify, and govern reusable Jira and Confluence templates, blueprints, and standardized content structures. Use for org-wide templates, custom blueprints, page layouts, and automated content generation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills-backup-20261107\\atlassian-templates\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\atlassian-templates\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0c7031af029d97493283145a3d8fd2762e3d2f6576741a479f3545dc2fb18093",
+  "tags": []
+}

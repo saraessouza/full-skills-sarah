@@ -1,0 +1,18 @@
+{
+  "name": "metrics-dashboard",
+  "description": "Design a product metrics dashboard — North Star, input metrics, and guardrails — that a team actually uses to make decisions. Use when building dashboard architecture: layers, owners, cadence, and visualization.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\metrics-dashboard\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\metrics-dashboard\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "3c3d9f4420b1c92630163af3e9e2e375a9343058c57f16d2c2b3155d5d0592ad",
+  "tags": []
+}

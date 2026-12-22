@@ -1,0 +1,18 @@
+{
+  "name": "churn-prevention",
+  "description": "SaaS churn reduction covering cancel flow design, dynamic save offers, exit survey architecture, dunning sequences, payment recovery, win-back campaigns, and churn impact modeling.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\churn-prevention\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\churn-prevention\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "45f870d495734b934115014f3ef97936f6e2264c2daa44e4345d48e42b10b748",
+  "tags": []
+}

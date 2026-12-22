@@ -1,0 +1,17 @@
+{
+  "name": "agent-introspection-debugging",
+  "description": "针对AI代理故障的结构化自调试工作流程，包括捕获、诊断、受限恢复和内省报告。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/agent-introspection-debugging/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "d4720cece4c1ae05ef0561b75072b51ba0d40ceeeb725458ffeab8318e573846",
+  "tags": []
+}

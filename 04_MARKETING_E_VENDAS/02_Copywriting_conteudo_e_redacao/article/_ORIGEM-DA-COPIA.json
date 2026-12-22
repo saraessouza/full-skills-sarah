@@ -1,0 +1,21 @@
+{
+  "name": "article",
+  "description": "Generate technical articles and documentation using AI. Use for writing blog posts, documentation, and technical content.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\article\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\article\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\article\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\article\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9cbd84671972d5a23393c63cf59c2fe274850af9cf0043fb92621ffe9e0bd513",
+  "tags": []
+}

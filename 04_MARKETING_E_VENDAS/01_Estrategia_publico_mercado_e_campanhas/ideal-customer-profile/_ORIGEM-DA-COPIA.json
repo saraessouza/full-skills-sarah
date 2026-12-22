@@ -1,0 +1,18 @@
+{
+  "name": "ideal-customer-profile",
+  "description": "Define a sharp Ideal Customer Profile (ICP) — firmographics, behavioral signals, JTBD, and buyer persona. Use when defining a new ICP, refining one from actual closed customers, or auditing why pipeline or conversion is poor.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ideal-customer-profile\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ideal-customer-profile\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "401c26e6380d8f6441df81b590d4f828ab5bbeee0c87ce34a7471a811c08d8d0",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "upgrade-stripe",
+  "description": "Guide for upgrading Stripe API versions and SDKs",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\stripe\\skills\\upgrade-stripe\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "eff7459c3c443bf8e1682b45987dbfb754ba373bec64c06f545bfdcfdcc881dc",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "expo-dev-client",
+  "description": "Build and distribute Expo development clients locally or via TestFlight",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\expo\\skills\\expo-dev-client\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "4c208ef9238df809b6912be9f69dce95a1030b77d3c3788aa62bbe6981d0897c",
+  "tags": []
+}

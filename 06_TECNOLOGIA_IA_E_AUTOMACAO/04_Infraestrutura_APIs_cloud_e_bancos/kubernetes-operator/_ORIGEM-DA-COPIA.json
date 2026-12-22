@@ -1,0 +1,18 @@
+{
+  "name": "kubernetes-operator",
+  "description": "Design, build, and operate Kubernetes operators. Use when extending Kubernetes with a custom controller, choosing a framework, designing CRDs, implementing reconciliation loops, or auditing an operator for anti-patterns.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\kubernetes-operator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\kubernetes-operator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2b9dce96664b6b1f7dde31de530220ef145e1ba36c5638f8c6e67b406639e951",
+  "tags": []
+}

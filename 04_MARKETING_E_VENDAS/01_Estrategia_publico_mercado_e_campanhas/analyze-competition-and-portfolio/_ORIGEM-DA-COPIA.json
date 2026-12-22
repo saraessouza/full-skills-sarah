@@ -1,0 +1,25 @@
+{
+  "name": "analyze-competition-and-portfolio",
+  "description": "Analisar concorrentes, estrutura competitiva, tendências e portfólio para recomendar posicionamento, investimento, expansão, manutenção ou retirada. Usar em estratégia de mercado, revisão de ofertas, entrada em categoria, perda de share, excesso de produtos ou decisão de alocação de recursos.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\analyze-competition-and-portfolio\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\analyze-competition-and-portfolio\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\analyze-competition-and-portfolio\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\analyze-competition-and-portfolio\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\analyze-competition-and-portfolio.zip::analyze-competition-and-portfolio/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\analyze-competition-and-portfolio\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a511084c85700d8d2e41595a4f976a234331c4caa6da1895767958d6bf675390",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "google-sheets",
+  "description": "Analyze and edit connected Google Sheets with range precision. Use when the user wants to create Google Sheets, find a spreadsheet, inspect tabs or ranges, search rows, plan formulas, create or repair charts, clean or restructure tables, write concise summaries, or make explicit cell-range updates.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\google-drive\\skills\\google-sheets\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated\\google-drive\\0722921d\\skills\\google-sheets\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida",
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "b81d1a0e5332b713b7718c993a98250d362475b41970a891f1211dff0de6ee41",
+  "tags": []
+}

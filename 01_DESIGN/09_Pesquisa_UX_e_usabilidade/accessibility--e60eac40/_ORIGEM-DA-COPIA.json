@@ -1,0 +1,19 @@
+{
+  "name": "accessibility",
+  "description": "使用 WCAG 2.2 Level AA 标准设计、实施和审计包容性数字产品。运用此技能为 Web 生成语义 ARIA，并为 Web 和原生平台（iOS/Android）生成无障碍特性。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/accessibility/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "e60eac40194a9efc02cf0b065d6966713aa0a18e4ad68806e64105cd29344aa9",
+  "tags": [
+    "Design"
+  ]
+}

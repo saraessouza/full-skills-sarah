@@ -1,0 +1,18 @@
+{
+  "name": "Technical Artist",
+  "description": "Art-to-engine pipeline specialist - Masters shaders, VFX systems, LOD pipelines, performance budgeting, and cross-engine asset optimization",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\game-development\\technical-artist.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "1ee81b5c5ba9836b4d69172cb67d86d6df2e5fa5d840aef64e11e8e04fee5885",
+  "tags": [
+    "Design"
+  ]
+}

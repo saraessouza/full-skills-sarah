@@ -1,0 +1,18 @@
+{
+  "name": "instagram-growth",
+  "description": "Use to grow an Instagram account — the Instagram-specific growth strategy that diagnoses where growth is stuck (reach, follow-conversion, retention, or shares) and orchestrates the other skills to fix it. Run when the user says \"grow on Instagram,\" \"Instagram growth,\" \"get more followers/reach on Instagram,\" \"my Instagram isn't growing,\" \"Instagram strategy,\" or wants more reach/followers on IG. Reads brand-profile, social-strategy, and audience first. Built on the 2026 reality that Instagram is a discovery engine where watch time and sends (DM shares) drive non-follower reach. Diagnoses the broken stage of the growth loop and routes to the right skill (reels-script, carousel-writer, profile-optimization, content-calendar, hashtag-strategy, trend-jacking). Judges via native Instagram Insights — not WoopSocial analytics — and treats follower count as vanity.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "04_Crescimento_comunidade_e_influencia",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\instagram-growth\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "ce49719f33a1777a961984f13fe5d0af0880456f96bb49fb067c91dfa7fe0661",
+  "tags": [
+    "Social media"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Branding"
+  short_description: "Constrói estratégia e workshop de marca"
+  default_prompt: "Use $business-branding para diagnosticar a marca e construir sua plataforma estratégica."

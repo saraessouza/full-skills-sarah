@@ -1,0 +1,31 @@
+{
+  "name": "embed",
+  "description": "Lê uma Landing Page completa em HTML e extrai os componentes complexos (que o GreatPages não reproduz nativamente) como arquivos HTML standalone, prontos pra colar no bloco de código `</>` do GreatPages. Use quando o usuário pedir para \"preparar a LP pro GreatPages\", \"extrair embeds\", \"gerar bloco de código\", \"separar componentes da LP\", \"transformar LP em embeds\", ou fornecer um arquivo HTML de LP e mencionar GreatPages. Cada embed gerado é auto-contido, com CSS escopado, JS prefixado, fundo transparente e responsivo.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\embed\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::embed/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\embed\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\embed\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::embed/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\embed\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::embed/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.agents\\skills\\embed\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.claude\\skills\\embed\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.codex\\skills\\embed\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\embed\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::embed/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "78e9599245aa1d71d248eb50e39a9c6703626cdc5ea6cd2d6b75c446e036ba3a",
+  "tags": []
+}

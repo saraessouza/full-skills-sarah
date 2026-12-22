@@ -1,0 +1,21 @@
+{
+  "name": "chrome",
+  "description": "Browser automation using Puppeteer or Playwright. Use for web testing, screenshots, form filling, and automated browser interactions.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\chrome\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\chrome\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\chrome\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\chrome\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "39f523c30ff9b02cdf94858e25221c31021a4342329f5090a8eb194f05669afd",
+  "tags": []
+}

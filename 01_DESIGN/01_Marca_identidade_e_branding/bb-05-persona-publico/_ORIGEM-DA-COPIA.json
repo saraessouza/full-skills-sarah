@@ -1,0 +1,20 @@
+{
+  "name": "bb-05-persona-publico",
+  "description": "BB 05 · Persona do Público — constrói a persona do público (ou o mapa de decisores, em B2B) a partir de evidências reais: demografia como situação, psicografia como comportamento, insights emocionais (dores, desafios, necessidades, desejos, emoções antes/depois, crenças em forma de citação) e arquétipo do público, pelo método Business Branding + camada de neurobranding. Use quando pedirem persona, avatar, ICP, público-alvo, cliente ideal, mapa de empatia, 'quem é meu cliente', ou quando a comunicação não estiver ressoando — mesmo que o usuário não fale 'persona'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-05-persona-publico\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-05-persona-publico\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "699c6ed60f85bf892a8024ebe370463b79cb1abd4c7b168e3cffd11f5cd9e7ae",
+  "tags": [
+    "Design"
+  ]
+}

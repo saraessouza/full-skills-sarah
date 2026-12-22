@@ -1,0 +1,18 @@
+{
+  "name": "investor-update-generator",
+  "description": "Validate a monthly investor update against a rubric of strong-update sections (transparency, decision-relevance, specific asks). Use before sending a monthly investor update or setting a fundraise communication cadence.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\investor-update-generator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\investor-update-generator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9fc0394541269c4e8e281b8038b7231e42c74a0f6212bb0d8c16828c413585d1",
+  "tags": []
+}

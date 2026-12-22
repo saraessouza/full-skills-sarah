@@ -1,0 +1,18 @@
+{
+  "name": "email-sequence",
+  "description": "Design and write email automation sequences (welcome/onboarding, nurture, re-engagement, trial expiration, sales) for SaaS and B2B, with subject lines, copy, CTAs, and timing. Use when building drip campaigns or designing lifecycle email.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "05_Email_WhatsApp_CRM_e_nutricao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\email-sequence\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\email-sequence\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "12bb9a0cd537f4f4b3bb1de681b56d93195faab3fbd00511a4422a8269e772ca",
+  "tags": []
+}

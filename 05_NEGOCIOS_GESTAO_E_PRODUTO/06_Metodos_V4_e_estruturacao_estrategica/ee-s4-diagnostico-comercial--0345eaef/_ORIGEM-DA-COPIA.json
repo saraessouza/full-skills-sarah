@@ -1,0 +1,20 @@
+{
+  "name": "ee-s4-diagnostico-comercial",
+  "description": "Diagnostico comercial e etapas do funil (Inside Sales): funil mensal + funil estendido, estrutura do time, gargalo primario, mapa de objecoes, criterios de qualificacao 1-5 estrelas e SLA por score. Use quando o operador disser 'diagnostico comercial', 'funil de vendas', 'analise comercial', 'gargalo de vendas', ou na Semana 3 do modelo Inside Sales (POP 3.3).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s4-diagnostico-comercial\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s4-diagnostico-comercial\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s4-diagnostico-comercial\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0345eaefbebe37715260109605514dec681ab1336869b9d49f64c70ec1fb1673",
+  "tags": []
+}

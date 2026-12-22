@@ -1,0 +1,18 @@
+{
+  "name": "senior-qa",
+  "description": "Testing for React/Next.js with Jest, React Testing Library, and Playwright. Use when generating tests, writing unit tests, analyzing coverage, scaffolding E2E tests, configuring Jest, or improving test quality.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-qa\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-qa\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "23592906e738bca9125b0ea28606128bcbe16cc673100e1f573ec50f787cd03a",
+  "tags": []
+}

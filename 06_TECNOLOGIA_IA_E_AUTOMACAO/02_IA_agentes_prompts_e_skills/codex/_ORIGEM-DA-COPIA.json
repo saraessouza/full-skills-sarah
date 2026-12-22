@@ -1,0 +1,18 @@
+{
+  "name": "codex",
+  "description": "Use when the user asks to run Codex CLI (codex exec, codex resume) or references OpenAI Codex for code analysis, refactoring, or automated editing",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\codex\\skill.md",
+    "C:\\Users\\DELL\\.codex\\skills\\codex\\skill.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1f27efca593a0f4545f7dd55af2a7bbfcacd65b62937ae8ea8e4c2de717f83a8",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "codex-claude-cursor-loop",
+  "description": "Orchestrates a triple-AI engineering loop where Claude plans, Codex validates logic and reviews code, and Cursor implements, with continuous feedback for optimal code quality",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\codex-claude-cursor-loop\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\codex-claude-cursor-loop\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0d863c54bc93553229a389d29b8a9522172175f8e73288923bbf5333ac46a1c7",
+  "tags": []
+}

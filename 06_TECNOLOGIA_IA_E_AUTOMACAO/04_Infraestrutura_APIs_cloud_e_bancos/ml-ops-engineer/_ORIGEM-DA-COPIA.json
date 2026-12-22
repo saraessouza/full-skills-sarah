@@ -1,0 +1,18 @@
+{
+  "name": "ml-ops-engineer",
+  "description": "MLOps across model deployment, ML pipelines, monitoring, and feature stores. Use when deploying models to production, building training pipelines, setting up drift detection, configuring feature stores, or automating ML CI/CD workflows.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ml-ops-engineer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ml-ops-engineer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "155c28742060c12b5e948ecf3dcc5ec37124fc4cf2d45fefaf31b66e859bd7d6",
+  "tags": []
+}

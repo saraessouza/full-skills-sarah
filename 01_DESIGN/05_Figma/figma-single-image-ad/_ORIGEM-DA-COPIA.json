@@ -1,0 +1,24 @@
+{
+  "name": "figma-single-image-ad",
+  "description": "Criar e refinar anúncios de imagem única no Figma com direção de arte, copy integrada à imagem e camadas nativas editáveis. Usar para criativo estático, anúncio single image, peça de mídia paga ou adaptação visual de anúncio entre marcas, sobretudo quando forem pedidos refino humano, ousadia, fotografia criteriosa e edição por camadas. Não substitui um fluxo de carrossel, vídeo, landing page ou gestão de campanhas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\figma-single-image-ad\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-09-15\\eu-q\\outputs\\figma-single-image-ad.zip::figma-single-image-ad/SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-09-15\\eu-q\\outputs\\figma-single-image-ad\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-09-15\\eu-q\\work\\skill-build\\figma-single-image-ad\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pacote compactado local",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cb732d4f9a56c3edd91c86ba9c1b7950c245ffd2a7e40c1025f1cad22ba3a15b",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

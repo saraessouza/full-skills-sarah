@@ -1,0 +1,18 @@
+{
+  "name": "git-worktree-manager",
+  "description": "Manage parallel development with Git worktrees: creation with port allocation, environment sync, branch isolation, and cleanup. Use when working multiple branches at once, running parallel CI validations, or isolating agent workspaces.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\git-worktree-manager\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\git-worktree-manager\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b89118027903d7697229385d5f276aeb9c769a9dfa4befb6d3d9a0b4c3abf0a9",
+  "tags": []
+}

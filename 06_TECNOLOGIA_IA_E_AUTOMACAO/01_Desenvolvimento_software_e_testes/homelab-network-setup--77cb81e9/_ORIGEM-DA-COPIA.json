@@ -1,0 +1,17 @@
+{
+  "name": "homelab-network-setup",
+  "description": "ホームラボネットワーク基盤設定、デバイス設定、接続性、およびネットワークセグメンテーション。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/homelab-network-setup/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "77cb81e9a6861a3ab6fdca2b60f0678e09c7c9a0add90c81f442b18ba7cf4eb6",
+  "tags": []
+}

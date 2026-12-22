@@ -1,0 +1,20 @@
+{
+  "name": "brand-messaging",
+  "description": "Build a brand's messaging hierarchy — taglines, value propositions, key messages, and proof points for each audience. Use when the user says \"brand messaging\", \"messaging framework\", \"value proposition\", \"tagline\", \"brand tagline\", \"key messages\", \"messaging hierarchy\", \"what should we say about our brand\", \"brand copy foundation\", \"messaging architecture\", \"elevator pitch\", \"one-liner\", \"brand statement\", or needs consistent language across all communications. Also use when messaging feels inconsistent across channels or teams.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-messaging\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-messaging\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "13384ad86a2c94892f08c6a5b5495f1ed802366a3af54a9d53094b610efdd0ab",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ugc-strategy",
+  "description": "Build a User Generated Content (UGC) strategy — getting customers to create content, review generation, UGC briefs for creators, social campaigns, contest mechanics, legal rights management, and repurposing UGC in paid ads. Use when the user says \"UGC\", \"user generated content\", \"get customers to create content\", \"customer content\", \"UGC ads\", \"UGC creators\", \"organic UGC\", \"UGC strategy\", \"how do we get customers to post about us\", \"brand hashtag\", \"UGC brief\", \"influencer UGC\", \"UGC for ads\", \"customer photos and videos\", or wants to use real customer content to build trust and reduce content production costs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "04_Crescimento_comunidade_e_influencia",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ugc-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ugc-strategy\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "be4c78759e4e22da85da191f76e2bbfb04857d71403fc0369b846b96d508b4ac",
+  "tags": [
+    "Social media"
+  ]
+}

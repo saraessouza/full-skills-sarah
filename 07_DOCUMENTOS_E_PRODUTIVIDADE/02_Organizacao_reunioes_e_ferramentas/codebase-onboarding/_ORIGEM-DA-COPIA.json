@@ -1,0 +1,18 @@
+{
+  "name": "codebase-onboarding",
+  "description": "Analyze a codebase and generate onboarding docs: architecture overviews, file maps, setup guides, runbooks, and debugging guides. Use when onboarding new team members, open-sourcing, or documenting after a major refactor.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\codebase-onboarding\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\codebase-onboarding\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "267c7b2f253b6a972ee4a3ea14a70f9f57c46bf883e582a3864b6ecf570c8c7f",
+  "tags": []
+}

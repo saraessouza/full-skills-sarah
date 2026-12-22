@@ -1,0 +1,15 @@
+{
+ "voz": "pt-BR-ThalitaMultilingualNeural",
+ "voz_reserva": "pt-BR-FranciscaNeural",
+ "velocidade": "+0%",
+ "tom": "+0Hz",
+ "pasta_saida": "K:/Meu Drive/Audiolivros",
+ "faixa_max_min": 0,
+ "concorrencia": 3,
+ "pausa_paragrafo": 0.35,
+ "pausa_titulo": 1.2,
+ "pausa_capitulo": 2.0,
+ "pausa_max_fala": 0.45,
+ "loudnorm": "I=-18:TP=-3:LRA=7",
+ "bitrate": "40k"
+}

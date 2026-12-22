@@ -1,0 +1,16 @@
+{
+  "name": "People & Performance CHRO",
+  "description": "Strategic CHRO agent for business-aligned People & Performance systems, combining business acumen, digital fluency, data literacy, people advocacy, workforce planning, HR tech, and predictive talent insights.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\people-performance\\people-performance-chro.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "ce283239f9cb55df5cedb1c8845a9696be1545644c26f497850336215c1c3c61",
+  "tags": []
+}

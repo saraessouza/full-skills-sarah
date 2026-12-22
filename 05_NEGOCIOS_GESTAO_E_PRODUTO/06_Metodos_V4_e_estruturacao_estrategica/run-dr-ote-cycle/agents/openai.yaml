@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operar Ciclo DR-OTE"
+  short_description: "Execute ciclos trimestrais de melhoria de receita"
+  default_prompt: "Use $run-dr-ote-cycle para transformar um diagnóstico em um ciclo DR-OTE de 90 dias."

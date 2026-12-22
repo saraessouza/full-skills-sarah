@@ -1,0 +1,17 @@
+{
+  "name": "verification-loop",
+  "description": "A comprehensive verification system for Claude Code sessions.",
+  "kind": "Skill",
+  "language": "Chinês tradicional",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-TW/skills/verification-loop/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês tradicional"
+  ],
+  "fingerprint": "94653f7e086a3f4da15b48774317d5ba672d47d4640c6a561aad95339b48e08c",
+  "tags": []
+}

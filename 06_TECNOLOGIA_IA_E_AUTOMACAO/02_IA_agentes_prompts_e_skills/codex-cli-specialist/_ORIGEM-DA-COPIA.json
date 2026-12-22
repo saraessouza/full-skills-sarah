@@ -1,0 +1,18 @@
+{
+  "name": "codex-cli-specialist",
+  "description": "OpenAI Codex CLI and cross-platform skill authoring. Use when setting up Codex CLI, converting or syncing skills between Claude Code and Codex, configuring agents/openai.yaml, or validating cross-platform skill compatibility.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\codex-cli-specialist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\codex-cli-specialist\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "310f0b34e223cd93b1b1f33c67b74bbe405a8367ce240567cc37f003aadb2a79",
+  "tags": []
+}

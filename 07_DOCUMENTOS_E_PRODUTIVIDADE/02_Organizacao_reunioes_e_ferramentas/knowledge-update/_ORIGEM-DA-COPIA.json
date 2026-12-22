@@ -1,0 +1,16 @@
+{
+  "name": "knowledge-update",
+  "description": "Corrects outdated LLM knowledge about the Vercel platform and introduces new products. Injected at session start.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\vercel\\skills\\knowledge-update\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "fd169102c8d0d3c4406d1fafafdad0ed9d62db7af577d3f22fd99515cb3fb7fc",
+  "tags": []
+}

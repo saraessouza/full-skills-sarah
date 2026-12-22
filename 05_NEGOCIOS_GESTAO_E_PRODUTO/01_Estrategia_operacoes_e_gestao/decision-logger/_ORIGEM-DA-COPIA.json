@@ -1,0 +1,18 @@
+{
+  "name": "decision-logger",
+  "description": "Two-layer memory for executive decisions, separating raw deliberation from approved decisions to prevent hallucinated consensus. Use when logging decisions, reviewing past decisions, or checking overdue action items.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\decision-logger\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\decision-logger\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b3341910462db495894069fe128f4fe5c63f2fccfa67146a7d284ca6f4efec65",
+  "tags": []
+}

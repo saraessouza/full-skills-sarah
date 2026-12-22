@@ -1,0 +1,16 @@
+{
+  "name": "account-performance-diagnostics",
+  "description": "Diagnose account performance issues such as conversion loss, low lead flow, and lost opportunities due to ad rank, bids, or budgets. Use this skill to guide queries for troubleshooting performance drops.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\google-ads-mcp-main\\ads_mcp\\skills\\account-performance-diagnostics\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "5d8f55751c533e472a358ac3f9001f5e9e42b96ca7694b36bc8b713a7a30bcc0",
+  "tags": []
+}

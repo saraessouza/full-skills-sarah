@@ -1,0 +1,18 @@
+{
+  "name": "changelog-generator",
+  "description": "Generate changelogs and release notes from Conventional Commits with semver bump detection, Keep a Changelog formatting, and monorepo scopes. Use when preparing releases, enforcing commit standards, or automating release notes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\changelog-generator\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\changelog-generator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4874e927192ee109d7cb3de3a24a0480d8111fcd2df8680be9bb8b24aa344479",
+  "tags": []
+}

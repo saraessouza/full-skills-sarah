@@ -1,0 +1,18 @@
+{
+  "name": "notion-pm",
+  "description": "Notion expert for product management workflows. Use for database design for PRDs/OKRs/Roadmaps/Decisions, property and view design, page architecture, Notion REST API, and sync with Jira, Linear, and GitHub.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\notion-pm\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\notion-pm\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "63ba3fb65d05a983985eaec829e996a04397440851c2bbd92752370e40205e88",
+  "tags": []
+}

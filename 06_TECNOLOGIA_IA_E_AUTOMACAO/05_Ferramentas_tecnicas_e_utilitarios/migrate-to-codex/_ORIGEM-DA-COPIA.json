@@ -1,0 +1,16 @@
+{
+  "name": "migrate-to-codex",
+  "description": "Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\vendor_imports\\skills\\skills\\.curated\\migrate-to-codex\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "1cd9b5ac7154404823909bcb0d4314ee5a34efc8c0915883c80d520ab2ecbf4a",
+  "tags": []
+}

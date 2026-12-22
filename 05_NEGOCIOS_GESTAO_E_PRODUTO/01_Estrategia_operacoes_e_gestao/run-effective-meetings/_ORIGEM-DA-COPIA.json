@@ -1,0 +1,25 @@
+{
+  "name": "run-effective-meetings",
+  "description": "Decidir se uma reunião é necessária e desenhar, facilitar ou revisar reuniões orientadas a decisão pelo método MEET. Usar para reduzir excesso de reuniões, substituir status por trabalho assíncrono, preparar pre-reads, melhorar participação ou conduzir decisões complexas e irreversíveis.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\run-effective-meetings\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\run-effective-meetings\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\run-effective-meetings\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\run-effective-meetings\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\run-effective-meetings.zip::run-effective-meetings/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\run-effective-meetings\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a170c933902b654d3b6a51e211a60a78a43f3a5a4969b61a8057a6e837c072cf",
+  "tags": []
+}

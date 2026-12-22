@@ -1,0 +1,17 @@
+{
+  "name": "lead-intelligence",
+  "description": "日本語翻訳：このファイルは lead-intelligence 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/lead-intelligence/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "1d61033291c33088a4e95fec4ed574ffb1e73b9e589686b70e717380d0b83e47",
+  "tags": []
+}

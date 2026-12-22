@@ -1,0 +1,18 @@
+{
+  "name": "feature-flags-architect",
+  "description": "Feature flag strategy, lifecycle, and operations. Use when designing a flag taxonomy, planning a gradual rollout, building kill switches, auditing flag debt, defining governance, running progressive delivery, or rolling back via flags.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\feature-flags-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\feature-flags-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f56b4c3b2aaaaed029b622670b7dc036b540445b0f8818dc56f9939cfc1cd55e",
+  "tags": []
+}

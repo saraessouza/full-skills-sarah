@@ -1,0 +1,17 @@
+{
+  "name": "link-prospecting",
+  "description": "Find link prospects, discover contact paths, and draft outreach from SERPs and backlink signals.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/link-prospecting/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/plugins/openseo/skills/link-prospecting/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "ae7703259e845d8e4ceb2d6ad3d809b0acac58f8ec4e5e912962e659f548360c",
+  "tags": []
+}

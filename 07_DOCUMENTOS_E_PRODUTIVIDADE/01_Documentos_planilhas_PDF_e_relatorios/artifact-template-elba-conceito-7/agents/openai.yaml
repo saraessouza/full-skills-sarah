@@ -1,0 +1,7 @@
+interface:
+  display_name: "Elba — Conceito 7"
+  short_description: "Create images with the Elba — Conceito 7 template"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-elba-conceito-7 to create an image with this template."
+policy:
+  allow_implicit_invocation: true

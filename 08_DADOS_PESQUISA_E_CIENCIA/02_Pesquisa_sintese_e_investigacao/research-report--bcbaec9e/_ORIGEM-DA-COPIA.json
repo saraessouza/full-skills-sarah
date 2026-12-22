@@ -1,0 +1,16 @@
+{
+  "name": "research-report",
+  "description": "将deep调研结果汇总为markdown报告，覆盖所有字段，跳过不确定值。",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-zh\\research-report\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "bcbaec9e5a0d2ff41bec55fa641d05cfa05e53574ce4d61d6957efe42b302081",
+  "tags": []
+}

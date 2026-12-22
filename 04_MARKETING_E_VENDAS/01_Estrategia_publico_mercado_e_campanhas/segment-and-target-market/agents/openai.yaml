@@ -1,0 +1,4 @@
+interface:
+  display_name: "Segmentar e Escolher Mercado"
+  short_description: "Defina segmentos, público-alvo, ICP e personas"
+  default_prompt: "Use $segment-and-target-market para segmentar o mercado e definir os alvos prioritários."

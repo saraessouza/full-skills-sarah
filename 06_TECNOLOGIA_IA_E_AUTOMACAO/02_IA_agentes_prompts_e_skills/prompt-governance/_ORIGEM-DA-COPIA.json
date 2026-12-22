@@ -1,0 +1,18 @@
+{
+  "name": "prompt-governance",
+  "description": "This skill should be used when the user asks to \"audit prompts for safety\", \"check prompts for injection vulnerabilities\", \"manage a prompt catalog\", \"version control prompts\", or \"review prompt quality and compliance\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\prompt-governance\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\prompt-governance\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9f4ba012036d4d0e8a4e61f8aae2f5cd06b637ab6f503b4d878912095780b046",
+  "tags": []
+}

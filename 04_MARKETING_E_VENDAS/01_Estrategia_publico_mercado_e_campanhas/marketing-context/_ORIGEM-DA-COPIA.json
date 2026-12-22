@@ -1,0 +1,18 @@
+{
+  "name": "marketing-context",
+  "description": "Create and maintain the foundational context doc (positioning, ICP, competitive landscape, brand voice, customer language) that other marketing skills read first. Use when setting up context, defining the ICP, or setting brand voice.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\marketing-context\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\marketing-context\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "40a099e9a71f1eb20f05817859517bfed4c3eebfc482a85fff600b5776ab855e",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "remotion-saas",
+  "description": "Build an app with Remotion",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-saas\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "bcf6522d0df6f6adcc193c2c77e37040265ad5384e121b7779db9bdfc1f10d0a",
+  "tags": []
+}

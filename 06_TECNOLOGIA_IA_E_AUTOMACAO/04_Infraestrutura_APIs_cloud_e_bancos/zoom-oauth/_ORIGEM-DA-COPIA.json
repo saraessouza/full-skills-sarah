@@ -1,0 +1,16 @@
+{
+  "name": "zoom-oauth",
+  "description": "Use when implementing OAuth.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\oauth\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "93f3a6cc784a6c1414db120955440910022a62985b26461b3da7e9ca70232f87",
+  "tags": []
+}

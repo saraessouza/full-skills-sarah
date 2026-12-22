@@ -1,0 +1,18 @@
+{
+  "name": "calendar-prep",
+  "description": "Generate one-page meeting briefings from structured input (attendees, prior context, decisions needed). Use before customer calls, board meetings, or 1:1s to prepare a pre-read or briefing.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\calendar-prep\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\calendar-prep\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "3826069c4f55a5bed255cd5ddea18fc212164b95835395a869c5e23e0cf01ec6",
+  "tags": []
+}

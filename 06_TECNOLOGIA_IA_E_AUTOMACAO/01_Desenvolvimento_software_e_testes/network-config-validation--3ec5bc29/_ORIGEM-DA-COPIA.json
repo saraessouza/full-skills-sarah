@@ -1,0 +1,17 @@
+{
+  "name": "network-config-validation",
+  "description": "日本語翻訳：このファイルは network-config-validation 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/network-config-validation/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "3ec5bc295eddacb52aa54eee0738d7118b256d4861b59eeb7c8d4b05ed156550",
+  "tags": []
+}

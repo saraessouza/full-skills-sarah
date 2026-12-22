@@ -1,0 +1,16 @@
+{
+  "name": "expo-ui-jetpack-compose",
+  "description": "`@expo/ui/jetpack-compose` package lets you use Jetpack Compose Views and modifiers in your app.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\expo\\skills\\expo-ui-jetpack-compose\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "7fc8a4a6a29dbab5cb42aeb163ab54f9a14e9ef8896e38bede4e3586115f128c",
+  "tags": []
+}

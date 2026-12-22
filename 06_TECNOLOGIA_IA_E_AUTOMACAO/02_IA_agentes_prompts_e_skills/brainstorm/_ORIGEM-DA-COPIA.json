@@ -1,0 +1,21 @@
+{
+  "name": "brainstorm",
+  "description": "Generate ideas and explore possibilities with AI. Use for creative problem solving, generating alternatives, and expanding on concepts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brainstorm\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brainstorm\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\brainstorm\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-5c86a175e2c542279e211120526599bb\\brainstorm\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "96a3c166b5e6c893eae50ea174240ed7b1ee45c99bc9bc5068ef833f1af2cd3d",
+  "tags": []
+}

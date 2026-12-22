@@ -1,0 +1,20 @@
+{
+  "name": "paid-ads",
+  "description": "Plan, execute, and optimize paid ad campaigns across Google, Meta, LinkedIn, Twitter/X, and TikTok, covering targeting, budget, bid strategies, and retargeting. Use when running PPC campaigns, setting up ad accounts, or optimizing ROAS/CPA.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\paid-ads\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\paid-ads\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "29ba50e8210c3077c46d742f956e1088aac0fcf71cd2799a7b07f2395253182c",
+  "tags": [
+    "Social media"
+  ]
+}

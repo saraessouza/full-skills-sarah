@@ -1,0 +1,30 @@
+{
+  "name": "critique-composition",
+  "description": "Critique a screen's composition — balance, whitespace, rhythm, and gestalt principles.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\critique-composition\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::critique-composition/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\critique-composition\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\critique-composition\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::critique-composition/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\critique-composition\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::critique-composition/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\critique-composition\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::critique-composition/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ee5e5454603cba817f121650b0a6b59de1fe564020d565f2169a43b770fb2b29",
+  "tags": [
+    "Design"
+  ]
+}

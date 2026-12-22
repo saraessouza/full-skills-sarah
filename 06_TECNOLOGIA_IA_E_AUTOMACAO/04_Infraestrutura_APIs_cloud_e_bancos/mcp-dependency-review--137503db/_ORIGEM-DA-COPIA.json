@@ -1,0 +1,16 @@
+{
+  "name": "mcp-dependency-review",
+  "description": "Statically review MCP configuration for mutable package references before approval or CI, without executing discovered MCP servers.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/.cursor/skills/mcp-dependency-review/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "137503db2bbbb96394d74b052658d84eb3e249e6028830692447052b63976a0e",
+  "tags": []
+}

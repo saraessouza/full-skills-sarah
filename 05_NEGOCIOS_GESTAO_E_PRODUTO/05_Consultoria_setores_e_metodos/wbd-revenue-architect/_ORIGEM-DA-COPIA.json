@@ -1,0 +1,16 @@
+{
+  "name": "WbD Revenue Architect",
+  "description": "Revenue architecture specialist for Winning by Design-style GTM systems, diagnosing bowtie constraints, revenue model gaps, growth loops, operating cadence, and action plans across acquisition, onboarding, adoption, expansion, and advocacy.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\sales\\sales-wbd-revenue-architect.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "9052e540ae5893cac6c9cbdef8fecf58f2c1dbe54ae52b96fe3170b85d754a59",
+  "tags": []
+}

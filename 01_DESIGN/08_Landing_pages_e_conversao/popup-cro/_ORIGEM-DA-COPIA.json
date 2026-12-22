@@ -1,0 +1,20 @@
+{
+  "name": "popup-cro",
+  "description": "Popup and modal optimization for conversion. Covers exit-intent, slide-ins, banners, timing optimization, frequency capping, audience targeting, compliance, and A/B testing frameworks for lead capture, promotions, and announcements.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\popup-cro\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\popup-cro\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "67b0ec8cb6328de2dbf5125d4eea9db62e5d5c5c0581fa03fef6ebb899e4529d",
+  "tags": [
+    "Design"
+  ]
+}

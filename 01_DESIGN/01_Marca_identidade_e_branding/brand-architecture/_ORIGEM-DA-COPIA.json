@@ -1,0 +1,20 @@
+{
+  "name": "brand-architecture",
+  "description": "Define how multiple brands, sub-brands, and product lines relate to each other under one organization. Use when the user says \"brand architecture\", \"sub-brand\", \"brand portfolio\", \"master brand\", \"house of brands\", \"branded house\", \"product naming system\", \"how do our brands relate\", \"parent brand\", \"brand hierarchy\", \"brand family\", \"we have multiple products and need a naming system\", \"brand extension\", \"new product launch under existing brand\", or when a company has grown beyond a single brand and needs a system to manage brand relationships.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-architecture\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-architecture\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1e47376a46c7e823b6e5f1a0178d5e98723b2fa7daddaeef79d9df4af01a324e",
+  "tags": [
+    "Design"
+  ]
+}

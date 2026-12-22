@@ -1,0 +1,18 @@
+{
+  "name": "Roblox Avatar Creator",
+  "description": "Roblox UGC and avatar pipeline specialist - Masters Roblox's avatar system, UGC item creation, accessory rigging, texture standards, and the Creator Marketplace submission pipeline",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\game-development\\roblox-studio\\roblox-avatar-creator.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "fb8312ec9bd8714eab8250cddb53c35604cc350e5e73a7c6fa9c1b2a982f2f53",
+  "tags": [
+    "Design"
+  ]
+}

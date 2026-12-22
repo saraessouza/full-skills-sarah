@@ -1,0 +1,20 @@
+{
+  "name": "conductor-rewrite-performance",
+  "description": "Use when building or optimizing a local-first desktop app with React, dealing with excessive re-renders during navigation, slow chat/list UIs with streaming content, or profiling a Tauri app without native Chrome DevTools access.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\conductor-rewrite-performance\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\conductor-rewrite-performance\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\conductor-rewrite-performance\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "89d5f6ba0f47d891460e11febd720dab210fd76e5f12a585a21638e3a5fe7e73",
+  "tags": []
+}

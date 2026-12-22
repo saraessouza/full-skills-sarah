@@ -1,0 +1,22 @@
+{
+  "name": "brand-vision-canvas",
+  "description": "Criação da visão de marca e de uma declaração de futuro desejado. Use para transformar o propósito em direção de longo prazo e critérios de progresso.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-vision-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-vision-canvas\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-vision-canvas\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2363df4fb391e791022ba42e8f7b955325891f0e652ac174b103e81dc09d0065",
+  "tags": [
+    "Design"
+  ]
+}

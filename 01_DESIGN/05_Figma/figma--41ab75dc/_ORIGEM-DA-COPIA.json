@@ -1,0 +1,25 @@
+{
+  "name": "figma",
+  "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person pastes a figma.com link or asks to use a Figma design, frame, logo or brand.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "05_Figma",
+  "origins": [
+    "C:\\Users\\DELL\\.agents\\skills\\figma\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\figma\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\figma\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\skills\\figma\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\skills\\figma\\SKILL.md"
+  ],
+  "states": [
+    "Pasta compartilhada .agents",
+    "Pasta de skills Gemini/Antigravity",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "41ab75dc782fb2218e6e7627264904624dc0525da93aebfef1c2afd87e640618",
+  "tags": [
+    "Design"
+  ]
+}

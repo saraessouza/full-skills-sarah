@@ -1,0 +1,18 @@
+{
+  "name": "terraform-patterns",
+  "description": "This skill should be used when the user asks to \"analyze Terraform modules\", \"scan IaC for security issues\", \"review Terraform configurations\", \"check infrastructure code for misconfigurations\", or \"audit cloud resources\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\terraform-patterns\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\terraform-patterns\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e26df608818ec76e315ec00aad6b9a21608291279d9189ca9f8acd0c43cf40c9",
+  "tags": []
+}

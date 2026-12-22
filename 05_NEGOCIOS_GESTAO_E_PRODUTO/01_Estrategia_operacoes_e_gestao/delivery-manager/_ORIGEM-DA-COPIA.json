@@ -1,0 +1,18 @@
+{
+  "name": "delivery-manager",
+  "description": "Expert delivery management for release planning, deployment strategy, incident response, change management, SLA/error-budget tracking, and DORA metrics across continuous delivery pipelines.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\delivery-manager\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\delivery-manager\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9ff3a85b1fe0f8bdf01d1599b46f7a628f6c911c0f520c2beb15856b37651180",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "release-manager",
+  "description": "Automates release management with changelog generation, semantic versioning, and release readiness checks. Use when preparing releases, generating changelogs, bumping versions, or validating release candidates.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\release-manager\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\release-manager\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "98ac177a373cfcc1bf12a3c7972fc90fdfe247df6b6cda398d2912cfbbbf5371",
+  "tags": []
+}

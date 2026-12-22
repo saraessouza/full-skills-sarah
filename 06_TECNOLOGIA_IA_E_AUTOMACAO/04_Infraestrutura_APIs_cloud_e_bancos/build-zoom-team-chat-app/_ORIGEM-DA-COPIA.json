@@ -1,0 +1,16 @@
+{
+  "name": "build-zoom-team-chat-app",
+  "description": "Use when building Team Chat.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\team-chat\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "e43e85fd77bb29f221d72f29d515355cb57a5e49ae9f69a7f1e14093734a154f",
+  "tags": []
+}

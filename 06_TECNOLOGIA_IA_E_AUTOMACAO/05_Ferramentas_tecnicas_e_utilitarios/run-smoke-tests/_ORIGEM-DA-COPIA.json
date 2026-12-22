@@ -1,0 +1,16 @@
+{
+  "name": "run-smoke-tests",
+  "description": "Run smoke tests to verify extension functionality in a real VS Code environment. Use this when checking if basic features work after changes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.antigravity\\extensions\\ms-python.vscode-python-envs-1.20.1-universal\\.github\\skills\\run-smoke-tests\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "3c6c9135a10425b5f5584e376db15fbfbcc1116c9fb5e2a2632ba54d5f7fc7a1",
+  "tags": []
+}

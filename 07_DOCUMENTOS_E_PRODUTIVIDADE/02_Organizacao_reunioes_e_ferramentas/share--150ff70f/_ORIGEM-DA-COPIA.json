@@ -1,0 +1,16 @@
+{
+  "name": "share",
+  "description": "Share a runnable prototype using the user's preferred deployment tool.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\product-design\\skills\\share\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "150ff70fbd54e7f33c8df728d3a10149f43fa1ef96a8ddf7b6505151c93952f5",
+  "tags": []
+}

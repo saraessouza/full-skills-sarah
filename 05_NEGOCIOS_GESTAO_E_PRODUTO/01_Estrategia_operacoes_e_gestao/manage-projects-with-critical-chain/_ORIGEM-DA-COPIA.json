@@ -1,0 +1,25 @@
+{
+  "name": "manage-projects-with-critical-chain",
+  "description": "Planejar e controlar projetos únicos ou multiprojetos com Critical Chain Project Management, considerando dependências de recursos, incerteza agregada, buffers, foco individual e limite de WIP. Usar quando projetos atrasam, estimativas incham, equipes multitarefam ou muitos projetos disputam os mesmos recursos.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\manage-projects-with-critical-chain\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\manage-projects-with-critical-chain\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\manage-projects-with-critical-chain\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\manage-projects-with-critical-chain\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\manage-projects-with-critical-chain.zip::manage-projects-with-critical-chain/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\manage-projects-with-critical-chain\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4234f019ab3048ca5a1fe73863b7026e495d0b348c31a05a099ee0e8283f29fa",
+  "tags": []
+}

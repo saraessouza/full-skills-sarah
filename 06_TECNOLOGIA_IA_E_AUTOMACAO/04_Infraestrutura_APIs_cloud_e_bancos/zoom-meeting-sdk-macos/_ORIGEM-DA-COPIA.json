@@ -1,0 +1,16 @@
+{
+  "name": "zoom-meeting-sdk-macos",
+  "description": "Zoom Meeting SDK for macOS native apps. Use when embedding Zoom meetings in macOS with\ndefault/custom UI, PKCE + SDK auth, host start/join flows, and desktop meeting feature controllers.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\meeting-sdk\\macos\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "0cab84a7061f13407c4c8fa814ab1b6d52a08071284a5c9e30e8b98baaa418e6",
+  "tags": []
+}

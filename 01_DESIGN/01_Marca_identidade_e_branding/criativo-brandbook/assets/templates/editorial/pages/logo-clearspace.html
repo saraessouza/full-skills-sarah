@@ -1,0 +1,93 @@
+<!-- PAGE TYPE: Logo — área de proteção (tipo 7 do catálogo)
+     Diagrama com logo centralizado, bbox accent e réguas de medida nas 4 direções. -->
+<div class="page" data-page-type="logo-clearspace" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="logo-clear-body">
+      <div class="side-panel">
+        <div>
+          <div class="side-kicker">{{SUBSECTION_NUMBER}} — {{SUBSECTION_TITLE}}</div>
+          <h2 class="side-title">Área de proteção</h2>
+          <p class="side-description">{{CLEARSPACE_DESCRIPTION}}</p>
+        </div>
+
+        <div class="side-meta">
+          <div class="side-meta-row">
+            <span class="label">Unidade</span>
+            <span class="value">{{CLEARSPACE_UNIT}}</span>
+          </div>
+          <div class="side-meta-row">
+            <span class="label">Referência</span>
+            <span class="value">{{CLEARSPACE_REFERENCE}}</span>
+          </div>
+          <div class="side-meta-row">
+            <span class="label">Digital</span>
+            <span class="value">{{CLEARSPACE_DIGITAL}}</span>
+          </div>
+          <div class="side-meta-row">
+            <span class="label">Impresso</span>
+            <span class="value">{{CLEARSPACE_PRINT}}</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="logo-clear-canvas">
+        <div class="clearspace-diagram">
+          <!-- régua superior -->
+          <div class="cs-corner"></div>
+          <div class="cs-ruler cs-ruler-h">
+            <div class="cs-arrow-line">
+              <span class="cs-tick"></span>
+              <span class="cs-label">{{CLEARSPACE_UNIT}}</span>
+              <span class="cs-tick"></span>
+            </div>
+          </div>
+          <div class="cs-corner"></div>
+
+          <!-- linha do meio: régua esquerda + logo + régua direita -->
+          <div class="cs-ruler cs-ruler-v">
+            <div class="cs-arrow-line vertical">
+              <span class="cs-tick"></span>
+              <span class="cs-label">{{CLEARSPACE_UNIT}}</span>
+              <span class="cs-tick"></span>
+            </div>
+          </div>
+          <div class="cs-logo-box">
+            {{LOGO_MAIN}}
+          </div>
+          <div class="cs-ruler cs-ruler-v">
+            <div class="cs-arrow-line vertical">
+              <span class="cs-tick"></span>
+              <span class="cs-label">{{CLEARSPACE_UNIT}}</span>
+              <span class="cs-tick"></span>
+            </div>
+          </div>
+
+          <!-- régua inferior -->
+          <div class="cs-corner"></div>
+          <div class="cs-ruler cs-ruler-h">
+            <div class="cs-arrow-line">
+              <span class="cs-tick"></span>
+              <span class="cs-label">{{CLEARSPACE_UNIT}}</span>
+              <span class="cs-tick"></span>
+            </div>
+          </div>
+          <div class="cs-corner"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,20 @@
+{
+  "name": "form-cro",
+  "description": "Form optimization for lead capture, contact, demo request, application, and checkout forms. Covers field-cost analysis, multi-step form design, validation UX, mobile optimization, and A/B testing frameworks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\form-cro\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\form-cro\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c45c7311b7904630d7439046bb667007ad5e05a844f7ecc9555db42344cd49f1",
+  "tags": [
+    "Design"
+  ]
+}

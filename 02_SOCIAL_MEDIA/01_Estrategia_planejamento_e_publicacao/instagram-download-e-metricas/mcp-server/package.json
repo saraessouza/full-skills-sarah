@@ -1,0 +1,21 @@
+{
+  "type": "module",
+  "name": "ig-download-mcp-server",
+  "version": "2.0.0",
+  "description": "MCP service for Instagram downloads, public metrics and engagement reports",
+  "bin": {
+    "ig-download-mcp-server": "./index.js"
+  },
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fastmcp": "^1.21.0",
+    "zod": "^3.24.2"
+  }
+}

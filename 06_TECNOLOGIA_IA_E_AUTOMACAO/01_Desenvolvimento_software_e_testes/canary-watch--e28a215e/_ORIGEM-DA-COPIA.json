@@ -1,0 +1,17 @@
+{
+  "name": "canary-watch",
+  "description": "使用此技能在部署、合并或依赖升级后监控已部署的URL是否存在回归问题。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/canary-watch/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "e28a215eb9763b5cfa85203084b0fdb6bf663207772d5c5875525bbab725d327",
+  "tags": []
+}

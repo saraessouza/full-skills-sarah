@@ -1,0 +1,18 @@
+{
+  "name": "backlog-refinement",
+  "description": "Backlog refinement playbook covering INVEST quality, vertical story splitting, Definition of Ready, and Definition of Done -- with a Python scorer that grades each story against INVEST and emits a ready/not-ready verdict.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\backlog-refinement\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\backlog-refinement\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ac0c8ac0e24608a9268fd605ade0c36bfbf30efb2dcd20c0b79d64a3d22e941f",
+  "tags": []
+}

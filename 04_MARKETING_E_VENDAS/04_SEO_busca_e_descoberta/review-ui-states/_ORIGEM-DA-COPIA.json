@@ -1,0 +1,16 @@
+{
+  "name": "review-ui-states",
+  "description": "Enumerate and screenshot every UI state a PR adds or changes. Use when asked to show, capture, or screenshot the UI states of a PR or branch.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "04_SEO_busca_e_descoberta",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\open-seo-main.zip::open-seo-main/.agents/skills/review-ui-states/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "5d9f9560e89c6bbc5f2ea9a1c7141c57be86948c1d0d6fb6fb8ed935c1bbcb6b",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "devops-workflow-engineer",
+  "description": "Generate and optimize GitHub Actions CI/CD workflows. Use when designing workflows, planning multi-environment deployments, optimizing pipeline cost and runtime, or implementing blue- green, canary, or rolling deployment strategies.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\devops-workflow-engineer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\devops-workflow-engineer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f934d81409e079ba41cf9d49bb870685dfc637e61e4786c912de11b4999ccd61",
+  "tags": []
+}

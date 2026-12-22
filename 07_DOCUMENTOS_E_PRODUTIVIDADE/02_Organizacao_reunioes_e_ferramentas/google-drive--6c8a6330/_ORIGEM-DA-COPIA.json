@@ -1,0 +1,16 @@
+{
+  "name": "google-drive",
+  "description": "Use this skill to find and manage files in Google Drive, including organizing files, managing sharing, exporting files, and checking revision history. When a request also involves editing a file's contents, use the corresponding Docs, Sheets, or Slides skill in this plugin.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\google-drive\\0.1.28\\skills\\google-drive\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "6c8a63308c1973ff32acba7f762426d1bbaedec1b2d61a00ceb0323e43f898ea",
+  "tags": []
+}

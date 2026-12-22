@@ -1,0 +1,17 @@
+{
+  "name": "prompt-optimizer",
+  "description": "日本語翻訳：このファイルは prompt-optimizer 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/prompt-optimizer/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "ed2aa8d2b9dcca7cd82a29f6bb63b76d1b12bb65cc52ae9c6343a74fd03609f9",
+  "tags": []
+}

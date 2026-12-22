@@ -1,0 +1,18 @@
+{
+  "name": "miv-recreator",
+  "description": "Criar ou recriar Manuais de Identidade Visual (MIV) editoriais, completos e prontos para apresentação a partir de qualquer marca, logo, briefing ou brand book. Usar quando o usuário pedir um MIV, manual de marca, brand guidelines, identidade visual documentada ou uma adaptação da estrutura visual do MIV de referência.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\skills\\miv-recreator\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1461338a3beabfa0365df00230e37f97d05eeea9c14d9ca1bd83b5d0a95c2113",
+  "tags": [
+    "Design"
+  ]
+}

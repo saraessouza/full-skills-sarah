@@ -1,0 +1,21 @@
+{
+  "name": "style-sampling",
+  "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to copy is reverse-any-video.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.agents\\skills\\style-sampling\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\style-sampling\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\skills\\style-sampling\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\skills\\style-sampling\\SKILL.md"
+  ],
+  "states": [
+    "Pasta compartilhada .agents",
+    "Pasta de skills Gemini/Antigravity",
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "3408fd506643d187cf0be9f9a4172713448168edeb3a85db17247aa3ef35af99",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "computer-use-automation",
+  "description": "This skill should be used when the user asks to \"build a computer-use agent\", \"automate a GUI with an AI agent\", \"when to use computer use vs an API\", \"make browser automation reliable\", or \"design screenshot-driven agent actions\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "03_Automacoes_e_integracoes_de_servicos",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\computer-use-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\computer-use-automation\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "08e6b70bb7e302f1f16400c09801424016b9ab62282b407005ee23d4a9ca4e64",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "statute-analysis",
+  "description": "Statute and regulation interpretation framework. Use when reading statutes, classifying requirements, analyzing operative keywords, applying canons of construction, or mapping compliance obligations from legislative text.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "01_Juridico_contratos_e_privacidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\statute-analysis\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\statute-analysis\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a8c3d0ae94062930e7f77d2f549b7ab08ae5a604993448b76f9ccb350f900bb0",
+  "tags": []
+}

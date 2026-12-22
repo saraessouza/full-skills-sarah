@@ -1,0 +1,18 @@
+{
+  "name": "cto-advisor",
+  "description": "Technical leadership guidance for engineering teams, architecture decisions, and technology strategy. Use when assessing technical debt, scaling engineering teams, evaluating technologies, or making architecture decisions.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\cto-advisor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\cto-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "065d45a12448293b30c162f8f8f04b16f95d3b2d83bd2001e7202a47059d911e",
+  "tags": []
+}

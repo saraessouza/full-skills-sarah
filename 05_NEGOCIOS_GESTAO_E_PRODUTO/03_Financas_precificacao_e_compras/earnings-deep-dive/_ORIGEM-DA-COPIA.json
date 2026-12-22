@@ -1,0 +1,16 @@
+{
+  "name": "earnings-deep-dive",
+  "description": "Use when analyzing public-company earnings after results, guidance, transcript, or call commentary. Do not use for pre-print previews.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\public-equity-investing\\skills\\earnings-deep-dive\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "ff9f29ffea7a618a15c93608cbc96024fe2c73816bb55222dfac67c1b16f8b6e",
+  "tags": []
+}

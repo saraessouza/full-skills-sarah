@@ -1,0 +1,22 @@
+{
+  "name": "staggered-word-reveal",
+  "description": "Create subtle editorial word-by-word text reveal animations where each word fades and rises into place once it enters the viewport. Use for premium portfolio headlines, hero copy, section intros, and short marketing text that needs a cinematic staggered reveal with IntersectionObserver or in-view detection.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\staggered-word-reveal\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\staggered-word-reveal\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-df8aab6e0f414738869d33210bd2489c\\skills-main\\staggered-word-reveal\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cabcf8c2667ecb885fb9d7c994638faadb6496a5e131ef43b899e9477651e5fc",
+  "tags": [
+    "Design"
+  ]
+}

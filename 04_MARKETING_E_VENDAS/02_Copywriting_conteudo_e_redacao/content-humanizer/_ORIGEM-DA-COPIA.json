@@ -1,0 +1,18 @@
+{
+  "name": "content-humanizer",
+  "description": "Transform AI-generated content into human-sounding writing via AI pattern detection, rhythm restoration, and authenticity scoring. Use when content sounds robotic, uses AI cliches, or the user wants to humanize or fix AI writing.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "02_Copywriting_conteudo_e_redacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\content-humanizer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\content-humanizer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b9e32d337f6e26277f435b2064e5674a5534e1081c279a1260f5bb2e0c50806f",
+  "tags": []
+}

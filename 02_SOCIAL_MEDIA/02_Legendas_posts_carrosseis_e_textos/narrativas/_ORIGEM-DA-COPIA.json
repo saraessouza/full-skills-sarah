@@ -1,0 +1,18 @@
+{
+  "name": "narrativas",
+  "description": "Constrói histórias que transportam uma mensagem estratégica de forma memorável e recontável.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "02_Legendas_posts_carrosseis_e_textos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\contagioso-skills.zip::contagioso-skills/07-narrativas/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local"
+  ],
+  "fingerprint": "2ce2d8c43adc617d08441f4f144994d40ed3e806e74f184ee46dbabf4c358f1f",
+  "tags": [
+    "Social media"
+  ]
+}

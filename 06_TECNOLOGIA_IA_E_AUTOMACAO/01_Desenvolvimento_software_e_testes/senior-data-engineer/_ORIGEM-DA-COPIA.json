@@ -1,0 +1,18 @@
+{
+  "name": "senior-data-engineer",
+  "description": "Data engineering for batch and streaming pipelines with Airflow, dbt, Spark, and Kafka. Use when designing data architectures, building pipelines, adding data-quality checks, optimizing ETL/ELT, or troubleshooting pipeline failures.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\senior-data-engineer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\senior-data-engineer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "78586ea8216add8133d32f55229b8f83ba61ffa4638a61acf6ec3c8946e56f3f",
+  "tags": []
+}

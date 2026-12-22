@@ -1,0 +1,22 @@
+{
+  "name": "brand-motion-designer",
+  "description": "Design de movimento para logos e identidades animadas. Use quando a marca precisar de logo animado, abertura, transição, comportamento em interface, vídeo ou sistema temporal de identidade.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-motion-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-motion-designer\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-40b1368ba6534d68ac904e2e5cac38dc\\brand-motion-designer\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ceb7311ade4040d167007a5ec5c6a97cbdba10a730172aebd1ed51b883e8e2f5",
+  "tags": [
+    "Design"
+  ]
+}

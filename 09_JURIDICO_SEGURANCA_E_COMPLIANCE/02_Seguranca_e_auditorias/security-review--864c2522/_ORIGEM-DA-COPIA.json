@@ -1,0 +1,17 @@
+{
+  "name": "security-review",
+  "description": "在添加身份验证、处理用户输入、处理机密信息、创建API端点或实现支付/敏感功能时使用此技能。提供全面的安全检查清单和模式。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "02_Seguranca_e_auditorias",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/security-review/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "864c2522937f049a8a411c1edbda98b8fa687f3b023b75d504e7f52e0ec5e933",
+  "tags": []
+}

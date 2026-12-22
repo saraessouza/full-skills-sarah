@@ -1,0 +1,18 @@
+{
+  "name": "vendor-due-diligence",
+  "description": "Assess IT vendors and third-party partners with multi-factor risk scoring and regulatory compliance checklists. Use when evaluating technology vendors.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\vendor-due-diligence\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\vendor-due-diligence\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "b96372b0c8c97a7cd58bfe457730b587266aba22ab48f388ee8dc4d0008a46c3",
+  "tags": []
+}

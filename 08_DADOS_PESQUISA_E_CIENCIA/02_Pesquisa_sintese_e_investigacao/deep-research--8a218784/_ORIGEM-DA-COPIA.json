@@ -1,0 +1,17 @@
+{
+  "name": "deep-research",
+  "description": "使用firecrawl和exa MCPs进行多源深度研究。搜索网络、综合发现并交付带有来源引用的报告。适用于用户希望对任何主题进行有证据和引用的彻底研究时。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/deep-research/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "8a21878423323cc3b491831f9ce507f619cb65e562405c9ffb73c1a0812ed86b",
+  "tags": []
+}

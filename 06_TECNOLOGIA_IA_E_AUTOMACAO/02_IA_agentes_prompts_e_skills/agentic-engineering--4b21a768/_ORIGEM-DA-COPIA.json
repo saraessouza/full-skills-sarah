@@ -1,0 +1,17 @@
+{
+  "name": "agentic-engineering",
+  "description": "作为代理工程师，采用评估优先执行、分解和成本感知模型路由进行操作。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/agentic-engineering/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "4b21a768f9a6b529fdadee7c0d3dc7986f33e1a45ee659d4b9e07da89a17443a",
+  "tags": []
+}

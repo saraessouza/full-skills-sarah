@@ -1,0 +1,68 @@
+<!-- PAGE TYPE: Tipografia — par (duas fontes lado a lado) -->
+<div class="page" data-page-type="typography-pair" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="type-pair-body">
+
+      <!-- Coluna esquerda: tipografia principal -->
+      <div class="type-pair-col">
+        <div class="type-pair-label">{{FONT_PRIMARY_ROLE}}</div>
+        <div class="type-pair-display" style="font-family: {{FONT_PRIMARY_STACK}}">
+          A<span class="a-lower">a</span>
+        </div>
+        <div>
+          <div class="type-pair-name">{{FONT_PRIMARY_FAMILY}}</div>
+          <p class="type-pair-usage">{{FONT_PRIMARY_USAGE}}</p>
+          <div class="type-pair-meta">
+            <div class="type-pair-row">
+              <span class="label">Pesos</span>
+              <span class="value">{{FONT_PRIMARY_WEIGHTS}}</span>
+            </div>
+            <div class="type-pair-row">
+              <span class="label">Licença</span>
+              <span class="value">{{FONT_PRIMARY_LICENSE}}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="type-pair-divider"></div>
+
+      <!-- Coluna direita: tipografia secundária -->
+      <div class="type-pair-col">
+        <div class="type-pair-label">{{FONT_SECONDARY_ROLE}}</div>
+        <div class="type-pair-display" style="font-family: {{FONT_SECONDARY_STACK}}">
+          A<span class="a-lower">a</span>
+        </div>
+        <div>
+          <div class="type-pair-name">{{FONT_SECONDARY_FAMILY}}</div>
+          <p class="type-pair-usage">{{FONT_SECONDARY_USAGE}}</p>
+          <div class="type-pair-meta">
+            <div class="type-pair-row">
+              <span class="label">Pesos</span>
+              <span class="value">{{FONT_SECONDARY_WEIGHTS}}</span>
+            </div>
+            <div class="type-pair-row">
+              <span class="label">Licença</span>
+              <span class="value">{{FONT_SECONDARY_LICENSE}}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

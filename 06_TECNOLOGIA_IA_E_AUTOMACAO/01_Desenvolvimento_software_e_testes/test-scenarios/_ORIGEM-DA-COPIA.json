@@ -1,0 +1,18 @@
+{
+  "name": "test-scenarios",
+  "description": "Generate test scenario coverage from a feature spec — happy paths, edge cases, error handling, accessibility, security, and performance — with a coverage analyzer that flags gaps. Use to define what to test before QA writes the test plan.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\test-scenarios\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\test-scenarios\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4065786013f1fd2ac48d960a1ee321e6c3e70619700cf154050a869d5f1b1317",
+  "tags": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "social-graph-ranker",
+  "description": "加权社交图谱排名，用于在X和LinkedIn上发现温暖介绍、桥梁评分和网络差距分析。当用户想要可重用的图谱排名引擎本身，而不是其上层更广泛的推广或网络维护工作流时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/social-graph-ranker/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "64195077f6b8b77607972bed997882de0d309f1cc7055ef46df339903e76c3e0",
+  "tags": [
+    "Social media"
+  ]
+}

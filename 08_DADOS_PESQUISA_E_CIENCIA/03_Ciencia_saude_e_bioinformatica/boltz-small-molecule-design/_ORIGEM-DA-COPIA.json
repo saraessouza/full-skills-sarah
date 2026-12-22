@@ -1,0 +1,16 @@
+{
+  "name": "boltz-small-molecule-design",
+  "description": "Design new small-molecule binders with Boltz. Use when generating novel ligands or hits for a target without a fixed compound library. Not for screening existing molecules or one-off docking.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\boltz-api-cli\\skills\\boltz-small-molecule-design\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "a22c15b696ec3b59a6b1a0c46697502939e405bcbd4aaaa9c54072ecf12f071e",
+  "tags": []
+}

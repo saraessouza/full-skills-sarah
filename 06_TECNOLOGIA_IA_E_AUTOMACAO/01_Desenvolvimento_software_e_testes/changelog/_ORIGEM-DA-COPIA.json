@@ -1,0 +1,21 @@
+{
+  "name": "changelog",
+  "description": "Generate and manage changelogs from git history. Use for release notes, tracking breaking changes, and maintaining project history.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\changelog\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\changelog\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\changelog\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\changelog\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "57ad6d3dce79ef21f42e92b63fd79f461039c272c868ed901e5d23c51361069d",
+  "tags": []
+}

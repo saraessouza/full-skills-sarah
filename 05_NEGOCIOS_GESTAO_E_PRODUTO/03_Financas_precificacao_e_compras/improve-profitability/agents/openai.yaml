@@ -1,0 +1,4 @@
+interface:
+  display_name: "Melhorar Lucratividade"
+  short_description: "Aumente lucro por custos, preço e vendas"
+  default_prompt: "Use $improve-profitability para encontrar e priorizar alavancas de lucro."

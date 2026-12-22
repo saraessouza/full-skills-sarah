@@ -1,0 +1,18 @@
+{
+  "name": "resume-tailor",
+  "description": "Tailor a resume to a job description by extracting keywords, scoring match, and rewriting bullets for impact. Use when applying to a role, optimizing for ATS keyword match, or customizing a cover letter.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\resume-tailor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\resume-tailor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "80723f5963fc2d84835042b7a484ab908515f6529198505e783294898744df1e",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "pm-interview-prep",
+  "description": "Structured PM interview preparation across product sense, execution, strategy, behavioral, and technical rounds, using CIRCLES, AARM, STAR, and the estimation framework. Calibrated to APM, PM, Senior PM, and Group PM rubrics.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "02_Produto_planejamento_e_priorizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\pm-interview-prep\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\pm-interview-prep\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "05870d35fdb3b20a8b3595d7a726274875be07f3dc76aca73c53ab137f012616",
+  "tags": []
+}

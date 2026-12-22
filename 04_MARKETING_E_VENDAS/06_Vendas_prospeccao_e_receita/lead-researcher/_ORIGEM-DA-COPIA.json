@@ -1,0 +1,18 @@
+{
+  "name": "lead-researcher",
+  "description": "Qualify and prioritize sales leads against an ICP, score lead lists, and draft personalized outreach hooks. Use when building a target account list, qualifying inbound leads, prepping for outreach, or scoring prospects.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\lead-researcher\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\lead-researcher\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "52272c8dc7c48fef067951433027074cd19d2aaf7e077dd983f9e84961532d28",
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ngs-runtime-env",
+  "description": "Check whether public NGS tools and packages already exist before downloading, installing, or running a sequencing pipeline.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\ngs-analysis\\skills\\ngs-runtime-env\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "9c1e9ebcd7047649040c450396e8392ebf9263d31f32684f28df38414399c4fc",
+  "tags": []
+}

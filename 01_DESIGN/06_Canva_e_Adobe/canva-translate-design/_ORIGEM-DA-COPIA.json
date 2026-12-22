@@ -1,0 +1,18 @@
+{
+  "name": "canva-translate-design",
+  "description": "Translate all text in a Canva design to another language, creating a translated copy. Faster than manually copying and editing each text box in Canva's editor. Use when users say \"translate my design to [language]\", \"make a Spanish/French/etc version\", or \"localize my Canva design\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "06_Canva_e_Adobe",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\canva\\skills\\canva-translate-design\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "ba7afd7fb563df683c701b027e2711eaf4fc93aa139e8d1fb0c05998697ff30a",
+  "tags": [
+    "Design"
+  ]
+}

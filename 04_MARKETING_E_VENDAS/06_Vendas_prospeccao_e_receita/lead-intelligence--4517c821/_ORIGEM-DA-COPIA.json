@@ -1,0 +1,19 @@
+{
+  "name": "lead-intelligence",
+  "description": "AI原生的潜在客户情报与外联管道。取代Apollo、Clay和ZoomInfo，提供基于代理的信号评分、相互排名、温暖路径发现、来源驱动的语音建模以及跨电子邮件、LinkedIn和X的渠道特定外联。当用户想要查找、筛选并联系高价值联系人时使用。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/lead-intelligence/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "4517c8213c12cdc01a74bf1a12c29e93fea76fe15208ebc7aab7ad52c270fb39",
+  "tags": [
+    "Social media"
+  ]
+}

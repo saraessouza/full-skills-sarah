@@ -1,0 +1,18 @@
+{
+  "name": "ux-researcher-designer",
+  "description": "UX research and design toolkit covering persona generation, journey mapping, usability testing, and research synthesis. Use for user research, persona creation, journey mapping, or design validation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ux-researcher-designer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "584b1e120d3e5b10bf471e711a8b4e47a5f6b7c2d93cf7914fecc43d4fef3f66",
+  "tags": [
+    "Design"
+  ]
+}

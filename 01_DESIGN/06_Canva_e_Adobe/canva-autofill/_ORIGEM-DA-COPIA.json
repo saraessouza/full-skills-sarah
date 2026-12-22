@@ -1,0 +1,18 @@
+{
+  "name": "canva-autofill",
+  "description": "Populate Canva Brand Templates (or existing Canva designs) with structured data through the Canva MCP autofill flow - find a template with data fields, read its field schema, map the user's content to those fields, upload any media, call autofill-design, and hand back the finished design. Use this skill whenever the user wants on-brand Canva output from data rather than from a blank prompt - \"fill in our template\", \"autofill\", \"use the brand template\", \"make one of these for each row / product / store / event\", \"merge this spreadsheet into Canva\", \"personalise this design for each customer\", \"refresh this design with the new numbers\", or any request that pairs a Canva template or template ID with names, copy, images, video or chart data. Also use it when a user asks why a template can't be autofilled or how to set one up for autofill. Prefer this over generating a new design whenever a suitable Brand Template exists.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "06_Canva_e_Adobe",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated-remote\\canva\\17.0.4\\skills\\canva-autofill\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida"
+  ],
+  "fingerprint": "08e41514be76be3af814914f8b9e277112ce7c342e3637ace6b8f9367699075a",
+  "tags": [
+    "Design"
+  ]
+}

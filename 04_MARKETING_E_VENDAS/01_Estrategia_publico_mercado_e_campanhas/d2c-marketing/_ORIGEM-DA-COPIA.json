@@ -1,0 +1,20 @@
+{
+  "name": "d2c-marketing",
+  "description": "Build and execute marketing strategy for Direct-to-Consumer (DTC) brands — customer acquisition, retention, email flows, social proof, subscription models, and repeat purchase mechanics. Use when the user says \"DTC marketing\", \"direct to consumer\", \"D2C strategy\", \"selling directly to customers\", \"cut out the middleman\", \"DTC brand\", \"e-commerce brand marketing\", \"how do we get direct customers\", \"DTC growth\", \"consumer brand marketing\", \"we sell direct\", or is building a brand that sells its products directly without retail or distribution middlemen.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\d2c-marketing\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\d2c-marketing\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "d419ff7288c67c5517b626d2ac01421e68fe3af529480cd17d9e6ff25df661fb",
+  "tags": [
+    "Social media"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "stuck",
+  "description": "Get unstuck when blocked on a problem. Use when you've tried multiple approaches without success, or when debugging has hit a wall.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\stuck\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\stuck\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\stuck\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\stuck\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f89683add39a96ad32668de42513cda1023284e5b5667f44207643d3dd5b534b",
+  "tags": []
+}

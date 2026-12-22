@@ -1,0 +1,16 @@
+{
+  "name": "java-lsp-tools",
+  "description": "Compiler-accurate Java symbol navigation via the Java Language Server. Use lsp_java_findSymbol for Java identifiers and lsp_java_getFileStructure for known Java files; prefer them over generic search only for symbol/file-outline navigation.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.antigravity\\extensions\\vscjava.vscode-java-dependency-0.27.6-universal\\resources\\skills\\java-lsp-tools\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "6b82dc84a6045016d83b1477a9b6549ab2dae070622c4af43c8077071ed2739a",
+  "tags": []
+}

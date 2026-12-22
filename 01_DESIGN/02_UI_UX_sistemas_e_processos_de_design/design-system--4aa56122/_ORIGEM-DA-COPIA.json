@@ -1,0 +1,20 @@
+{
+  "name": "design-system",
+  "description": "Design tokens, light/dark theming, and WCAG contrast validation for HTML documents and decks, compiled into one inlinable CSS bundle. Use when theming a report or deck, auditing contrast, or fixing dark-mode color drift.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design-system\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\design-system\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4aa561229f802bc6f21b469c4a9aadf0a625910e59ea35cd63858d0d0697ec21",
+  "tags": [
+    "Design"
+  ]
+}

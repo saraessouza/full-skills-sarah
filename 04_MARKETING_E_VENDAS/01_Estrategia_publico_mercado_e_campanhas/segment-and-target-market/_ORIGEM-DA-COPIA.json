@@ -1,0 +1,25 @@
+{
+  "name": "segment-and-target-market",
+  "description": "Segmentar um mercado, avaliar sua atratividade, escolher públicos-alvo e construir ICPs ou personas baseados em dados. Usar para foco comercial, posicionamento, campanhas, desenho de portfólio, priorização de contas ou quando leads e clientes apresentam necessidades e economics muito diferentes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\segment-and-target-market\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\segment-and-target-market\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\segment-and-target-market\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\segment-and-target-market\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\segment-and-target-market.zip::segment-and-target-market/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\segment-and-target-market\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a9c97d0bb25c945615c3b84029887ab8fe9e5923477dc2910fd000804642f88c",
+  "tags": []
+}

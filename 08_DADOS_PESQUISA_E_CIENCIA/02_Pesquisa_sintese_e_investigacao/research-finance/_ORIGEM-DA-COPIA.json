@@ -1,0 +1,18 @@
+{
+  "name": "research-finance",
+  "description": "Research budgeting and funding operations — study budget construction, cost per participant and per insight, burn against milestones, and portfolio prioritisation by decision value. Use when costing, tracking, or ranking research.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\research-finance\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\research-finance\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4ccdbe4fa157b3a2d5722cc0a44125acfca0efa61e2629ee64340f5d774a2b5b",
+  "tags": []
+}

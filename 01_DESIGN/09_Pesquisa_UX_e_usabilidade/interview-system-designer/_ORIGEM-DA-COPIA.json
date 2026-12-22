@@ -1,0 +1,20 @@
+{
+  "name": "interview-system-designer",
+  "description": "Design calibrated interview loops, competency-based question banks, and hiring calibration. Use when designing interview processes, creating hiring pipelines, generating scoring rubrics, analyzing interviewer bias, or building question banks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "09_Pesquisa_UX_e_usabilidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\interview-system-designer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\interview-system-designer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "800f5e1101b61af7360df7d1af0da633fac4594a6f58988a9927593456201e1d",
+  "tags": [
+    "Design"
+  ]
+}

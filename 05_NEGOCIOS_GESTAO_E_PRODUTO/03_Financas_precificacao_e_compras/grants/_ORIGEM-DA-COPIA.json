@@ -1,0 +1,18 @@
+{
+  "name": "grants",
+  "description": "Grant writing and proposal architecture: funder fit, proposal structure, budget design, and success-factor scoring. Use when writing a grant proposal, evaluating funder fit, auditing a draft for competitiveness, or planning a budget.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\grants\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\grants\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "1ecdb776b0168ca460e926a805ea6c163ca0f24b9c39fe7b9add0b6675dae6db",
+  "tags": []
+}

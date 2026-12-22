@@ -1,0 +1,16 @@
+{
+  "name": "notion-meeting-intelligence",
+  "description": "Prepare meeting materials with Notion context and supplemental research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\notion\\skills\\notion-meeting-intelligence\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "492aa0e06bc5ca42137ebbfccc31220e0d2713928e3259cc1f34f6c83c59eab0",
+  "tags": []
+}

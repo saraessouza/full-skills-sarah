@@ -1,0 +1,16 @@
+{
+  "name": "choose-zoom-approach",
+  "description": "Use when choosing architecture.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\choose-zoom-approach\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "722fc50dbb760c63aca1ea7e5d8227903d149035b2afee24b0f19480b6d6a4e3",
+  "tags": []
+}

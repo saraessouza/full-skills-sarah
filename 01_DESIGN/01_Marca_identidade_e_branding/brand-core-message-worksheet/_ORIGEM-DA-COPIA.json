@@ -1,0 +1,22 @@
+{
+  "name": "brand-core-message-worksheet",
+  "description": "Construção do core message e de seus blocos de mensagens primárias e secundárias. Use para organizar o que o público precisa entender, no momento certo e com linguagem persuasiva.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-core-message-worksheet\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-core-message-worksheet\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-d7a8e5e7b7c7481a8f8b1025b887faf1\\brand-core-message-worksheet\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7662d3e5d767418e9090dd4150e3c94ea769fbf5bd63f769e3c982305bc3d25e",
+  "tags": [
+    "Design"
+  ]
+}

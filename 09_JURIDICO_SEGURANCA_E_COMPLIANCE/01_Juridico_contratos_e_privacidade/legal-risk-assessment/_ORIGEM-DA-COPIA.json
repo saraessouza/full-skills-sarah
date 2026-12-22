@@ -1,0 +1,18 @@
+{
+  "name": "legal-risk-assessment",
+  "description": "Structured legal risk assessment with 5x5 Severity x Likelihood matrix. Use for risk scoring, risk registers, escalation decisions, and risk memos.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "01_Juridico_contratos_e_privacidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\legal-risk-assessment\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\legal-risk-assessment\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "9edd785c21c32ea9042e28d4108d2a1c80d983271e5b04b1cf9be62651c761f8",
+  "tags": []
+}

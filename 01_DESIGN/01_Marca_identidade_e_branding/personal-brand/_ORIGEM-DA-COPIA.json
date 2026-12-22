@@ -1,0 +1,21 @@
+{
+  "name": "personal-brand",
+  "description": "Build a personal brand strategy for founders, executives, creators, and consultants. Use when the user says \"personal brand\", \"personal branding\", \"build my brand\", \"founder brand\", \"executive brand\", \"thought leadership\", \"I want to be known for\", \"grow my personal brand\", \"LinkedIn presence\", \"creator brand\", \"consultant brand\", \"personal brand strategy\", \"position myself\", \"what should I be known for\", or wants to establish credibility, grow an audience, or become a recognized voice in their industry.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\personal-brand\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\personal-brand\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "f3f8dcb7243d72728f021269d01d69b7432de2e4bddadb5da3699137808c8738",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

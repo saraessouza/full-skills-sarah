@@ -1,0 +1,22 @@
+{
+  "name": "auditoria-conteudo-instagram",
+  "description": "Revisa conteúdos de Instagram antes ou depois da publicação com base em 17 regras operacionais de originalidade, elegibilidade, clareza, atenção, progressão, compartilhamento, formato e aprendizado. Produz diagnóstico rastreável, decisão de aprovação, correções prioritárias e hipótese de mensuração.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "05_Metricas_auditoria_e_analise",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\auditoria-conteudo-instagram\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\auditoria-conteudo-instagram\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SOCIAL MEDIA\\SKILL auditoria-conteudo-instagram.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0fefc20312f6def34e183d8b8f3b6f85aa2e78bc561ee9618fd90b8049d6ae9f",
+  "tags": [
+    "Social media"
+  ]
+}

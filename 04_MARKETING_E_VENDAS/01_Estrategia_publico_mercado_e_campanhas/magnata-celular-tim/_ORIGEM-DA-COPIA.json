@@ -1,0 +1,16 @@
+{
+  "name": "magnata-celular-tim",
+  "description": "Base de conhecimento oficial da Magnata Celular (parceira/loja TIM, RJ e MG). Use para criar conteúdo, legendas, roteiros, posts, respostas de atendimento ou qualquer material de marketing da Magnata sem inventar informações.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\magnata-celular-tim\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "3a301a1d5f17262c4b4fd5bd8c141809df555764ab40efb1dfd8ccb3aa2b3e1b",
+  "tags": []
+}

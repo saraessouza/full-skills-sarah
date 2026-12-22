@@ -1,0 +1,20 @@
+{
+  "name": "brand-voice",
+  "description": "Define a brand's verbal identity — tone, voice, writing style, vocabulary, and messaging rules. Use when the user says \"brand voice\", \"tone of voice\", \"how should we write\", \"writing guidelines\", \"copy style guide\", \"brand language\", \"verbal identity\", \"how should the brand sound\", \"tone guide\", \"our copy doesn't sound right\", \"copywriter guidelines\", \"voice and tone\", or when onboarding a copywriter or content team. Also use when the user has a brand strategy and wants to define how the brand communicates.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-voice\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-voice\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "de6d02a280fff36ae966ae05d4282cef708204b83751aaadc680847ca64c4d74",
+  "tags": [
+    "Design"
+  ]
+}

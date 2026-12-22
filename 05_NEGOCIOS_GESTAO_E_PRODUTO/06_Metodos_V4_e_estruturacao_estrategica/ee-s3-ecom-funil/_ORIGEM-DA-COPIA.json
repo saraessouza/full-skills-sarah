@@ -1,0 +1,20 @@
+{
+  "name": "ee-s3-ecom-funil",
+  "description": "Desenha o funil completo de e-commerce do clique ao pedido pago — e à recompra: modela cada etapa (impressão/clique → sessão → PDP → add-to-cart → checkout → pedido pago → recompra) com taxa de conversão, volume relativo e drop-off, crava o gargalo de maior alavancagem e calcula a economia unitária (AOV, CAC, margem de contribuição, break-even ROAS, LTV, payback, recompra). Use quando o operador disser /ee-s3-ecom-funil ou 'funil de e-commerce' ou 'funil do clique ao pedido' ou 'unit economics do e-commerce' ou 'onde o funil vaza' ou o nome do entregável.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s3-ecom-funil\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s3-ecom-funil\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s3-ecom-funil\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "0b8e650f26a824885077009379f9a1d6ec8a9f876005e4f1123139caa8b7ac13",
+  "tags": []
+}

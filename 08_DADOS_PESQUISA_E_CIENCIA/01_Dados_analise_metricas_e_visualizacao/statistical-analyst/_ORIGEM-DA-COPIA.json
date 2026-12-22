@@ -1,0 +1,18 @@
+{
+  "name": "statistical-analyst",
+  "description": "Applied statistics for business and product questions — test selection, assumption checks, power planning, effect sizes with intervals, multiplicity correction. Use when interpreting an experiment, sizing a study, or vetting a claim.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\statistical-analyst\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\statistical-analyst\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4f4ee0cb2c677acc677a676f2f0e59e64ba5dd4abeefb34c61520ea3bc9677f3",
+  "tags": []
+}

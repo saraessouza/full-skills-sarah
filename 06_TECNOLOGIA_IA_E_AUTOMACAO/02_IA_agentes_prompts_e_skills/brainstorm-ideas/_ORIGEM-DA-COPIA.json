@@ -1,0 +1,18 @@
+{
+  "name": "brainstorm-ideas",
+  "description": "Product ideation expert using Product Trio approach and Opportunity Solution Trees for both new and existing products.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brainstorm-ideas\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brainstorm-ideas\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cf43ec60a0222ce89fefdb13e5b8492cf2b792f99a3eae816b059a4af3f1ee8e",
+  "tags": []
+}

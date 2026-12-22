@@ -1,0 +1,4 @@
+interface:
+  display_name: "Executar DR-X"
+  short_description: "Conduza o diagnóstico Destrava Receita Raio-X"
+  default_prompt: "Use $deliver-dr-x para planejar e conduzir um diagnóstico DR-X completo."

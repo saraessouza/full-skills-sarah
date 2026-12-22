@@ -1,0 +1,16 @@
+{
+  "name": "ccpa-cpra-privacy-expert",
+  "description": "CCPA and CPRA California privacy compliance. Use for CCPA/CPRA readiness assessments, personal information data mapping, consumer rights handling, privacy policy review, opt-out mechanisms, and California privacy audits.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "09_JURIDICO_SEGURANCA_E_COMPLIANCE",
+  "subcategory": "01_Juridico_contratos_e_privacidade",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ccpa-cpra-privacy-expert\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "efa61f1ca6117f5cc41be61f7f4d82514d284547c8ee1cb6523d9f4b486e5943",
+  "tags": []
+}

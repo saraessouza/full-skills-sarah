@@ -1,0 +1,18 @@
+{
+  "name": "contract-and-proposal-writer",
+  "description": "Generate business documents — contracts, proposals, SOWs, NDAs, MSAs — with jurisdiction-aware clauses for US, EU, UK, and DACH. Use when starting client engagements, writing proposals, drafting agreements, or needing GDPR-compliant DPAs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "06_Vendas_prospeccao_e_receita",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\contract-and-proposal-writer\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\contract-and-proposal-writer\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5c049d6df3bc20eb447382341e167bc5fd321c6c1c140acb32c01e40014db7a7",
+  "tags": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "competitor-branding",
+  "description": "Analyze how competitors present their brand — identity, messaging, positioning, voice, and visual style — to find gaps and opportunities. Use when the user says \"competitor brand analysis\", \"analyze competitor brands\", \"how do competitors position themselves\", \"competitor messaging\", \"competitor identity\", \"what are competitors saying\", \"benchmark competitors\", \"competitive brand landscape\", \"how do we compare to competitors\", \"competitive audit\", or wants to understand the brand landscape before defining their own position.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "01_Estrategia_publico_mercado_e_campanhas",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\competitor-branding\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\competitor-branding\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5532b95421bfd3182b8bbe47d34b157fc432f8890ad3d9d0e62cae7af2324de1",
+  "tags": []
+}

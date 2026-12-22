@@ -1,0 +1,18 @@
+{
+  "name": "landing-page-whatsapp",
+  "description": "Faz uma landing page ou site de uma página completo, em HTML/CSS/JS único (sem framework), responsivo, com formulário que abre o WhatsApp e rastreio de UTMs, e coloca no ar na Vercel. Cobre o fluxo inteiro: briefing, coleta (site, logo e cores oficiais, copy), duas direções de referência para aprovar, fotos, código, conferência por print (desktop 1440 e celular 375), deploy e ajustes. Use quando o pedido for \"faz uma LP\", \"faz uma landing page\", \"site de uma página\", \"página de vendas\", \"página de captura\", \"LP para o cliente X\", \"refaz essa LP\" ou \"coloca essa página no ar\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "08_Landing_pages_e_conversao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\landing-page-whatsapp\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "300472cea05dd132dfccda16442250f6b64809d607ca01fb7047dc302e1ab7f7",
+  "tags": [
+    "Design"
+  ]
+}

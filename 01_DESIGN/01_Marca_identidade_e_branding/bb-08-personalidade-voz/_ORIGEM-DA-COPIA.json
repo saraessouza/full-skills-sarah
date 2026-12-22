@@ -1,0 +1,20 @@
+{
+  "name": "bb-08-personalidade-voz",
+  "description": "BB 08 · Personalidade e Voz — dá vida humana à marca: escolhe o arquétipo a partir do desejo do público (roda de 12 arquétipos, espelhar ou complementar o público, mistura 70/30), preenche as 6 dimensões da personalidade (características, atitudes, opiniões, linguagem, tom, visão de mundo), define o tom de voz em espectros com 'somos X, mas não Y', vocabulário próprio e expressão física/visual da persona da marca, pelo método Business Branding. Use quando pedirem arquétipo, personalidade de marca, tom de voz, manual verbal, guia de voz, brand persona, 'como a marca fala', ou quando o texto da marca soar corporativo, sem graça ou igual ao dos concorrentes.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bb-08-personalidade-voz\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bb-08-personalidade-voz\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "25abb7d0047fd0cec0c51cd8e8ce18c213e735fa8b5c3a8f9aba0062e7995aad",
+  "tags": [
+    "Design"
+  ]
+}

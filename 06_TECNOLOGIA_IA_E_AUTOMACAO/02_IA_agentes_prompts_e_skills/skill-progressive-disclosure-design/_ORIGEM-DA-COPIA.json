@@ -1,0 +1,16 @@
+{
+  "name": "skill-progressive-disclosure-design",
+  "description": "Decide how to split skill content between SKILL.md and reference files for context efficiency and reliable triggering. Use this whenever creating a new Claude skill, refactoring an existing one, or when a SKILL.md is growing past 300-400 lines. Also trigger when the user mentions \"progressive disclosure\", \"reference files\", \"splitting skills\", \"skill bundling\", \"context window for skills\", \"SKILL.md too long\", \"what goes in references/\", \"skill structure\", or expresses any uncertainty about where to put content within a skill. Use this even if the user phrases the question as a triggering problem (\"how do I make my skill trigger better\"), because that question is often confused with the splitting question and needs to be disentangled first.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\cc-skills-main\\skills\\skill-progressive-disclosure-design\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "e062aec4bd91761938e4c35387effbaa70dde4de4ad611010bf4d876b6d8d1d2",
+  "tags": []
+}

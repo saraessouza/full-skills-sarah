@@ -1,0 +1,17 @@
+{
+  "name": "kotlin-testing",
+  "description": "Kotlinテストフレームワーク、アサーション、モック、およびコルーチンテスト。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/kotlin-testing/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "d57d18b3df1fe171c2b7ddf78f9c60e07e5ae27e3cd8424e6231d298427eb0b6",
+  "tags": []
+}

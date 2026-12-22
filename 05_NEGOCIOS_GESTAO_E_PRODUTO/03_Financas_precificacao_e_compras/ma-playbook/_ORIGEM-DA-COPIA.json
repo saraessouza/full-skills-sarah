@@ -1,0 +1,18 @@
+{
+  "name": "ma-playbook",
+  "description": "M&A strategy for acquiring companies or being acquired. Use when evaluating acquisitions, preparing to be acquired, conducting due diligence, planning integration, or negotiating deal terms (valuation, LOI, earnout, deal structure).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "03_Financas_precificacao_e_compras",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ma-playbook\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ma-playbook\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "2b1e96210425242da4d80c073549abf8781a9715dd3eb309ba90ad418dc9799b",
+  "tags": []
+}

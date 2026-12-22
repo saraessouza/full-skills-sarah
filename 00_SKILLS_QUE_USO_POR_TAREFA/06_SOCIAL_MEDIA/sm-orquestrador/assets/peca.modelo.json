@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "cliente_id": null,
+  "peca_id": null,
+  "plano": {
+    "objetivo": null,
+    "pilar": null,
+    "publico": null,
+    "mensagem": null,
+    "proxima_acao": null
+  },
+  "formato": {
+    "suporte": null,
+    "visual": null,
+    "estrutura": null,
+    "elementos_fixos": [],
+    "elementos_variaveis": [],
+    "referencia_url": null,
+    "referencia_inspecionada": false,
+    "adaptacao_marca": null
+  },
+  "hipotese": {
+    "pergunta": null,
+    "mecanismo": null,
+    "fundamento": [],
+    "alternativa_preterida": null,
+    "metrica_primaria": null,
+    "comparacao": null,
+    "janela": null,
+    "decisao": null,
+    "estado": "proposto"
+  },
+  "copy": {
+    "criativo": null,
+    "legenda": null,
+    "roteiro": null
+  },
+  "alegacoes": [],
+  "timing": {
+    "ativo": false
+  },
+  "pendencias_criticas": [],
+  "criativos": [],
+  "revisao_editorial": {
+    "concluida": false,
+    "hash_copy": null
+  },
+  "revisao_visual": {
+    "inspecionada": false,
+    "hash_criativo": null
+  },
+  "aprovacoes": {},
+  "agendamento": {
+    "profile_id": null,
+    "canais": [],
+    "scheduled_at": null,
+    "drive_root_id": null,
+    "status_solicitado": "pending_approval"
+  },
+  "conhecimento_cliente": {
+    "cliente_id": null,
+    "alegacoes_revisadas": false,
+    "justificativa_sem_alegacoes": null,
+    "fontes": [],
+    "fatos": [],
+    "lacunas": []
+  },
+  "fundamentacao": {
+    "tecnicas": [],
+    "intersecao": {
+      "interesse_publico": null,
+      "mensagem_marca": null,
+      "ponte": null
+    },
+    "revisao": {
+      "estado": "pendente",
+      "tipo": null,
+      "efeito_identificado": null,
+      "ponte_identificada": null,
+      "limites": null,
+      "hash_copy": null
+    }
+  }
+}

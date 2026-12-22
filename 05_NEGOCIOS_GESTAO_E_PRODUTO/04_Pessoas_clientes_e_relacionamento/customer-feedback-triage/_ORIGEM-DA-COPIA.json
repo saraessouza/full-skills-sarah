@@ -1,0 +1,18 @@
+{
+  "name": "customer-feedback-triage",
+  "description": "Inbound customer-feedback triage system. Categorize, deduplicate, score, and respond to feature requests from support, sales, NPS, in-app feedback, and exec asks (Kano + Cagan). Feeds clean signal into prioritization-frameworks.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "04_Pessoas_clientes_e_relacionamento",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\customer-feedback-triage\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\customer-feedback-triage\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fe24bb36ab7233213ce9c13c50daf90a11cc07462dac29cb8c4d89a6018671af",
+  "tags": []
+}

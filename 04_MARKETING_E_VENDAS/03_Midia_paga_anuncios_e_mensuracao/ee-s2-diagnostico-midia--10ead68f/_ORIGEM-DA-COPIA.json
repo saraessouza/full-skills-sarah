@@ -1,0 +1,20 @@
+{
+  "name": "ee-s2-diagnostico-midia",
+  "description": "Diagnostico de midia paga: metricas atuais vs benchmarks, top 3 problemas e plano de acao 30 dias. Puxa dados reais do V4MOS (MediaInvestment). Use quando o operador disser /ee-s2-diagnostico-midia ou 'analisar midia paga' ou 'diagnostico de ads' ou 'como esta a conta de anuncios'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s2-diagnostico-midia\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s2-diagnostico-midia\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s2-diagnostico-midia\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "10ead68f951b75b4616b8417d98fb820bd5db22a30f9becec423671e92f391d1",
+  "tags": []
+}

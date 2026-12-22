@@ -1,0 +1,18 @@
+{
+  "name": "marketplace-advisor",
+  "description": "Strategic advisory for two-sided marketplace founders on chicken-and-egg, take rates, liquidity, and network effects. Use when scoping a marketplace idea or scoring health, or mentioning marketplace, take rate, liquidity, or network effects.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\marketplace-advisor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\marketplace-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e34b04fa65ae285b6f370af6a9d3a8566009f2e0070d6022196bd4cdf30fb8e7",
+  "tags": []
+}

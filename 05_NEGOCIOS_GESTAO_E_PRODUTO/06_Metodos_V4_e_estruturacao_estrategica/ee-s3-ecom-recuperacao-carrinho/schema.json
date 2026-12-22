@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recuperação de Carrinho e Checkout Abandonado",
+  "description": "Output estruturado de ee-s3-ecom-recuperacao-carrinho (POP 3.5 — E-commerce): diagnóstico do abandono (carrinho vs. checkout), sequência de recuperação multicanal com timing/copy/incentivo, escada de incentivo com teto de margem, recuperação de checkout e projeção de receita recuperável. pt-BR. Regra de completude: todo campo do schema é obrigatório no output; se um dado não existe, usar null + unavailable_reason no objeto pai (ver PADRAO-OUTPUT.md).",
+  "type": "object",
+  "required": [
+    "client_name",
+    "summary",
+    "summary_headline",
+    "summary_highlights",
+    "summary_key_findings",
+    "abandonment_diagnosis",
+    "recovery_sequence",
+    "incentive_strategy",
+    "checkout_recovery",
+    "expected_recovery",
+    "key_leverage_point"
+  ],
+  "properties": {
+    "client_name": {
+      "type": "string",
+      "description": "Nome do cliente — sempre presente."
+    },
+    "summary": {
+      "type": "string",
+      "description": "Resumo de 1-2 frases: taxa de abandono principal, receita recuperável estimada e alavanca prioritária."
+    },
+    "summary_headline": {
+      "type": "string",
+      "description": "Manchete em 1 linha (~120 chars) com o veredito. Ver PADRAO-OUTPUT.md."
+    },
+    "summary_highlights": {
+      "type": "array",
+      "description": "4-6 KPIs visuais (ex.: abandono de carrinho, abandono de checkout, receita perdida/mês, receita recuperável, teto de cupom, cobertura de opt-in).",
+      "minItems": 4,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["label", "value"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "posicao | competicao | janela | maturidade | oportunidade | risco"
+          },
+          "label": { "type": "string", "description": "Rótulo curto (max ~30 char)." },
+          "value": { "type": "string", "description": "Valor em destaque (número, %, R$, status)." },
+          "subtext": { "type": "string", "description": "Contexto em 1 linha (max ~60 char)." },
+          "tone": { "type": "string", "enum": ["green", "yellow", "red", "blue", "gray"] }
+        }
+      }
+    },
+    "summary_key_findings": {
+      "type": "array",
+      "description": "3-5 achados categorizados. Cobrir ≥3 dos 4 tipos.",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["category", "text"],
+        "properties": {
+          "category": { "type": "string", "enum": ["vantagem", "contexto", "ameaca", "acao"] },
+          "text": { "type": "string", "description": "Achado em 1-2 linhas, específico e acionável." }
+        }
+      }
+    },
+
+    "abandonment_diagnosis": {
+      "type": "object",
+      "description": "Diagnóstico do abandono: duas taxas distintas (carrinho e checkout), benchmark, receita perdida e causas por etapa.",
+      "required": [
+        "cart_abandonment_rate",
+        "checkout_abandonment_rate",
+        "benchmark",
+        "lost_revenue_estimate",
+        "causes"
+      ],
+      "properties": {
+        "cart_abandonment_rate": {
+          "type": ["string", "null"],
+          "description": "Taxa de abandono de carrinho (add-to-cart → checkout). Ex.: '78%'. null + unavailable_reason se não houver dado."
+        },
+        "checkout_abandonment_rate": {
+          "type": ["string", "null"],
+          "description": "Taxa de abandono de checkout (checkout iniciado → pago). Ex.: '45%'. Público de maior intenção. null + unavailable_reason se não houver dado."
+        },
+        "benchmark": {
+          "type": "string",
+          "description": "Faixa de referência usada na comparação e fonte (ex.: 'Abandono de carrinho BR ~75-82%; checkout ~40-50% — Baymard/benchmark de mercado')."
+        },
+        "lost_revenue_estimate": {
+          "type": "object",
+          "description": "Receita perdida estimada em R$ no período. Consistente com ee-s3-ecom-funil (ou diferença explicada).",
+          "required": ["value_brl", "period"],
+          "properties": {
+            "value_brl": { "type": ["number", "null"], "description": "Valor em R$. null + unavailable_reason se indeterminável." },
+            "period": { "type": "string", "description": "Período de referência (ex.: 'mensal', 'últimos 30 dias')." },
+            "calculation": { "type": "string", "description": "Como foi calculado (carrinhos abandonados × ticket × (1 − recuperação atual))." },
+            "estimated": { "type": "boolean", "description": "true se algum termo vem de benchmark, não de dado real." },
+            "estimation_basis": { "type": "string", "description": "Base da estimativa quando estimated=true." },
+            "unavailable_reason": { "type": "string", "description": "Preencher se value_brl for null." }
+          }
+        },
+        "causes": {
+          "type": "array",
+          "description": "Causas de abandono por etapa. Separar CARRINHO (indecisão/preço) de CHECKOUT (fricção/confiança). Cada uma com evidência.",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["stage", "cause", "evidence"],
+            "properties": {
+              "stage": { "type": "string", "enum": ["carrinho", "checkout"], "description": "Etapa onde a causa atua." },
+              "cause": { "type": "string", "description": "Causa (ex.: 'frete surpresa revelado só no carrinho', 'checkout longo com cadastro obrigatório', 'falta de Pix')." },
+              "evidence": { "type": "string", "description": "Evidência (queda do funil, achado do CRO, briefing, benchmark). Nunca inventada." },
+              "estimated": { "type": "boolean", "description": "true se a evidência é benchmark, não dado do cliente." }
+            }
+          }
+        },
+        "unavailable_reason": {
+          "type": "string",
+          "description": "Preencher no nível do bloco se as taxas não puderam ser obtidas."
+        }
+      }
+    },
+
+    "recovery_sequence": {
+      "type": "array",
+      "description": "Sequência de recuperação multicanal, passo a passo. Cada passo é concreto e acionável. T+1h NUNCA leva cupom; cupom só como último recurso.",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["step", "channel", "delay", "trigger", "copy_skeleton", "incentive", "goal"],
+        "properties": {
+          "step": { "type": "integer", "description": "Ordem do passo (1, 2, 3...)." },
+          "channel": {
+            "type": "string",
+            "enum": ["whatsapp", "email", "retargeting", "sms"],
+            "description": "Canal do passo."
+          },
+          "delay": { "type": "string", "description": "Timing a partir do gatilho (ex.: '~1h', '~24h', '~72h', 'contínuo')." },
+          "trigger": { "type": "string", "description": "Gatilho de entrada (ex.: 'carrinho abandonado + contato opt-in', 'passo anterior sem conversão')." },
+          "copy_skeleton": {
+            "type": "string",
+            "description": "Esqueleto de copy reutilizável com placeholders ({primeiro_nome}, {produto}, {link_carrinho}, {valor}, {cupom}). Tom da marca. Não travar para um produto."
+          },
+          "incentive": {
+            "type": "string",
+            "description": "Incentivo do passo (ex.: 'nenhum — só lembrete', 'prova social/urgência sem cupom', 'cupom X% / frete grátis — último recurso')."
+          },
+          "goal": { "type": "string", "description": "Meta mensurável do passo (ex.: 'recuperar 3-5% dos carrinhos deste passo')." },
+          "tone": { "type": "string", "enum": ["green", "yellow", "red", "blue", "gray"], "description": "Tom visual do passo (opcional)." }
+        }
+      }
+    },
+
+    "incentive_strategy": {
+      "type": "object",
+      "description": "Estratégia de incentivo com escada e teto de margem. Cupom é último recurso; frete grátis preferível a % (protege percepção de preço).",
+      "required": ["ladder", "margin_ceiling", "when_to_offer_coupon", "rules"],
+      "properties": {
+        "ladder": {
+          "type": "array",
+          "description": "Escada de incentivo em ordem: lembrete (sem custo) → prova social/urgência (sem custo) → frete grátis → cupom %.",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["rung", "incentive", "cost_level"],
+            "properties": {
+              "rung": { "type": "integer", "description": "Degrau (1 = mais barato/primeiro)." },
+              "incentive": { "type": "string", "description": "Incentivo do degrau." },
+              "cost_level": { "type": "string", "enum": ["nenhum", "baixo", "medio", "alto"], "description": "Custo/impacto em margem do degrau." },
+              "when": { "type": "string", "description": "Quando este degrau entra." }
+            }
+          }
+        },
+        "margin_ceiling": {
+          "type": "object",
+          "description": "Teto do incentivo que ainda deixa a operação lucrativa. Derivado de ticket × margem.",
+          "required": ["value"],
+          "properties": {
+            "value": { "type": "string", "description": "Teto em % ou R$ (ex.: 'cupom ≤ 10%' ou 'frete grátis acima de R$150')." },
+            "basis": { "type": "string", "description": "Base do cálculo (ticket médio, margem declarada)." },
+            "estimated": { "type": "boolean", "description": "true se a margem não foi informada e usou-se padrão conservador." },
+            "unavailable_reason": { "type": "string", "description": "Preencher se o teto não pôde ser derivado." }
+          }
+        },
+        "when_to_offer_coupon": {
+          "type": "string",
+          "description": "Regra clara de quando liberar cupom (ex.: 'só no passo 3, ≥72h, carrinho ≥ R$X, quem não converteu nos passos 1-2')."
+        },
+        "rules": {
+          "type": "array",
+          "description": "Guardrails de incentivo.",
+          "minItems": 1,
+          "items": { "type": "string", "description": "Regra (ex.: 'nunca combinar cupom + frete grátis se estoura o teto', 'cupom sempre com validade curta')." }
+        }
+      }
+    },
+
+    "checkout_recovery": {
+      "type": "object",
+      "description": "Recuperação dedicada de checkout — público de maior intenção e maior ROI por contato. Táticas ligadas à causa de checkout diagnosticada.",
+      "required": ["tactics"],
+      "properties": {
+        "rationale": { "type": "string", "description": "Por que o checkout merece tratamento à parte (maior intenção)." },
+        "tactics": {
+          "type": "array",
+          "description": "Táticas dedicadas de recuperação de checkout.",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["tactic", "addresses_cause"],
+            "properties": {
+              "tactic": { "type": "string", "description": "Tática (ex.: 'mensagem T+15-30min', 'oferecer Pix com 5% off', 'link que volta ao checkout já preenchido', 'reforço de segurança/garantia')." },
+              "addresses_cause": { "type": "string", "description": "Qual causa de checkout do diagnóstico esta tática ataca." },
+              "channel": { "type": "string", "enum": ["whatsapp", "email", "retargeting", "sms"], "description": "Canal (opcional)." }
+            }
+          }
+        }
+      }
+    },
+
+    "expected_recovery": {
+      "type": "object",
+      "description": "Projeção de receita recuperável. Taxa-alvo realista (~5-15% dos carrinhos). Não prometer mais.",
+      "required": ["recovery_rate_target", "revenue_recoverable", "assumptions"],
+      "properties": {
+        "recovery_rate_target": {
+          "type": "string",
+          "description": "Taxa-alvo de recuperação da sequência (ex.: '8-12% dos carrinhos abandonados'). Benchmark ~5-15%."
+        },
+        "revenue_recoverable": {
+          "type": "object",
+          "description": "Receita recuperável estimada em R$.",
+          "required": ["value_brl", "period"],
+          "properties": {
+            "value_brl": { "type": ["number", "null"], "description": "Valor em R$. null + unavailable_reason se indeterminável." },
+            "period": { "type": "string", "description": "Período (ex.: 'mensal')." },
+            "calculation": { "type": "string", "description": "carrinhos/checkouts abandonados × ticket × taxa-alvo." }
+          }
+        },
+        "assumptions": {
+          "type": "array",
+          "description": "Todas as premissas (volume, ticket, taxa-alvo, cobertura de opt-in). A sequência só alcança quem deixou contato / tem pixel.",
+          "minItems": 1,
+          "items": { "type": "string" }
+        },
+        "estimated": { "type": "boolean", "description": "true se volume/ticket/taxa vêm de benchmark." },
+        "unavailable_reason": { "type": "string", "description": "Preencher se a projeção não pôde ser feita." }
+      }
+    },
+
+    "key_leverage_point": {
+      "type": "object",
+      "description": "Maior fonte de receita recuperável (quase sempre o abandono de checkout ou o passo/canal com melhor recuperação × custo). Ganha hero visual no portal.",
+      "required": ["headline", "context", "numbered_reasons", "discussion_anchor"],
+      "properties": {
+        "headline": { "type": "string", "description": "Frase-manchete do ponto (pode ir como quote)." },
+        "context": { "type": "string", "description": "Contexto em 2-3 linhas explicando o cenário." },
+        "numbered_reasons": {
+          "type": "array",
+          "description": "Razões numeradas (parse-friendly).",
+          "minItems": 2,
+          "items": { "type": "string" }
+        },
+        "discussion_anchor": {
+          "type": "string",
+          "description": "Por que este é o ponto de conversa com o stakeholder (ex.: decidir teto de cupom, investir no WhatsApp oficial)."
+        }
+      }
+    },
+
+    "honesty_alert": {
+      "type": "string",
+      "description": "OPCIONAL. Fragilidade que limita a recuperação (base de opt-in mínima, sem pixel, sem WhatsApp oficial, margem apertada sem espaço para incentivo). Nunca omitir se a realidade justifica."
+    }
+  }
+}

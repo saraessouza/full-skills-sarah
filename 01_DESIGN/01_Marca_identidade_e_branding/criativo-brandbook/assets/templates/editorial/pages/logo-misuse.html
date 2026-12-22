@@ -1,0 +1,59 @@
+<!-- PAGE TYPE: Logo — usos incorretos (tipo 11 do catálogo)
+     Grid 3x2 com 6 demos. Cada célula tem:
+       - .demo envolvendo o logo com a transformação aplicada
+       - linha diagonal vermelha via ::before
+       - .misuse-label em vermelho com o que NÃO fazer -->
+<div class="page" data-page-type="logo-misuse" data-page-number="{{PAGE_NUMBER}}">
+  <div class="content-page">
+    <div class="page-header">
+      <span class="brand-name">{{BRAND_NAME}}</span>
+      <span class="crumb">
+        <span>{{SECTION_NUMBER}} {{SECTION_TITLE}}</span>
+        <span class="sep">/</span>
+        <span>{{SUBSECTION_NUMBER}} {{SUBSECTION_TITLE}}</span>
+      </span>
+    </div>
+
+    <div class="logo-misuse-body">
+      <div class="side-panel">
+        <div>
+          <div class="side-kicker">{{SUBSECTION_NUMBER}} — {{SUBSECTION_TITLE}}</div>
+          <h2 class="side-title">Usos incorretos</h2>
+          <p class="side-description">{{MISUSE_DESCRIPTION}}</p>
+        </div>
+      </div>
+
+      <div class="logo-misuse-grid">
+        <div class="logo-misuse-cell">
+          <div class="demo misuse-scale-x">{{LOGO_MAIN}}</div>
+          <span class="misuse-label">Não distorcer horizontalmente</span>
+        </div>
+        <div class="logo-misuse-cell">
+          <div class="demo misuse-scale-y">{{LOGO_MAIN}}</div>
+          <span class="misuse-label">Não distorcer verticalmente</span>
+        </div>
+        <div class="logo-misuse-cell">
+          <div class="demo misuse-rotate">{{LOGO_MAIN}}</div>
+          <span class="misuse-label">Não rotacionar</span>
+        </div>
+        <div class="logo-misuse-cell">
+          <div class="demo misuse-hue">{{LOGO_MAIN}}</div>
+          <span class="misuse-label">Não alterar a cor</span>
+        </div>
+        <div class="logo-misuse-cell">
+          <div class="demo misuse-shadow">{{LOGO_MAIN}}</div>
+          <span class="misuse-label">Não aplicar sombras</span>
+        </div>
+        <div class="logo-misuse-cell photo">
+          <div class="demo misuse-low-contrast">{{LOGO_WHITE}}</div>
+          <span class="misuse-label">Não usar sobre fundo com baixo contraste</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Brandbook {{BRAND_NAME}} · {{VERSION}}</span>
+      <span class="num">{{PAGE_NUMBER_PADDED}}</span>
+    </div>
+  </div>
+</div>

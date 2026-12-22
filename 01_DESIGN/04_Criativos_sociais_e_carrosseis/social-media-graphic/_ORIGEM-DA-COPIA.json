@@ -1,0 +1,21 @@
+{
+  "name": "social-media-graphic",
+  "description": "Platform-specific social media graphic design via AI image generation and code generation. Generates correctly-sized visuals for Instagram, Twitter/X, LinkedIn, Facebook, Pinterest, and TikTok. Supports Gemini 3.1 Flash Image Preview for AI-generated graphics. Trigger phrases: \"create a social media post\", \"design an Instagram graphic\", \"make a Twitter image\", \"LinkedIn post graphic\", \"social media design\", \"Instagram story\", \"carousel design\", \"social graphic\".",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "04_Criativos_sociais_e_carrosseis",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\social-media-graphic\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\social-media-graphic\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "8a1b7b5ceeb9d76bc56d0c8eac2b7945778c86999558aab93c17e0e42ecdded4",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

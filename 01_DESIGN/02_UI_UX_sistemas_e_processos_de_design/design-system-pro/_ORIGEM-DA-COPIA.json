@@ -1,0 +1,33 @@
+{
+  "name": "design-system-pro",
+  "description": "Cria design systems profissionais completos para Figma a partir de screenshots de referência, logo e tipografia fornecidos pelo usuário. Use esta skill SEMPRE que o usuário mencionar \"design system\", \"design tokens\", \"styleguide\", \"style guide\", \"sistema de design\", \"tokens de design\", \"shadcn\", \"componentes UI\", ou quando o usuário enviar uma imagem de referência visual (de Dribbble, Behance, Pinterest, Figma, etc.) e quiser transformá-la em um sistema de design. Também acione quando o usuário pedir para \"extrair cores\", \"criar paleta a partir de uma imagem\", \"montar um tema\", ou \"exportar para Figma\". A skill cobre o fluxo completo: o usuário entrega print de referência + logo + tipografia → análise visual → extração de tokens → preview HTML para aprovação → exportação direta para o Figma. Mesmo que o usuário só envie uma imagem e diga \"quero algo assim\", assuma que ele quer o design system completo e use esta skill.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\design-system-pro\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::design-system-pro/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\design-system-pro\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\design-system-pro\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::design-system-pro/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\design-system-pro\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::design-system-pro/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.agents\\skills\\design-system-pro\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.claude\\skills\\design-system-pro\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.codex\\skills\\design-system-pro\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\design-system-pro\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::design-system-pro/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "c016220a4f84dc5e082de29ea3f92c980e96c17d594ba3a8429c46a0840195bb",
+  "tags": [
+    "Design"
+  ]
+}

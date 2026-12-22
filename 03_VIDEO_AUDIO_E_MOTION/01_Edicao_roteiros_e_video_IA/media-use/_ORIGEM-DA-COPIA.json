@@ -1,0 +1,23 @@
+{
+  "name": "media-use",
+  "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "01_Edicao_roteiros_e_video_IA",
+  "origins": [
+    "C:\\Users\\DELL\\.agents\\skills\\media-use\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\media-use\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\media-use\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\skills\\media-use\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\skills\\media-use\\SKILL.md"
+  ],
+  "states": [
+    "Pasta compartilhada .agents",
+    "Pasta de skills Gemini/Antigravity",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cbba42d517b12c4a0499bc2312be37b0f0e8bc974a5f5b60aa05183eb8de3e35",
+  "tags": []
+}

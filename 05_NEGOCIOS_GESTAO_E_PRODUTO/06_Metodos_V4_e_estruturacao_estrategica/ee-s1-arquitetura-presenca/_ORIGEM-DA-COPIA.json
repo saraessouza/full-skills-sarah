@@ -1,0 +1,20 @@
+{
+  "name": "ee-s1-arquitetura-presenca",
+  "description": "[STUB — conteúdo em desenvolvimento] Mapeia inventário de ativos digitais, identifica a porta de entrada real, mapeia hand-offs entre canais e recomenda a arquitetura mínima viável (Nível 1-4) adequada ao estágio do cliente. Use quando o operador disser /ee-s1-arquitetura-presenca ou o nome do entregável.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s1-arquitetura-presenca\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s1-arquitetura-presenca\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s1-arquitetura-presenca\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4141b8675ff6a0bc23a206d2088bb955f997ed39e03e64089cc30a47f1c84f84",
+  "tags": []
+}

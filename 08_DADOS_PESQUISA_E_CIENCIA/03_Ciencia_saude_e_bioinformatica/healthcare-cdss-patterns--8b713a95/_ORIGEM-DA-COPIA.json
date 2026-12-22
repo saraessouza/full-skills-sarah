@@ -1,0 +1,17 @@
+{
+  "name": "healthcare-cdss-patterns",
+  "description": "臨床意思決定支援システム（CDSS）パターン、医学的推論、およびエビデンスベースの実装。",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/healthcare-cdss-patterns/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "8b713a9547cc9c09302e8c5c765cd0a00f874a034e40c159c0f017d3a40a7272",
+  "tags": []
+}

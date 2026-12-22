@@ -1,0 +1,16 @@
+{
+  "name": "ekyte",
+  "description": "Especialista no MCP do Ekyte para gerenciar tarefas, usuarios, workspaces, fases e apontamentos de horas. Use quando o usuario quiser criar tarefa, atualizar fase, completar task, comentar tarefa, listar usuarios/workspaces ou registrar horas.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "02_Organizacao_reunioes_e_ferramentas",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\ekyte-mcp\\ekyte_mcp_server\\codex\\skills\\ekyte\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "3a121023ca025eca7f76fc0c3e59e540da61cc0c61e023c33b5bc64b7d803e18",
+  "tags": []
+}

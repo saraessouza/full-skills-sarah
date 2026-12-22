@@ -1,0 +1,18 @@
+{
+  "name": "md-review",
+  "description": "Pre-publication quality gate for authored Markdown — heading structure, on-disk link resolution, readability, accessibility, terminology. Use when reviewing docs before publishing, wiring a docs CI gate, or auditing a Markdown corpus.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\md-review\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\md-review\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "cc4d3525ca919d2b3c7f86d9cee7ae233303d951a1e1eb2f1c88ccaa0b1cfcec",
+  "tags": []
+}

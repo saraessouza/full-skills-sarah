@@ -1,0 +1,33 @@
+{
+  "name": "image-prompt-generator",
+  "description": "Use this skill whenever the user wants to generate, edit, or batch-produce image prompts — whether for concept art, product shots, hero images, realistic photography-style renders, or any visual asset. Triggers include: \"gera um prompt de imagem\", \"quero criar uma imagem de\", \"prompt para foto de produto\", \"editar imagem\", \"inpainting\", \"preciso de prompts em lote\", \"gera um JSON de prompt\", or any request to produce structured image generation instructions. Always use this skill when the user wants prompts that will feed into tools like Midjourney, DALL-E, Firefly, Stable Diffusion, or any AI image generator — including single prompts, JSONL batches, and edit-mode prompts.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\image-prompt-generator\\SKILL.md",
+    "C:\\Users\\DELL\\.claude\\skills\\todas as skills.zip::image-prompt-generator/SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\image-prompt-generator\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\image-prompt-generator\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\todas as skills.zip::image-prompt-generator/SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\image-prompt-generator\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\todas as skills.zip::image-prompt-generator/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.agents\\skills\\image-prompt-generator\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.claude\\skills\\image-prompt-generator\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills-producao-main (design)\\.codex\\skills\\image-prompt-generator\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\image-prompt-generator\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\todas as skills.zip::image-prompt-generator/SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "ed1683211fcd35b01737d9ae57bfca1416cbefe7653d10a6e5105c6dd41110b4",
+  "tags": [
+    "Design"
+  ]
+}

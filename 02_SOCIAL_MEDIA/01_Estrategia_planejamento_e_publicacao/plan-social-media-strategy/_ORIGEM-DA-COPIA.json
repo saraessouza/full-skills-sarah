@@ -1,0 +1,27 @@
+{
+  "name": "plan-social-media-strategy",
+  "description": "Criar, revisar ou otimizar uma estratégia de social media conectando objetivos de negócio, público, plataformas, conteúdo, comunidade, mídia paga e métricas. Usar para planejamento de canais, calendário editorial, definição de KPIs, social listening, advocacy, distribuição ou diagnóstico de desempenho em redes sociais.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\plan-social-media-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\plan-social-media-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\plan-social-media-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\plan-social-media-strategy\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-07\\com\\22-skills-google-drive\\plan-social-media-strategy.zip::plan-social-media-strategy/SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\skills\\plan-social-media-strategy\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity",
+    "Pacote compactado local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "6185b883d953950963450ed42203d32caa1e4d5b15d30342ae98daf2b329f0b3",
+  "tags": [
+    "Social media"
+  ]
+}

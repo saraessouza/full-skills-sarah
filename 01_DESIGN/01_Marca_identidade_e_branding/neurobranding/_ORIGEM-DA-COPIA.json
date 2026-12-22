@@ -1,0 +1,22 @@
+{
+  "name": "neurobranding",
+  "description": "Aplicar princípios de cognição, emoção, atenção, fluência, associação, memória e experiência ao branding para tornar uma marca mais reconhecível e memorável. Usar ao definir códigos distintivos, estímulos sensoriais, narrativa, repetição, jornada e testes de lembrança.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\neurobranding\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\neurobranding\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-17329fe317ea465d893d831741d3bf94\\neurobranding\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "116b0a92ad4644d46dcb4a38cde610c8a9932cf850a24d1afe220cda532db5e0",
+  "tags": [
+    "Design"
+  ]
+}

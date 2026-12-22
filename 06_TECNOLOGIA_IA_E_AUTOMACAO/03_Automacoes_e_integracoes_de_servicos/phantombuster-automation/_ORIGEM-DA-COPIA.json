@@ -1,0 +1,21 @@
+{
+  "name": "PhantomBuster Automation",
+  "description": "Automate lead generation, web scraping, and social media data extraction workflows through PhantomBuster's cloud platform via Composio",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "03_Automacoes_e_integracoes_de_servicos",
+  "origins": [
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agent\\skills\\composio-skills\\phantombuster-automation\\SKILL.md",
+    "C:\\Users\\DELL\\.gemini\\antigravity\\scratch\\.agents\\skills\\composio-skills\\phantombuster-automation\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\awesome-skills-master (new)\\composio-skills\\phantombuster-automation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Cópia em projeto Gemini/Antigravity"
+  ],
+  "fingerprint": "c7954031606686464e81f4a3a3e58a924ca1429daa19d5be6b101a168bb5f388",
+  "tags": [
+    "Social media"
+  ]
+}

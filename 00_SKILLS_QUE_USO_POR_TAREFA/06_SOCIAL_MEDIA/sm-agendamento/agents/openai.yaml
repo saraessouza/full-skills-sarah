@@ -1,0 +1,6 @@
+interface:
+  display_name: "Agendamento e aprovação no mLabs"
+  short_description: "Agendamento e aprovação no mLabs"
+  default_prompt: "Use $sm-agendamento para continuar o trabalho deste cliente a partir do Drive e do estado aprovado."
+policy:
+  allow_implicit_invocation: true

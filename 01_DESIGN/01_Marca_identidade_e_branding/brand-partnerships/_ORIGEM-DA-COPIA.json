@@ -1,0 +1,20 @@
+{
+  "name": "brand-partnerships",
+  "description": "Build brand partnership strategy — co-branding campaigns, brand collaborations, licensing deals, partner brand alignment, and joint marketing. Use when the user says \"brand partnership\", \"brand collab\", \"co-branding\", \"brand collaboration\", \"partnership marketing\", \"brand alliance\", \"co-branded product\", \"licensing deal\", \"partner with another brand\", \"brand collaboration strategy\", \"how do we partner with brands\", \"co-marketing partnership\", \"joint campaign\", or wants to build credibility, reach, or revenue through alignment with another brand.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-partnerships\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-partnerships\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "5080343118886b5562be88861986e65008b21cda4c36a89f1df21bf2d6d3af23",
+  "tags": [
+    "Design"
+  ]
+}

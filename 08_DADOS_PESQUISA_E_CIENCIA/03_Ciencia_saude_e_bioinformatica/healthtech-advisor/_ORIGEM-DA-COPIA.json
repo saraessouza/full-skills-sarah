@@ -1,0 +1,18 @@
+{
+  "name": "healthtech-advisor",
+  "description": "Strategic advisory for digital health founders on HIPAA scope, FDA SaMD classification, EHR integration, and payor/provider GTM. Use when scoping a healthtech idea, classifying PHI, or mentioning HIPAA, FDA SaMD, EHR, or telehealth.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "03_Ciencia_saude_e_bioinformatica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\healthtech-advisor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\healthtech-advisor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e540fa888a4925c6faac2aefd03ac552fe63e63b72e0f194eea8eee3502175ab",
+  "tags": []
+}

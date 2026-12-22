@@ -1,0 +1,16 @@
+{
+  "name": "alpha",
+  "description": "Alpha fixture skill. Use when plugin-eval tests need one of two bundled skills.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "05_Ferramentas_tecnicas_e_utilitarios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\multi-skill-plugin\\skills\\alpha\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "776fcf94c3d1796b91a2c0933902a4b784750ae3ab2867b1a6dfc2c1518265b3",
+  "tags": []
+}

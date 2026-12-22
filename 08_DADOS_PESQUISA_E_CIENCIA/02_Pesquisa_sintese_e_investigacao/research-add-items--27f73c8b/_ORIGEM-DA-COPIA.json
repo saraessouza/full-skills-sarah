@@ -1,0 +1,17 @@
+{
+  "name": "research-add-items",
+  "description": "Add items (research objects) to existing research outline.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "02_Pesquisa_sintese_e_investigacao",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-codex-en\\research-add-items\\SKILL.md",
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\Deep-Research-skills-master\\skills\\research-codex-zh\\research-add-items\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "27f73c8b1993c630c0efe1fc05003d8166f9cf2a136c253954e0565e7e3dbd35",
+  "tags": []
+}

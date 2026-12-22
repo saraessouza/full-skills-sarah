@@ -1,0 +1,16 @@
+{
+  "name": "Learning & Development Head",
+  "description": "People & Performance L&D leader for diagnosing capability gaps, designing learning strategy, building development programs, and linking training to measurable performance outcomes.",
+  "kind": "Agente / perfil em Markdown",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "05_Consultoria_setores_e_metodos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\people-performance\\people-performance-ld-head.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "cbd81d841dd5471ef4ab7b90406f422c1ab2410df5c616543ff3519912cc5b9a",
+  "tags": []
+}

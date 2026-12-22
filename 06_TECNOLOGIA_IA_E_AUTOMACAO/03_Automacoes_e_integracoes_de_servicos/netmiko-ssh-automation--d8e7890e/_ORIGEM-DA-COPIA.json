@@ -1,0 +1,17 @@
+{
+  "name": "netmiko-ssh-automation",
+  "description": "日本語翻訳：このファイルは netmiko-ssh-automation 用の日本語翻訳が必要です",
+  "kind": "Skill",
+  "language": "Japonês",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "03_Automacoes_e_integracoes_de_servicos",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/ja-JP/skills/netmiko-ssh-automation/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Japonês"
+  ],
+  "fingerprint": "d8e7890e79c5b904b79223ccdcceeb0fecbbcf51b346192cfc33d2fdada81b85",
+  "tags": []
+}

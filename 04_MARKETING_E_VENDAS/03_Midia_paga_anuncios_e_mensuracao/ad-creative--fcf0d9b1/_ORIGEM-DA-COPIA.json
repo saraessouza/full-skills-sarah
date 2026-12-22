@@ -1,0 +1,20 @@
+{
+  "name": "ad-creative",
+  "description": "Design ad creative across Google, Meta, LinkedIn, Twitter/X, and TikTok with platform format specs, headline formulas, and A/B testing. Use when writing ad copy, generating headline variations, creating ad sets, or validating creative.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "04_MARKETING_E_VENDAS",
+  "subcategory": "03_Midia_paga_anuncios_e_mensuracao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ad-creative\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ad-creative\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "fcf0d9b1e4239a30f7d672b4466ee94e6310a0c84b33cad71fa06fd5b2c5aff0",
+  "tags": [
+    "Social media"
+  ]
+}

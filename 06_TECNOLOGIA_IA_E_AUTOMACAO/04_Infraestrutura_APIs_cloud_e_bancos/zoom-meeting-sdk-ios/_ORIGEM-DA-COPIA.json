@@ -1,0 +1,16 @@
+{
+  "name": "zoom-meeting-sdk-ios",
+  "description": "Zoom Meeting SDK for iOS native apps. Use when embedding Zoom meetings in iOS with\ndefault/custom UI, PKCE + SDK auth, host start with ZAK, and mobile lifecycle handling.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\meeting-sdk\\ios\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "c128f88d39bd53397fed4fd1337a3b736dbca7c105dc5ac6285b74d1274ddc7c",
+  "tags": []
+}

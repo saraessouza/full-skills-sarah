@@ -1,0 +1,6 @@
+interface:
+  display_name: "Copy, roteiro e briefing por peça"
+  short_description: "Copy, roteiro e briefing por peça"
+  default_prompt: "Use $sm-conteudo para continuar o trabalho deste cliente a partir do Drive e do estado aprovado."
+policy:
+  allow_implicit_invocation: true

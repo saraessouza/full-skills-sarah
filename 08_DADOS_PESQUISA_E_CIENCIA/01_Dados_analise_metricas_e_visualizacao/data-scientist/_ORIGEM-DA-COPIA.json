@@ -1,0 +1,18 @@
+{
+  "name": "data-scientist",
+  "description": "Data science across machine learning, statistical modeling, and experimentation. Use when selecting ML algorithms, engineering features, designing A/B tests, evaluating model performance, or building predictive pipelines.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "08_DADOS_PESQUISA_E_CIENCIA",
+  "subcategory": "01_Dados_analise_metricas_e_visualizacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\data-scientist\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\data-scientist\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "a252c935e0348ae0b874535ae3b897f0a0ecf37ac2c8afa1412eda12bf9eaf0d",
+  "tags": []
+}

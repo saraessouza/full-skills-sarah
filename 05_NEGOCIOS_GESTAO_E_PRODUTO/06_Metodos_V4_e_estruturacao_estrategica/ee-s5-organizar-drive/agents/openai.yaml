@@ -1,0 +1,4 @@
+interface:
+  display_name: "Organizar Drive do Cliente"
+  short_description: "Consolida e entrega os materiais do projeto"
+  default_prompt: "Use $ee-s5-organizar-drive para organizar e disponibilizar ao cliente todo o conteúdo apresentado no projeto."

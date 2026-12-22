@@ -1,0 +1,18 @@
+{
+  "name": "pdf-toolkit",
+  "description": "Audit PDF files for metadata leakage, page count, encryption, JavaScript, embedded files, and version. Use before sending a PDF externally, when redacting sensitive metadata, or running a PDF security review.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\pdf-toolkit\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\pdf-toolkit\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "44405cb6ae0f91283e8dd4de8665fa74e45c41ef51245fa995faa47eeb34d135",
+  "tags": []
+}

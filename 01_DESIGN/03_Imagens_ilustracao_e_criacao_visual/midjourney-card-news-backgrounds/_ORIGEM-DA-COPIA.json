@@ -1,0 +1,21 @@
+{
+  "name": "midjourney-card-news-backgrounds",
+  "description": "Generate Midjourney prompts for 600x600 card news background images based on topic, mood, and style preferences. Use when user requests card news backgrounds or Instagram post backgrounds.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "03_Imagens_ilustracao_e_criacao_visual",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\midjourney-cardnews-bg\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\midjourney-cardnews-bg\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7fd0cf59eb25a4fe9734b48f35e20d32c2217e1897efe50bed39448311df08c7",
+  "tags": [
+    "Social media",
+    "Design"
+  ]
+}

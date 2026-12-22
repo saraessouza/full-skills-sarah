@@ -1,0 +1,16 @@
+{
+  "name": "idea-generation",
+  "description": "Use when triaging public-equity idea candidates. Do not use for final trade recommendations, pitches, memos, or models.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "02_IA_agentes_prompts_e_skills",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\public-equity-investing\\skills\\idea-generation\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "92a3246df915869931bb292630be78b367e01aafb0241ba00c8e2e76b52cd14d",
+  "tags": []
+}

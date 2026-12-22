@@ -1,0 +1,16 @@
+{
+  "name": "remotion-create",
+  "description": "Create a new Remotion video",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "03_VIDEO_AUDIO_E_MOTION",
+  "subcategory": "02_Motion_animacao_e_3D",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\remotion\\skills\\remotion-create\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "a4f29357348653dc78ed6b1af53852f8019181fc78fb86e5a082f2e19fdf6a4b",
+  "tags": []
+}

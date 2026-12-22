@@ -1,0 +1,18 @@
+{
+  "name": "google-slides",
+  "description": "Route Google Slides authoring requests and derive a design system from a native template or reference deck. Use this skill when the user provides an existing native Google Slides deck as a template, reference, or prior-period source, or asks to edit, update, repair, restyle, or clean up an existing native Google Slides deck. Use the Presentations skill instead for net-new presentation creation when no existing native Google Slides deck must be followed.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "07_DOCUMENTOS_E_PRODUTIVIDADE",
+  "subcategory": "01_Documentos_planilhas_PDF_e_relatorios",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\google-drive\\skills\\google-slides\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\plugins\\cache\\openai-curated\\google-drive\\0722921d\\skills\\google-slides\\SKILL.md"
+  ],
+  "states": [
+    "Cache local de plugin; ativação não conferida",
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "efa7867e6fdec8e8d7c65f14f7bd149559a551323341b23b8c0635a5e31af797",
+  "tags": []
+}

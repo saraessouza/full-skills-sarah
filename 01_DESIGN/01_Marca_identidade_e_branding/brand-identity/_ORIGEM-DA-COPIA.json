@@ -1,0 +1,22 @@
+{
+  "name": "brand-identity",
+  "description": "Desenvolver e revisar identidade visual de marca com briefing estratégico, conceito, logo, tipografia, cor, composição, imagem, motion, aplicações e guia de estilo. Usar ao contratar designer, revisar uma identidade, criar brand guidelines ou garantir consistência entre canais.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "01_DESIGN",
+  "subcategory": "01_Marca_identidade_e_branding",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\brand-identity\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\brand-identity\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-17329fe317ea465d893d831741d3bf94\\brand-identity\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "7ad4ea87878c60ec024ee1254a1efe82bb434aa61954fe09e2c216b8660f7805",
+  "tags": [
+    "Design"
+  ]
+}

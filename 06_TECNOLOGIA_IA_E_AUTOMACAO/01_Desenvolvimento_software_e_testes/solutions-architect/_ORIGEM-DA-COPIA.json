@@ -1,0 +1,18 @@
+{
+  "name": "solutions-architect",
+  "description": "Solutions architecture for technical pre-sales. Use when running technical discovery, designing integration architectures, running security assessments, scoping proof-of-concepts, or writing solution architecture documents.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\solutions-architect\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\solutions-architect\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "4148ad0c37e1ef7f118d8a16d42387432fa84b5fce5be2eb9e3b4c97ebd9e8a8",
+  "tags": []
+}

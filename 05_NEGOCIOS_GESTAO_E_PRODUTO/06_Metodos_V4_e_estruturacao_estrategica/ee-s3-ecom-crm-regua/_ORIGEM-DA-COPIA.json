@@ -1,0 +1,20 @@
+{
+  "name": "ee-s3-ecom-crm-regua",
+  "description": "Desenha as réguas de relacionamento e automação (WhatsApp + e-mail) para nutrir e reter clientes de e-commerce: segmentação RFM + ciclo de vida, jornadas por estágio (boas-vindas, pós-compra, nutrição, recompra/cross-sell, reativação/winback, VIP), stack de ferramentas e KPIs. Use quando o operador disser /ee-s3-ecom-crm-regua ou 'régua de relacionamento' ou 'CRM e-commerce' ou 'automação de e-mail e WhatsApp' ou 'jornada de retenção' ou 'segmentação RFM'.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\ee-s3-ecom-crm-regua\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\ee-s3-ecom-crm-regua\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-11\\new-chat\\work\\skill-install-4a2dd842995449fbb2caf84e239901bd\\skills\\ee-s3-ecom-crm-regua\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "e61c0b2df7875fa5d08f0f76ae98958a272d23d1ca4475adf6f244876014279a",
+  "tags": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ui-demo",
+  "description": "使用 Playwright 录制精美的 UI 演示视频。当用户要求创建 Web 应用的演示、导览、屏幕录制或教程视频时使用。生成带有可见光标、自然节奏和专业感的 WebM 视频。",
+  "kind": "Skill",
+  "language": "Chinês simplificado",
+  "category": "01_DESIGN",
+  "subcategory": "02_UI_UX_sistemas_e_processos_de_design",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\ECC-main.zip::ECC-main/docs/zh-CN/skills/ui-demo/SKILL.md"
+  ],
+  "states": [
+    "Pacote compactado local",
+    "Idioma: Chinês simplificado"
+  ],
+  "fingerprint": "4ad68cc8f563630017ed19171a4ec300d57b2753f010f18a4d72a66aba3a8244",
+  "tags": [
+    "Design"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "social-proof-and-testimonials",
+  "description": "The proof content type — turn real customer reviews, testimonials, UGC, case studies, and results into believable, objection-matched social content that converts. Use when someone wants to share testimonials, post reviews, turn happy customers or a case study into content, reshare UGC, build social proof, or add proof at a decision point. Uses the VOUCH framework. Reads brand-profile + audience-research first. The agent curates + frames REAL proof, matched to the buyer objection; the human sources the proof and secures consent/rights; WoopSocial publishes. Feeds the format writers, design-and-templates, and the placement skills. NEVER fabricate, AI-generate, inflate, or deceptively suppress reviews/testimonials; disclose paid/gifted/insider connections (FTC); get consent + likeness rights; never guarantee conversions. Distinct from ugc-and-influencer (sources/manages creators), storytelling-and-narrative (the narrative craft), and data-and-original-research (originates stats).",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "02_SOCIAL_MEDIA",
+  "subcategory": "01_Estrategia_planejamento_e_publicacao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\social-proof-and-testimonials\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude"
+  ],
+  "fingerprint": "5e08614e48edf641d03fa1df356a31ea1633b98f458c2ad35605704d5e72dff7",
+  "tags": [
+    "Social media"
+  ]
+}

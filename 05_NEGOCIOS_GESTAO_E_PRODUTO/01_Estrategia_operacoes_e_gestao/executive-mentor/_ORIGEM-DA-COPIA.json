@@ -1,0 +1,18 @@
+{
+  "name": "executive-mentor",
+  "description": "Adversarial thinking partner that stress-tests plans, prepares board meetings, and surfaces blind spots. Use when you need plan validation, board prep, hard-decision frameworks, or pre/post-mortem failure analysis.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "01_Estrategia_operacoes_e_gestao",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\executive-mentor\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\executive-mentor\\SKILL.md"
+  ],
+  "states": [
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "d4ba169f33f8c1147cbcf98b546b3798ce2eefcb823e473e611c54d7563b8ebb",
+  "tags": []
+}

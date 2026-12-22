@@ -1,0 +1,16 @@
+{
+  "name": "build-zoom-rest-api-app",
+  "description": "Use when calling REST APIs.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "04_Infraestrutura_APIs_cloud_e_bancos",
+  "origins": [
+    "C:\\Users\\DELL\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rest-api\\SKILL.md"
+  ],
+  "states": [
+    "Coleção local de plugins/fornecedor"
+  ],
+  "fingerprint": "f3534c5ad4e75795539dfb31144d4c7a7f31edb71c6057ebf0b95c803ab3518f",
+  "tags": []
+}

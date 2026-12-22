@@ -1,0 +1,21 @@
+{
+  "name": "bundle",
+  "description": "Bundle and share code as gists or markdown. Use to create shareable code bundles, extract imports, and create GitHub gists.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "06_TECNOLOGIA_IA_E_AUTOMACAO",
+  "subcategory": "01_Desenvolvimento_software_e_testes",
+  "origins": [
+    "C:\\Users\\DELL\\.claude\\skills\\bundle\\SKILL.md",
+    "C:\\Users\\DELL\\.codex\\skills\\bundle\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\security-scan-c43732c46ad54f7a8c432b42779e46e2\\claude\\bundle\\SKILL.md",
+    "C:\\Users\\DELL\\Documents\\Codex\\2026-08-21\\s\\work\\skill-install-803923a8a3a94eaab8f58bb7d9b63813\\bundle\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local",
+    "Pasta de skills do Claude",
+    "Pasta de skills do Codex"
+  ],
+  "fingerprint": "d54bd633a1a69e866b29bae447c450eb687affeeba1ae5e2777a0ac270f4e9f8",
+  "tags": []
+}

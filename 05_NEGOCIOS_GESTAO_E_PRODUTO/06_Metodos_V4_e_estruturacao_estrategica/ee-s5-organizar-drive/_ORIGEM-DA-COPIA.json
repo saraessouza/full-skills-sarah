@@ -1,0 +1,16 @@
+{
+  "name": "ee-s5-organizar-drive",
+  "description": "Organiza e disponibiliza no Google Drive todo o conteúdo apresentado ao cliente durante projetos de diagnóstico e planejamento de marketing. Use obrigatoriamente na quinta semana, antes do encerramento do projeto, para consolidar entregáveis, validar acessos e registrar o link final.",
+  "kind": "Skill",
+  "language": "Não indicado pela pasta de origem",
+  "category": "05_NEGOCIOS_GESTAO_E_PRODUTO",
+  "subcategory": "06_Metodos_V4_e_estruturacao_estrategica",
+  "origins": [
+    "C:\\Users\\DELL\\Downloads\\SEPARAR\\Multi-agentes-Alfradique-main\\.codex\\skills\\ee-s5-organizar-drive\\SKILL.md"
+  ],
+  "states": [
+    "Coleção ou arquivo local"
+  ],
+  "fingerprint": "701a5a7598864ab6bc8b1d9cbc1496bcac495b2cef5a5cf51cfa8ff3d5051285",
+  "tags": []
+}
